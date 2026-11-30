@@ -12,7 +12,6 @@ ADA 2 y ejercicios de modelos de Cox de la materia **Análisis de Supervivencia*
 | `ada2-parte2.R` | Segunda parte: análisis exploratorio y ajuste de modelos. |
 | `uis.csv` | Base de datos `uis` (tratamiento de adicciones). |
 | `datos.csv` | Base utilizada en la segunda parte. |
-| `images/` | Gráficas generadas durante el análisis. |
 
 ### Modelos de Cox y ejercicios con otras bases
 
