@@ -1,0 +1,2488 @@
+[
+  {
+    "_id": "692edc55-e67a-46fb-ba75-c79e0855dbf9",
+    "numero_poliza": "POL-2024-100001",
+    "tipo_seguro": "Auto",
+    "aseguradora": "MetLife México",
+    "titular": {
+      "nombre": "Alberto Hernán Guevara",
+      "rfc": "BCBF321819NOG",
+      "correo": "valentinleonardo@hotmail.com",
+      "telefono": "4026542351",
+      "direccion": {
+        "calle": "Boulevard Norte Montañez 407 Edif. 816 , Depto. 184",
+        "municipio": "Mérida",
+        "estado": "Yucatán",
+        "codigo_postal": "93103-4131"
+      },
+      "fecha_nacimiento": "1972-08-31"
+    },
+    "vigencia": {
+      "fecha_inicio": "2024-01-26",
+      "fecha_fin": "2025-01-20",
+      "meses": 12
+    },
+    "prima": {
+      "monto_mensual": 910.25,
+      "moneda": "MXN",
+      "forma_pago": "Trimestral"
+    },
+    "suma_asegurada": 324495.67,
+    "coberturas": [
+      "Daños Materiales",
+      "Responsabilidad Civil",
+      "Asistencia Vial"
+    ],
+    "deducible_pct": 10,
+    "estado": "Vencida",
+    "agente_asignado": "Mariana Ortiz Cetina",
+    "siniestros_reportados": 0,
+    "renovacion_automatica": false,
+    "fecha_creacion_registro": "2024-12-24T02:18:33.634563"
+  },
+  {
+    "_id": "d3909e06-ea1e-4069-be3e-cb971b817def",
+    "numero_poliza": "POL-2025-100002",
+    "tipo_seguro": "Vida",
+    "aseguradora": "MetLife México",
+    "titular": {
+      "nombre": "Citlali Nevárez Mota",
+      "rfc": "UPKD341928YRO",
+      "correo": "alejandrabadillo@gmail.com",
+      "telefono": "1395376724",
+      "direccion": {
+        "calle": "Privada Qatar 969 Interior 653",
+        "municipio": "Umán",
+        "estado": "Yucatán",
+        "codigo_postal": "87101"
+      },
+      "fecha_nacimiento": "1959-06-26"
+    },
+    "vigencia": {
+      "fecha_inicio": "2025-04-04",
+      "fecha_fin": "2027-03-25",
+      "meses": 24
+    },
+    "prima": {
+      "monto_mensual": 1178.04,
+      "moneda": "MXN",
+      "forma_pago": "Trimestral"
+    },
+    "suma_asegurada": 2884475.29,
+    "coberturas": [
+      "Invalidez Total y Permanente",
+      "Enfermedades Graves"
+    ],
+    "deducible_pct": 3,
+    "estado": "Activa",
+    "agente_asignado": "José Luis Pech Uc",
+    "siniestros_reportados": 0,
+    "renovacion_automatica": true,
+    "fecha_creacion_registro": "2024-02-06T13:56:35.379321"
+  },
+  {
+    "_id": "6e2fc9ad-12d4-4acc-9109-bba56c9de5c9",
+    "numero_poliza": "POL-2026-100003",
+    "tipo_seguro": "Hogar",
+    "aseguradora": "MetLife México",
+    "titular": {
+      "nombre": "Perla Anabel Olmos",
+      "rfc": "ARUH697848RIW",
+      "correo": "socorro51@yahoo.com",
+      "telefono": "4828148932",
+      "direccion": {
+        "calle": "Privada Polonia 957 015",
+        "municipio": "Progreso",
+        "estado": "Yucatán",
+        "codigo_postal": "30391-1718"
+      },
+      "fecha_nacimiento": "1995-01-15"
+    },
+    "vigencia": {
+      "fecha_inicio": "2026-05-17",
+      "fecha_fin": "2027-05-12",
+      "meses": 12
+    },
+    "prima": {
+      "monto_mensual": 1316.07,
+      "moneda": "MXN",
+      "forma_pago": "Semestral"
+    },
+    "suma_asegurada": 971690.18,
+    "coberturas": [
+      "Fenómenos Hidrometeorológicos",
+      "Incendio"
+    ],
+    "deducible_pct": 0,
+    "estado": "Activa",
+    "agente_asignado": "Mariana Ortiz Cetina",
+    "siniestros_reportados": 0,
+    "renovacion_automatica": false,
+    "fecha_creacion_registro": "2024-01-02T23:11:52.649617"
+  },
+  {
+    "_id": "d395f83e-5bce-4d49-80f3-2e96445fc02d",
+    "numero_poliza": "POL-2026-100004",
+    "tipo_seguro": "Auto",
+    "aseguradora": "Seguros Atlas",
+    "titular": {
+      "nombre": "Nayeli Clara Jaimes Suárez",
+      "rfc": "ZQPX963834CHC",
+      "correo": "gutierrezmauricio@gmail.com",
+      "telefono": "3930103105",
+      "direccion": {
+        "calle": "Circuito Suriname 382 Interior 997",
+        "municipio": "Tizimín",
+        "estado": "Yucatán",
+        "codigo_postal": "76311"
+      },
+      "fecha_nacimiento": "1988-11-03"
+    },
+    "vigencia": {
+      "fecha_inicio": "2026-05-25",
+      "fecha_fin": "2027-05-20",
+      "meses": 12
+    },
+    "prima": {
+      "monto_mensual": 3279.65,
+      "moneda": "MXN",
+      "forma_pago": "Mensual"
+    },
+    "suma_asegurada": 606848.25,
+    "coberturas": [
+      "Robo Total",
+      "Gastos Médicos Ocupantes",
+      "Cristales",
+      "Responsabilidad Civil",
+      "Daños Materiales"
+    ],
+    "deducible_pct": 2,
+    "estado": "Activa",
+    "agente_asignado": "Rodrigo Balam Chan",
+    "siniestros_reportados": 0,
+    "renovacion_automatica": false,
+    "fecha_creacion_registro": "2024-09-06T11:54:50.322927"
+  },
+  {
+    "_id": "e0211c0f-a41b-497d-a5c2-5f2895da2c5b",
+    "numero_poliza": "POL-2025-100005",
+    "tipo_seguro": "Hogar",
+    "aseguradora": "MetLife México",
+    "titular": {
+      "nombre": "María Elena Ana Calvillo",
+      "rfc": "MICI065133BLR",
+      "correo": "eharo@yahoo.com",
+      "telefono": "1326773602",
+      "direccion": {
+        "calle": "Diagonal Jaimes 468 Interior 723",
+        "municipio": "Kanasín",
+        "estado": "Yucatán",
+        "codigo_postal": "30980-5009"
+      },
+      "fecha_nacimiento": "1978-04-10"
+    },
+    "vigencia": {
+      "fecha_inicio": "2025-10-17",
+      "fecha_fin": "2027-10-07",
+      "meses": 24
+    },
+    "prima": {
+      "monto_mensual": 465.83,
+      "moneda": "MXN",
+      "forma_pago": "Semestral"
+    },
+    "suma_asegurada": 515783.18,
+    "coberturas": [
+      "Incendio",
+      "Robo con Violencia",
+      "Cristales y Cancelería",
+      "Fenómenos Hidrometeorológicos"
+    ],
+    "deducible_pct": 5,
+    "estado": "Activa",
+    "agente_asignado": "Gabriela Novelo Aguilar",
+    "siniestros_reportados": 2,
+    "renovacion_automatica": false,
+    "fecha_creacion_registro": "2026-05-18T16:13:56.908396"
+  },
+  {
+    "_id": "bfd9d932-c080-4c66-a0f6-db3279bed811",
+    "numero_poliza": "POL-2024-100006",
+    "tipo_seguro": "Vida",
+    "aseguradora": "Seguros Atlas",
+    "titular": {
+      "nombre": "Celia Báez",
+      "rfc": "RPZH812191KPL",
+      "correo": "bonilladiana@hotmail.com",
+      "telefono": "3462475107",
+      "direccion": {
+        "calle": "Privada Gallardo 425 Edif. 135 , Depto. 427",
+        "municipio": "Tizimín",
+        "estado": "Yucatán",
+        "codigo_postal": "98084-1241"
+      },
+      "fecha_nacimiento": "2002-03-23"
+    },
+    "vigencia": {
+      "fecha_inicio": "2024-09-28",
+      "fecha_fin": "2025-09-23",
+      "meses": 12
+    },
+    "prima": {
+      "monto_mensual": 3192.51,
+      "moneda": "MXN",
+      "forma_pago": "Trimestral"
+    },
+    "suma_asegurada": 1675720.99,
+    "coberturas": [
+      "Enfermedades Graves",
+      "Doble Indemnización por Accidente",
+      "Invalidez Total y Permanente",
+      "Fallecimiento"
+    ],
+    "deducible_pct": 0,
+    "estado": "Vencida",
+    "agente_asignado": "Mariana Ortiz Cetina",
+    "siniestros_reportados": 1,
+    "renovacion_automatica": true,
+    "fecha_creacion_registro": "2025-11-05T18:23:27.895151"
+  },
+  {
+    "_id": "8e328234-7f8a-4ccc-a7fe-ea42b11722de",
+    "numero_poliza": "POL-2026-100007",
+    "tipo_seguro": "Vida",
+    "aseguradora": "Quálitas Compañía de Seguros",
+    "titular": {
+      "nombre": "Héctor Horacio Zedillo Gaitán",
+      "rfc": "DFOB534874RCA",
+      "correo": "gregorio42@hotmail.com",
+      "telefono": "0112805982",
+      "direccion": {
+        "calle": "Andador India 053 Interior 315",
+        "municipio": "Tekax",
+        "estado": "Yucatán",
+        "codigo_postal": "92322-6025"
+      },
+      "fecha_nacimiento": "1995-12-31"
+    },
+    "vigencia": {
+      "fecha_inicio": "2026-03-22",
+      "fecha_fin": "2027-03-17",
+      "meses": 12
+    },
+    "prima": {
+      "monto_mensual": 2810.18,
+      "moneda": "MXN",
+      "forma_pago": "Mensual"
+    },
+    "suma_asegurada": 2136765.21,
+    "coberturas": [
+      "Doble Indemnización por Accidente",
+      "Enfermedades Graves",
+      "Invalidez Total y Permanente"
+    ],
+    "deducible_pct": 0,
+    "estado": "Activa",
+    "agente_asignado": "Fernanda Interián Poot",
+    "siniestros_reportados": 1,
+    "renovacion_automatica": false,
+    "fecha_creacion_registro": "2024-11-08T09:47:17.113774"
+  },
+  {
+    "_id": "e0b3e7c3-b05b-4c7e-ac84-b55518aa904e",
+    "numero_poliza": "POL-2024-100008",
+    "tipo_seguro": "Auto",
+    "aseguradora": "Quálitas Compañía de Seguros",
+    "titular": {
+      "nombre": "Gustavo Crespo",
+      "rfc": "DWTY160733OOB",
+      "correo": "claudiamendez@yahoo.com",
+      "telefono": "6850142940",
+      "direccion": {
+        "calle": "Corredor Norte Pulido 816 Edif. 934 , Depto. 060",
+        "municipio": "Tekax",
+        "estado": "Yucatán",
+        "codigo_postal": "56159"
+      },
+      "fecha_nacimiento": "1968-10-29"
+    },
+    "vigencia": {
+      "fecha_inicio": "2024-10-27",
+      "fecha_fin": "2025-10-22",
+      "meses": 12
+    },
+    "prima": {
+      "monto_mensual": 3053.19,
+      "moneda": "MXN",
+      "forma_pago": "Trimestral"
+    },
+    "suma_asegurada": 430435.39,
+    "coberturas": [
+      "Responsabilidad Civil",
+      "Robo Total",
+      "Daños Materiales",
+      "Asistencia Vial",
+      "Cristales"
+    ],
+    "deducible_pct": 2,
+    "estado": "Vencida",
+    "agente_asignado": "Mariana Ortiz Cetina",
+    "siniestros_reportados": 0,
+    "renovacion_automatica": false,
+    "fecha_creacion_registro": "2026-03-01T11:20:48.898043"
+  },
+  {
+    "_id": "31c7fb4d-a59c-4acc-9381-4fd820ecdcde",
+    "numero_poliza": "POL-2024-100009",
+    "tipo_seguro": "Auto",
+    "aseguradora": "GNP Seguros",
+    "titular": {
+      "nombre": "Ing. Lucas Mena",
+      "rfc": "QYRV648236LNK",
+      "correo": "cristal80@yahoo.com",
+      "telefono": "9577738721",
+      "direccion": {
+        "calle": "Avenida Michoacán de Ocampo 433 Edif. 200 , Depto. 379",
+        "municipio": "Izamal",
+        "estado": "Yucatán",
+        "codigo_postal": "76936"
+      },
+      "fecha_nacimiento": "1979-04-18"
+    },
+    "vigencia": {
+      "fecha_inicio": "2024-04-24",
+      "fecha_fin": "2025-04-19",
+      "meses": 12
+    },
+    "prima": {
+      "monto_mensual": 3819.29,
+      "moneda": "MXN",
+      "forma_pago": "Trimestral"
+    },
+    "suma_asegurada": 246293.6,
+    "coberturas": [
+      "Responsabilidad Civil",
+      "Daños Materiales",
+      "Cristales"
+    ],
+    "deducible_pct": 5,
+    "estado": "Cancelada",
+    "agente_asignado": "Andrea Sosa Canul",
+    "siniestros_reportados": 0,
+    "renovacion_automatica": false,
+    "fecha_creacion_registro": "2024-05-08T14:58:43.643654"
+  },
+  {
+    "_id": "d5e5af90-0da7-478b-9c78-18b6ac7cc900",
+    "numero_poliza": "POL-2025-100010",
+    "tipo_seguro": "Vida",
+    "aseguradora": "Seguros Monterrey New York Life",
+    "titular": {
+      "nombre": "Carlos Pizarro Gaona",
+      "rfc": "HDIZ287083DQH",
+      "correo": "esparta98@yahoo.com",
+      "telefono": "4348734714",
+      "direccion": {
+        "calle": "Continuación Puebla 122 Edif. 362 , Depto. 316",
+        "municipio": "Tekax",
+        "estado": "Yucatán",
+        "codigo_postal": "58760-3669"
+      },
+      "fecha_nacimiento": "2005-06-29"
+    },
+    "vigencia": {
+      "fecha_inicio": "2025-07-06",
+      "fecha_fin": "2026-07-01",
+      "meses": 12
+    },
+    "prima": {
+      "monto_mensual": 1664.16,
+      "moneda": "MXN",
+      "forma_pago": "Trimestral"
+    },
+    "suma_asegurada": 906682.81,
+    "coberturas": [
+      "Doble Indemnización por Accidente",
+      "Enfermedades Graves",
+      "Invalidez Total y Permanente"
+    ],
+    "deducible_pct": 3,
+    "estado": "En renovación",
+    "agente_asignado": "Mariana Ortiz Cetina",
+    "siniestros_reportados": 0,
+    "renovacion_automatica": true,
+    "fecha_creacion_registro": "2023-09-05T16:29:20.407008"
+  },
+  {
+    "_id": "79b2d848-a6cc-4f44-85dc-3ef144d95237",
+    "numero_poliza": "POL-2024-100011",
+    "tipo_seguro": "Viaje",
+    "aseguradora": "Seguros Atlas",
+    "titular": {
+      "nombre": "Ing. María Luisa Aguayo",
+      "rfc": "ZMOF546688ORB",
+      "correo": "yanaya@yahoo.com",
+      "telefono": "9806990162",
+      "direccion": {
+        "calle": "Andador Georgia 537 Interior 556",
+        "municipio": "Progreso",
+        "estado": "Yucatán",
+        "codigo_postal": "64170-8053"
+      },
+      "fecha_nacimiento": "1988-04-30"
+    },
+    "vigencia": {
+      "fecha_inicio": "2024-08-13",
+      "fecha_fin": "2025-02-09",
+      "meses": 6
+    },
+    "prima": {
+      "monto_mensual": 841.28,
+      "moneda": "MXN",
+      "forma_pago": "Semestral"
+    },
+    "suma_asegurada": 351040.0,
+    "coberturas": [
+      "Gastos Médicos en el Extranjero",
+      "Repatriación Sanitaria",
+      "Cancelación de Viaje",
+      "Pérdida de Equipaje"
+    ],
+    "deducible_pct": 2,
+    "estado": "Vencida",
+    "agente_asignado": "Andrea Sosa Canul",
+    "siniestros_reportados": 1,
+    "renovacion_automatica": false,
+    "fecha_creacion_registro": "2025-12-18T07:09:21.303138"
+  },
+  {
+    "_id": "fb6e9976-bf6c-49e2-8b69-286ce57925eb",
+    "numero_poliza": "POL-2026-100012",
+    "tipo_seguro": "Vida",
+    "aseguradora": "MetLife México",
+    "titular": {
+      "nombre": "Aldo Gutiérrez Feliciano",
+      "rfc": "QHKN092327DSQ",
+      "correo": "joaquin99@hotmail.com",
+      "telefono": "9049663193",
+      "direccion": {
+        "calle": "Retorno Chihuahua 058 Edif. 651 , Depto. 850",
+        "municipio": "Umán",
+        "estado": "Yucatán",
+        "codigo_postal": "71657-2628"
+      },
+      "fecha_nacimiento": "2006-08-14"
+    },
+    "vigencia": {
+      "fecha_inicio": "2026-03-14",
+      "fecha_fin": "2027-03-09",
+      "meses": 12
+    },
+    "prima": {
+      "monto_mensual": 1586.02,
+      "moneda": "MXN",
+      "forma_pago": "Anual"
+    },
+    "suma_asegurada": 2632359.22,
+    "coberturas": [
+      "Fallecimiento",
+      "Doble Indemnización por Accidente"
+    ],
+    "deducible_pct": 0,
+    "estado": "En renovación",
+    "agente_asignado": "José Luis Pech Uc",
+    "siniestros_reportados": 0,
+    "renovacion_automatica": false,
+    "fecha_creacion_registro": "2024-06-06T05:17:02.643134"
+  },
+  {
+    "_id": "c9b4b8fe-5b45-406f-bcf3-7fde3363a9ff",
+    "numero_poliza": "POL-2024-100013",
+    "tipo_seguro": "Auto",
+    "aseguradora": "Grupo Nacional Provincial",
+    "titular": {
+      "nombre": "María Teresa Rivero",
+      "rfc": "RCPW694531DKN",
+      "correo": "bmiramontes@yahoo.com",
+      "telefono": "5454948083",
+      "direccion": {
+        "calle": "Eje vial Noruega 377 Edif. 701 , Depto. 436",
+        "municipio": "Progreso",
+        "estado": "Yucatán",
+        "codigo_postal": "49578"
+      },
+      "fecha_nacimiento": "1981-05-31"
+    },
+    "vigencia": {
+      "fecha_inicio": "2024-09-11",
+      "fecha_fin": "2025-09-06",
+      "meses": 12
+    },
+    "prima": {
+      "monto_mensual": 2439.58,
+      "moneda": "MXN",
+      "forma_pago": "Mensual"
+    },
+    "suma_asegurada": 187941.25,
+    "coberturas": [
+      "Gastos Médicos Ocupantes",
+      "Daños Materiales",
+      "Cristales",
+      "Responsabilidad Civil",
+      "Asistencia Vial",
+      "Robo Total"
+    ],
+    "deducible_pct": 10,
+    "estado": "Vencida",
+    "agente_asignado": "Mariana Ortiz Cetina",
+    "siniestros_reportados": 3,
+    "renovacion_automatica": true,
+    "fecha_creacion_registro": "2024-11-23T12:26:40.453596"
+  },
+  {
+    "_id": "59fdb8f3-cd6e-421b-8a4b-b41b076b1631",
+    "numero_poliza": "POL-2025-100014",
+    "tipo_seguro": "Vida",
+    "aseguradora": "AXA Seguros",
+    "titular": {
+      "nombre": "Hermelinda Mora",
+      "rfc": "UMUH744431VIW",
+      "correo": "juan-carlosgalvez@hotmail.com",
+      "telefono": "9413435240",
+      "direccion": {
+        "calle": "Andador Campeche 427 Edif. 109 , Depto. 477",
+        "municipio": "Motul",
+        "estado": "Yucatán",
+        "codigo_postal": "52047-1167"
+      },
+      "fecha_nacimiento": "1954-12-01"
+    },
+    "vigencia": {
+      "fecha_inicio": "2025-02-20",
+      "fecha_fin": "2026-02-15",
+      "meses": 12
+    },
+    "prima": {
+      "monto_mensual": 406.04,
+      "moneda": "MXN",
+      "forma_pago": "Anual"
+    },
+    "suma_asegurada": 1016048.26,
+    "coberturas": [
+      "Doble Indemnización por Accidente",
+      "Fallecimiento"
+    ],
+    "deducible_pct": 5,
+    "estado": "Cancelada",
+    "agente_asignado": "Fernanda Interián Poot",
+    "siniestros_reportados": 0,
+    "renovacion_automatica": false,
+    "fecha_creacion_registro": "2025-07-04T23:33:42.001853"
+  },
+  {
+    "_id": "4caad888-7534-4677-9d37-7bf24c4450b5",
+    "numero_poliza": "POL-2024-100015",
+    "tipo_seguro": "Vida",
+    "aseguradora": "Seguros Atlas",
+    "titular": {
+      "nombre": "Eduardo Córdova Valladares",
+      "rfc": "MMYN413186OXH",
+      "correo": "craya@yahoo.com",
+      "telefono": "0913341232",
+      "direccion": {
+        "calle": "Ampliación Madagascar 974 Interior 034",
+        "municipio": "Mérida",
+        "estado": "Yucatán",
+        "codigo_postal": "71349-3618"
+      },
+      "fecha_nacimiento": "1963-08-29"
+    },
+    "vigencia": {
+      "fecha_inicio": "2024-07-13",
+      "fecha_fin": "2025-07-08",
+      "meses": 12
+    },
+    "prima": {
+      "monto_mensual": 540.4,
+      "moneda": "MXN",
+      "forma_pago": "Anual"
+    },
+    "suma_asegurada": 1657696.03,
+    "coberturas": [
+      "Fallecimiento",
+      "Enfermedades Graves"
+    ],
+    "deducible_pct": 10,
+    "estado": "Vencida",
+    "agente_asignado": "Andrea Sosa Canul",
+    "siniestros_reportados": 0,
+    "renovacion_automatica": true,
+    "fecha_creacion_registro": "2024-01-25T12:52:03.589597"
+  },
+  {
+    "_id": "80fce171-4c94-449f-9950-7cde1486772e",
+    "numero_poliza": "POL-2024-100016",
+    "tipo_seguro": "Vida",
+    "aseguradora": "Seguros Yucatán Confianza",
+    "titular": {
+      "nombre": "Dr. Arturo Balderas",
+      "rfc": "HDST249947SZR",
+      "correo": "fquezada@hotmail.com",
+      "telefono": "4013990490",
+      "direccion": {
+        "calle": "Periférico Norte Ledesma 967 175",
+        "municipio": "Ticul",
+        "estado": "Yucatán",
+        "codigo_postal": "55125-6746"
+      },
+      "fecha_nacimiento": "1997-10-22"
+    },
+    "vigencia": {
+      "fecha_inicio": "2024-03-11",
+      "fecha_fin": "2026-03-01",
+      "meses": 24
+    },
+    "prima": {
+      "monto_mensual": 629.55,
+      "moneda": "MXN",
+      "forma_pago": "Semestral"
+    },
+    "suma_asegurada": 2823706.9,
+    "coberturas": [
+      "Invalidez Total y Permanente",
+      "Doble Indemnización por Accidente",
+      "Fallecimiento",
+      "Enfermedades Graves"
+    ],
+    "deducible_pct": 2,
+    "estado": "Vencida",
+    "agente_asignado": "Carlos Dzul Chi",
+    "siniestros_reportados": 0,
+    "renovacion_automatica": false,
+    "fecha_creacion_registro": "2025-04-09T00:53:46.391453"
+  },
+  {
+    "_id": "7021403c-1ced-4ed2-98b2-94b96b0c54ba",
+    "numero_poliza": "POL-2025-100017",
+    "tipo_seguro": "Vida",
+    "aseguradora": "GNP Seguros",
+    "titular": {
+      "nombre": "Araceli Graciela Hernádez Mejía",
+      "rfc": "ADMH168087XNW",
+      "correo": "wquintanilla@gmail.com",
+      "telefono": "4771093248",
+      "direccion": {
+        "calle": "Avenida Sur Carrera 127 Interior 484",
+        "municipio": "Progreso",
+        "estado": "Yucatán",
+        "codigo_postal": "77378-2639"
+      },
+      "fecha_nacimiento": "1980-02-06"
+    },
+    "vigencia": {
+      "fecha_inicio": "2025-11-18",
+      "fecha_fin": "2026-11-13",
+      "meses": 12
+    },
+    "prima": {
+      "monto_mensual": 1905.38,
+      "moneda": "MXN",
+      "forma_pago": "Semestral"
+    },
+    "suma_asegurada": 657632.74,
+    "coberturas": [
+      "Fallecimiento",
+      "Doble Indemnización por Accidente",
+      "Invalidez Total y Permanente"
+    ],
+    "deducible_pct": 3,
+    "estado": "En renovación",
+    "agente_asignado": "José Luis Pech Uc",
+    "siniestros_reportados": 1,
+    "renovacion_automatica": false,
+    "fecha_creacion_registro": "2026-04-04T18:44:25.474578"
+  },
+  {
+    "_id": "08768db9-f738-4cee-be08-21e97be4274f",
+    "numero_poliza": "POL-2024-100018",
+    "tipo_seguro": "Hogar",
+    "aseguradora": "GNP Seguros",
+    "titular": {
+      "nombre": "Hernán Luis Manuel Molina",
+      "rfc": "LQFJ840449CIE",
+      "correo": "alta-gracia88@yahoo.com",
+      "telefono": "9636057662",
+      "direccion": {
+        "calle": "Calle Sandoval 517 Edif. 187 , Depto. 026",
+        "municipio": "Valladolid",
+        "estado": "Yucatán",
+        "codigo_postal": "17459"
+      },
+      "fecha_nacimiento": "1990-10-18"
+    },
+    "vigencia": {
+      "fecha_inicio": "2024-06-10",
+      "fecha_fin": "2025-06-05",
+      "meses": 12
+    },
+    "prima": {
+      "monto_mensual": 812.82,
+      "moneda": "MXN",
+      "forma_pago": "Mensual"
+    },
+    "suma_asegurada": 1178020.85,
+    "coberturas": [
+      "Cristales y Cancelería",
+      "Incendio",
+      "Responsabilidad Civil Familiar",
+      "Robo con Violencia"
+    ],
+    "deducible_pct": 2,
+    "estado": "En renovación",
+    "agente_asignado": "Fernanda Interián Poot",
+    "siniestros_reportados": 0,
+    "renovacion_automatica": true,
+    "fecha_creacion_registro": "2025-07-27T07:47:17.065703"
+  },
+  {
+    "_id": "8131fd15-5c07-4e87-b2da-89248c7b178b",
+    "numero_poliza": "POL-2024-100019",
+    "tipo_seguro": "Hogar",
+    "aseguradora": "Seguros Yucatán Confianza",
+    "titular": {
+      "nombre": "Tania Tejeda Olivares",
+      "rfc": "PORS578091OVF",
+      "correo": "wcalvillo@hotmail.com",
+      "telefono": "0050455623",
+      "direccion": {
+        "calle": "Callejón Cuba 969 379",
+        "municipio": "Mérida",
+        "estado": "Yucatán",
+        "codigo_postal": "37474"
+      },
+      "fecha_nacimiento": "1989-04-19"
+    },
+    "vigencia": {
+      "fecha_inicio": "2024-07-27",
+      "fecha_fin": "2025-07-22",
+      "meses": 12
+    },
+    "prima": {
+      "monto_mensual": 933.72,
+      "moneda": "MXN",
+      "forma_pago": "Trimestral"
+    },
+    "suma_asegurada": 1046391.72,
+    "coberturas": [
+      "Responsabilidad Civil Familiar",
+      "Incendio",
+      "Fenómenos Hidrometeorológicos",
+      "Robo con Violencia",
+      "Cristales y Cancelería"
+    ],
+    "deducible_pct": 3,
+    "estado": "En renovación",
+    "agente_asignado": "Andrea Sosa Canul",
+    "siniestros_reportados": 1,
+    "renovacion_automatica": false,
+    "fecha_creacion_registro": "2026-04-26T05:42:03.669044"
+  },
+  {
+    "_id": "ab7beb89-bfb7-4b9e-bd48-1e93662ff7cd",
+    "numero_poliza": "POL-2024-100020",
+    "tipo_seguro": "Viaje",
+    "aseguradora": "AXA Seguros",
+    "titular": {
+      "nombre": "Fabiola Teresa Treviño Cotto",
+      "rfc": "SQDT175946MYE",
+      "correo": "granadocarla@hotmail.com",
+      "telefono": "0640909743",
+      "direccion": {
+        "calle": "Viaducto Ecuador 421 Edif. 047 , Depto. 095",
+        "municipio": "Motul",
+        "estado": "Yucatán",
+        "codigo_postal": "14562"
+      },
+      "fecha_nacimiento": "1962-04-07"
+    },
+    "vigencia": {
+      "fecha_inicio": "2024-01-10",
+      "fecha_fin": "2024-07-08",
+      "meses": 6
+    },
+    "prima": {
+      "monto_mensual": 396.56,
+      "moneda": "MXN",
+      "forma_pago": "Semestral"
+    },
+    "suma_asegurada": 214093.18,
+    "coberturas": [
+      "Pérdida de Equipaje",
+      "Cancelación de Viaje",
+      "Gastos Médicos en el Extranjero",
+      "Repatriación Sanitaria"
+    ],
+    "deducible_pct": 0,
+    "estado": "Vencida",
+    "agente_asignado": "Carlos Dzul Chi",
+    "siniestros_reportados": 0,
+    "renovacion_automatica": true,
+    "fecha_creacion_registro": "2025-12-24T01:59:57.414923"
+  },
+  {
+    "_id": "5a9e1e06-96ac-4484-80ee-e80472d20caf",
+    "numero_poliza": "POL-2024-100021",
+    "tipo_seguro": "Auto",
+    "aseguradora": "Seguros Yucatán Confianza",
+    "titular": {
+      "nombre": "Mónica Sánchez Laboy",
+      "rfc": "DEJW247451ORU",
+      "correo": "xvaldes@gmail.com",
+      "telefono": "1754965137",
+      "direccion": {
+        "calle": "Retorno México 174 Edif. 612 , Depto. 004",
+        "municipio": "Valladolid",
+        "estado": "Yucatán",
+        "codigo_postal": "11382-6758"
+      },
+      "fecha_nacimiento": "1974-12-06"
+    },
+    "vigencia": {
+      "fecha_inicio": "2024-12-28",
+      "fecha_fin": "2026-12-18",
+      "meses": 24
+    },
+    "prima": {
+      "monto_mensual": 3525.29,
+      "moneda": "MXN",
+      "forma_pago": "Semestral"
+    },
+    "suma_asegurada": 736789.87,
+    "coberturas": [
+      "Cristales",
+      "Daños Materiales",
+      "Asistencia Vial",
+      "Responsabilidad Civil",
+      "Robo Total",
+      "Gastos Médicos Ocupantes"
+    ],
+    "deducible_pct": 5,
+    "estado": "En renovación",
+    "agente_asignado": "Rodrigo Balam Chan",
+    "siniestros_reportados": 0,
+    "renovacion_automatica": true,
+    "fecha_creacion_registro": "2025-11-05T14:30:28.019788"
+  },
+  {
+    "_id": "1117f8d5-957c-4af9-be1b-694188c90ea0",
+    "numero_poliza": "POL-2026-100022",
+    "tipo_seguro": "Salud (Gastos Médicos Mayores)",
+    "aseguradora": "Quálitas Compañía de Seguros",
+    "titular": {
+      "nombre": "Luis Manuel Bruno Saiz Pantoja",
+      "rfc": "PXGR405377XIP",
+      "correo": "cornelio64@gmail.com",
+      "telefono": "9005329318",
+      "direccion": {
+        "calle": "Cerrada Islas Marshall 904 228",
+        "municipio": "Tizimín",
+        "estado": "Yucatán",
+        "codigo_postal": "21020-5395"
+      },
+      "fecha_nacimiento": "1951-07-15"
+    },
+    "vigencia": {
+      "fecha_inicio": "2026-06-12",
+      "fecha_fin": "2026-12-09",
+      "meses": 6
+    },
+    "prima": {
+      "monto_mensual": 4617.77,
+      "moneda": "MXN",
+      "forma_pago": "Trimestral"
+    },
+    "suma_asegurada": 3789261.85,
+    "coberturas": [
+      "Cirugía",
+      "Medicamentos",
+      "Consulta Médica"
+    ],
+    "deducible_pct": 3,
+    "estado": "En renovación",
+    "agente_asignado": "José Luis Pech Uc",
+    "siniestros_reportados": 3,
+    "renovacion_automatica": false,
+    "fecha_creacion_registro": "2024-06-01T01:17:43.209567"
+  },
+  {
+    "_id": "2e361bdb-28cf-4970-b5d7-a4e70d258cd3",
+    "numero_poliza": "POL-2025-100023",
+    "tipo_seguro": "Hogar",
+    "aseguradora": "Quálitas Compañía de Seguros",
+    "titular": {
+      "nombre": "Luis Miguel Ramón Carrera Barela",
+      "rfc": "CGON775891CUY",
+      "correo": "fabiola00@yahoo.com",
+      "telefono": "7115921249",
+      "direccion": {
+        "calle": "Retorno Norte Rendón 961 Edif. 183 , Depto. 673",
+        "municipio": "Mérida",
+        "estado": "Yucatán",
+        "codigo_postal": "57661-5654"
+      },
+      "fecha_nacimiento": "1972-04-30"
+    },
+    "vigencia": {
+      "fecha_inicio": "2025-10-18",
+      "fecha_fin": "2027-10-08",
+      "meses": 24
+    },
+    "prima": {
+      "monto_mensual": 539.7,
+      "moneda": "MXN",
+      "forma_pago": "Anual"
+    },
+    "suma_asegurada": 682108.89,
+    "coberturas": [
+      "Incendio",
+      "Cristales y Cancelería",
+      "Robo con Violencia",
+      "Fenómenos Hidrometeorológicos"
+    ],
+    "deducible_pct": 3,
+    "estado": "En renovación",
+    "agente_asignado": "Gabriela Novelo Aguilar",
+    "siniestros_reportados": 0,
+    "renovacion_automatica": true,
+    "fecha_creacion_registro": "2024-01-29T12:50:24.756752"
+  },
+  {
+    "_id": "c17ec97a-223f-42e0-9568-22bfb0a22e3c",
+    "numero_poliza": "POL-2026-100024",
+    "tipo_seguro": "Salud (Gastos Médicos Mayores)",
+    "aseguradora": "Grupo Nacional Provincial",
+    "titular": {
+      "nombre": "Andrea Arcelia Briones Cabán",
+      "rfc": "LJJV615280QHA",
+      "correo": "violeta60@yahoo.com",
+      "telefono": "8327315851",
+      "direccion": {
+        "calle": "Eje vial República de Macedonia del Norte 980 Edif. 940 , Depto. 244",
+        "municipio": "Umán",
+        "estado": "Yucatán",
+        "codigo_postal": "50229-6120"
+      },
+      "fecha_nacimiento": "1955-12-10"
+    },
+    "vigencia": {
+      "fecha_inicio": "2026-07-10",
+      "fecha_fin": "2028-06-29",
+      "meses": 24
+    },
+    "prima": {
+      "monto_mensual": 6597.33,
+      "moneda": "MXN",
+      "forma_pago": "Semestral"
+    },
+    "suma_asegurada": 5362087.87,
+    "coberturas": [
+      "Hospitalización",
+      "Medicamentos",
+      "Terapia Intensiva",
+      "Consulta Médica"
+    ],
+    "deducible_pct": 0,
+    "estado": "Activa",
+    "agente_asignado": "Fernanda Interián Poot",
+    "siniestros_reportados": 0,
+    "renovacion_automatica": false,
+    "fecha_creacion_registro": "2025-03-18T13:06:12.475740"
+  },
+  {
+    "_id": "24e101ba-7853-4304-80b8-81aea2e76e9f",
+    "numero_poliza": "POL-2025-100025",
+    "tipo_seguro": "Hogar",
+    "aseguradora": "MetLife México",
+    "titular": {
+      "nombre": "Linda María Mondragón",
+      "rfc": "FDJK254599WND",
+      "correo": "juradoesparta@hotmail.com",
+      "telefono": "6438156149",
+      "direccion": {
+        "calle": "Andador México 900 Interior 343",
+        "municipio": "Valladolid",
+        "estado": "Yucatán",
+        "codigo_postal": "44510"
+      },
+      "fecha_nacimiento": "1979-06-21"
+    },
+    "vigencia": {
+      "fecha_inicio": "2025-02-16",
+      "fecha_fin": "2026-02-11",
+      "meses": 12
+    },
+    "prima": {
+      "monto_mensual": 1427.15,
+      "moneda": "MXN",
+      "forma_pago": "Semestral"
+    },
+    "suma_asegurada": 757593.96,
+    "coberturas": [
+      "Robo con Violencia",
+      "Fenómenos Hidrometeorológicos",
+      "Responsabilidad Civil Familiar"
+    ],
+    "deducible_pct": 0,
+    "estado": "En renovación",
+    "agente_asignado": "Fernanda Interián Poot",
+    "siniestros_reportados": 0,
+    "renovacion_automatica": false,
+    "fecha_creacion_registro": "2024-11-29T03:54:25.501088"
+  },
+  {
+    "_id": "923e8f99-a222-4332-bef1-8307767c6e84",
+    "numero_poliza": "POL-2025-100026",
+    "tipo_seguro": "Viaje",
+    "aseguradora": "Seguros Monterrey New York Life",
+    "titular": {
+      "nombre": "Juan Renato Godínez Sanches",
+      "rfc": "BDEU851606KBK",
+      "correo": "sperales@gmail.com",
+      "telefono": "9751613696",
+      "direccion": {
+        "calle": "Circunvalación Norte García 218 Interior 188",
+        "municipio": "Valladolid",
+        "estado": "Yucatán",
+        "codigo_postal": "55231"
+      },
+      "fecha_nacimiento": "1959-02-11"
+    },
+    "vigencia": {
+      "fecha_inicio": "2025-09-13",
+      "fecha_fin": "2026-09-08",
+      "meses": 12
+    },
+    "prima": {
+      "monto_mensual": 1007.68,
+      "moneda": "MXN",
+      "forma_pago": "Semestral"
+    },
+    "suma_asegurada": 281953.4,
+    "coberturas": [
+      "Repatriación Sanitaria",
+      "Cancelación de Viaje",
+      "Gastos Médicos en el Extranjero"
+    ],
+    "deducible_pct": 10,
+    "estado": "En renovación",
+    "agente_asignado": "Carlos Dzul Chi",
+    "siniestros_reportados": 0,
+    "renovacion_automatica": true,
+    "fecha_creacion_registro": "2024-03-18T10:33:48.605881"
+  },
+  {
+    "_id": "d55ba9a0-7fbd-4f76-b390-2f71c8532abd",
+    "numero_poliza": "POL-2024-100027",
+    "tipo_seguro": "Hogar",
+    "aseguradora": "Seguros Monterrey New York Life",
+    "titular": {
+      "nombre": "Srita. Socorro Benítez",
+      "rfc": "RKPO277997NUO",
+      "correo": "israel71@yahoo.com",
+      "telefono": "0581477005",
+      "direccion": {
+        "calle": "Viaducto Bustamante 986 Edif. 798 , Depto. 079",
+        "municipio": "Ticul",
+        "estado": "Yucatán",
+        "codigo_postal": "59782"
+      },
+      "fecha_nacimiento": "2006-03-03"
+    },
+    "vigencia": {
+      "fecha_inicio": "2024-08-18",
+      "fecha_fin": "2025-08-13",
+      "meses": 12
+    },
+    "prima": {
+      "monto_mensual": 1837.04,
+      "moneda": "MXN",
+      "forma_pago": "Mensual"
+    },
+    "suma_asegurada": 819270.21,
+    "coberturas": [
+      "Incendio",
+      "Robo con Violencia"
+    ],
+    "deducible_pct": 10,
+    "estado": "Vencida",
+    "agente_asignado": "Rodrigo Balam Chan",
+    "siniestros_reportados": 1,
+    "renovacion_automatica": false,
+    "fecha_creacion_registro": "2024-12-20T22:23:02.439265"
+  },
+  {
+    "_id": "4e087662-7d8a-47ba-a2da-d20ed5c9fb8c",
+    "numero_poliza": "POL-2025-100028",
+    "tipo_seguro": "Salud (Gastos Médicos Mayores)",
+    "aseguradora": "Grupo Nacional Provincial",
+    "titular": {
+      "nombre": "Yeni Bravo Santana",
+      "rfc": "HNKX203778XSY",
+      "correo": "rmireles@hotmail.com",
+      "telefono": "1864492519",
+      "direccion": {
+        "calle": "Circunvalación Sonora 914 865",
+        "municipio": "Valladolid",
+        "estado": "Yucatán",
+        "codigo_postal": "81685"
+      },
+      "fecha_nacimiento": "1951-09-05"
+    },
+    "vigencia": {
+      "fecha_inicio": "2025-02-13",
+      "fecha_fin": "2026-02-08",
+      "meses": 12
+    },
+    "prima": {
+      "monto_mensual": 10139.04,
+      "moneda": "MXN",
+      "forma_pago": "Anual"
+    },
+    "suma_asegurada": 1351528.7,
+    "coberturas": [
+      "Hospitalización",
+      "Medicamentos"
+    ],
+    "deducible_pct": 2,
+    "estado": "Vencida",
+    "agente_asignado": "José Luis Pech Uc",
+    "siniestros_reportados": 0,
+    "renovacion_automatica": false,
+    "fecha_creacion_registro": "2024-07-18T17:11:21.097090"
+  },
+  {
+    "_id": "8ae286d4-a3f4-4288-9cfa-a32c14414f6b",
+    "numero_poliza": "POL-2025-100029",
+    "tipo_seguro": "Viaje",
+    "aseguradora": "AXA Seguros",
+    "titular": {
+      "nombre": "Jorge Ruelas",
+      "rfc": "YGGX332214IVH",
+      "correo": "miramontesrebeca@gmail.com",
+      "telefono": "9270653794",
+      "direccion": {
+        "calle": "Privada Filipinas 735 Interior 977",
+        "municipio": "Izamal",
+        "estado": "Yucatán",
+        "codigo_postal": "68862-3924"
+      },
+      "fecha_nacimiento": "1953-08-24"
+    },
+    "vigencia": {
+      "fecha_inicio": "2025-07-26",
+      "fecha_fin": "2027-07-16",
+      "meses": 24
+    },
+    "prima": {
+      "monto_mensual": 767.58,
+      "moneda": "MXN",
+      "forma_pago": "Trimestral"
+    },
+    "suma_asegurada": 427938.3,
+    "coberturas": [
+      "Repatriación Sanitaria",
+      "Cancelación de Viaje",
+      "Pérdida de Equipaje"
+    ],
+    "deducible_pct": 3,
+    "estado": "Activa",
+    "agente_asignado": "Emilio Ku Tun",
+    "siniestros_reportados": 0,
+    "renovacion_automatica": false,
+    "fecha_creacion_registro": "2025-01-22T21:04:43.315427"
+  },
+  {
+    "_id": "979ecd2c-dacb-4c24-820f-a8b8b53e98fc",
+    "numero_poliza": "POL-2024-100030",
+    "tipo_seguro": "Salud (Gastos Médicos Mayores)",
+    "aseguradora": "AXA Seguros",
+    "titular": {
+      "nombre": "Nelly Candelaria Sevilla",
+      "rfc": "GJBF141247OCW",
+      "correo": "pedrozacarlos@yahoo.com",
+      "telefono": "5305152204",
+      "direccion": {
+        "calle": "Peatonal Micronesia 010 Edif. 432 , Depto. 898",
+        "municipio": "Tizimín",
+        "estado": "Yucatán",
+        "codigo_postal": "14341-0369"
+      },
+      "fecha_nacimiento": "1977-02-17"
+    },
+    "vigencia": {
+      "fecha_inicio": "2024-03-20",
+      "fecha_fin": "2025-03-15",
+      "meses": 12
+    },
+    "prima": {
+      "monto_mensual": 6138.84,
+      "moneda": "MXN",
+      "forma_pago": "Trimestral"
+    },
+    "suma_asegurada": 5944933.99,
+    "coberturas": [
+      "Consulta Médica",
+      "Terapia Intensiva",
+      "Hospitalización",
+      "Medicamentos"
+    ],
+    "deducible_pct": 0,
+    "estado": "Vencida",
+    "agente_asignado": "Gabriela Novelo Aguilar",
+    "siniestros_reportados": 0,
+    "renovacion_automatica": false,
+    "fecha_creacion_registro": "2023-12-14T18:06:46.005548"
+  },
+  {
+    "_id": "e4cf20cc-48a4-47cf-869a-c71766048af3",
+    "numero_poliza": "POL-2024-100031",
+    "tipo_seguro": "Salud (Gastos Médicos Mayores)",
+    "aseguradora": "Seguros Atlas",
+    "titular": {
+      "nombre": "Perla Nancy Alemán Serrato",
+      "rfc": "NWPK932460ALQ",
+      "correo": "soriaarcelia@gmail.com",
+      "telefono": "6540515319",
+      "direccion": {
+        "calle": "Andador Jordania 527 Edif. 722 , Depto. 170",
+        "municipio": "Kanasín",
+        "estado": "Yucatán",
+        "codigo_postal": "30305-4868"
+      },
+      "fecha_nacimiento": "1978-01-28"
+    },
+    "vigencia": {
+      "fecha_inicio": "2024-03-04",
+      "fecha_fin": "2025-02-27",
+      "meses": 12
+    },
+    "prima": {
+      "monto_mensual": 9658.01,
+      "moneda": "MXN",
+      "forma_pago": "Anual"
+    },
+    "suma_asegurada": 4767543.97,
+    "coberturas": [
+      "Maternidad",
+      "Hospitalización",
+      "Medicamentos",
+      "Cirugía",
+      "Terapia Intensiva"
+    ],
+    "deducible_pct": 10,
+    "estado": "Cancelada",
+    "agente_asignado": "Rodrigo Balam Chan",
+    "siniestros_reportados": 0,
+    "renovacion_automatica": false,
+    "fecha_creacion_registro": "2023-09-24T09:52:42.058520"
+  },
+  {
+    "_id": "204269f8-8752-4b6d-bc8e-26fe4ee53edc",
+    "numero_poliza": "POL-2025-100032",
+    "tipo_seguro": "Salud (Gastos Médicos Mayores)",
+    "aseguradora": "AXA Seguros",
+    "titular": {
+      "nombre": "Hugo Munguía",
+      "rfc": "ZVCY054156VLF",
+      "correo": "znazario@hotmail.com",
+      "telefono": "6928451154",
+      "direccion": {
+        "calle": "Retorno Norte de la Crúz 757 Edif. 059 , Depto. 640",
+        "municipio": "Ticul",
+        "estado": "Yucatán",
+        "codigo_postal": "65820"
+      },
+      "fecha_nacimiento": "1958-11-25"
+    },
+    "vigencia": {
+      "fecha_inicio": "2025-05-12",
+      "fecha_fin": "2025-11-08",
+      "meses": 6
+    },
+    "prima": {
+      "monto_mensual": 7574.17,
+      "moneda": "MXN",
+      "forma_pago": "Anual"
+    },
+    "suma_asegurada": 5143249.43,
+    "coberturas": [
+      "Terapia Intensiva",
+      "Medicamentos",
+      "Cirugía",
+      "Maternidad"
+    ],
+    "deducible_pct": 0,
+    "estado": "Cancelada",
+    "agente_asignado": "José Luis Pech Uc",
+    "siniestros_reportados": 0,
+    "renovacion_automatica": true,
+    "fecha_creacion_registro": "2025-06-11T00:21:59.132549"
+  },
+  {
+    "_id": "230cdf03-c20b-4758-8b57-7668c07acd3b",
+    "numero_poliza": "POL-2024-100033",
+    "tipo_seguro": "Salud (Gastos Médicos Mayores)",
+    "aseguradora": "MetLife México",
+    "titular": {
+      "nombre": "Alma Camila Barrera Gracia",
+      "rfc": "JRCX556909XCW",
+      "correo": "velahernan@hotmail.com",
+      "telefono": "3102786814",
+      "direccion": {
+        "calle": "Calzada Norte Salas 121 727",
+        "municipio": "Kanasín",
+        "estado": "Yucatán",
+        "codigo_postal": "55188"
+      },
+      "fecha_nacimiento": "1967-06-18"
+    },
+    "vigencia": {
+      "fecha_inicio": "2024-07-05",
+      "fecha_fin": "2025-01-01",
+      "meses": 6
+    },
+    "prima": {
+      "monto_mensual": 9644.09,
+      "moneda": "MXN",
+      "forma_pago": "Anual"
+    },
+    "suma_asegurada": 2765900.72,
+    "coberturas": [
+      "Consulta Médica",
+      "Cirugía",
+      "Medicamentos",
+      "Maternidad",
+      "Terapia Intensiva"
+    ],
+    "deducible_pct": 0,
+    "estado": "Cancelada",
+    "agente_asignado": "Emilio Ku Tun",
+    "siniestros_reportados": 0,
+    "renovacion_automatica": true,
+    "fecha_creacion_registro": "2024-07-08T22:53:47.119661"
+  },
+  {
+    "_id": "b2ae4901-1817-4022-9fa5-b8e2192058c2",
+    "numero_poliza": "POL-2024-100034",
+    "tipo_seguro": "Hogar",
+    "aseguradora": "Grupo Nacional Provincial",
+    "titular": {
+      "nombre": "Eric José Eduardo Sauceda Garrido",
+      "rfc": "XJKX132370DZJ",
+      "correo": "perlabriseno@gmail.com",
+      "telefono": "6691251778",
+      "direccion": {
+        "calle": "Privada Singapur 226 Edif. 801 , Depto. 824",
+        "municipio": "Mérida",
+        "estado": "Yucatán",
+        "codigo_postal": "25358"
+      },
+      "fecha_nacimiento": "2002-07-12"
+    },
+    "vigencia": {
+      "fecha_inicio": "2024-08-17",
+      "fecha_fin": "2025-02-13",
+      "meses": 6
+    },
+    "prima": {
+      "monto_mensual": 1437.34,
+      "moneda": "MXN",
+      "forma_pago": "Trimestral"
+    },
+    "suma_asegurada": 407776.22,
+    "coberturas": [
+      "Incendio",
+      "Robo con Violencia"
+    ],
+    "deducible_pct": 0,
+    "estado": "En renovación",
+    "agente_asignado": "Rodrigo Balam Chan",
+    "siniestros_reportados": 0,
+    "renovacion_automatica": false,
+    "fecha_creacion_registro": "2026-02-27T04:36:25.915987"
+  },
+  {
+    "_id": "164bf25d-f29f-4c17-9993-023c12fe9aa0",
+    "numero_poliza": "POL-2024-100035",
+    "tipo_seguro": "Hogar",
+    "aseguradora": "GNP Seguros",
+    "titular": {
+      "nombre": "Dr. Rodolfo Laureano",
+      "rfc": "PKLL249818JKQ",
+      "correo": "marisol00@gmail.com",
+      "telefono": "9690784473",
+      "direccion": {
+        "calle": "Pasaje Coahuila de Zaragoza 027 Edif. 677 , Depto. 359",
+        "municipio": "Ticul",
+        "estado": "Yucatán",
+        "codigo_postal": "55562"
+      },
+      "fecha_nacimiento": "1994-09-27"
+    },
+    "vigencia": {
+      "fecha_inicio": "2024-06-20",
+      "fecha_fin": "2026-06-10",
+      "meses": 24
+    },
+    "prima": {
+      "monto_mensual": 394.94,
+      "moneda": "MXN",
+      "forma_pago": "Semestral"
+    },
+    "suma_asegurada": 969745.91,
+    "coberturas": [
+      "Robo con Violencia",
+      "Responsabilidad Civil Familiar"
+    ],
+    "deducible_pct": 5,
+    "estado": "En renovación",
+    "agente_asignado": "Gabriela Novelo Aguilar",
+    "siniestros_reportados": 2,
+    "renovacion_automatica": true,
+    "fecha_creacion_registro": "2025-03-01T13:25:42.409432"
+  },
+  {
+    "_id": "d4ecbf88-0b65-4218-a81e-4b977cbc5ab3",
+    "numero_poliza": "POL-2025-100036",
+    "tipo_seguro": "Auto",
+    "aseguradora": "Seguros Yucatán Confianza",
+    "titular": {
+      "nombre": "Jaime Gerardo Robledo",
+      "rfc": "DSYN147321APK",
+      "correo": "mitzy53@gmail.com",
+      "telefono": "4701687339",
+      "direccion": {
+        "calle": "Andador Lerma 974 Interior 801",
+        "municipio": "Umán",
+        "estado": "Yucatán",
+        "codigo_postal": "24565-0609"
+      },
+      "fecha_nacimiento": "1983-03-17"
+    },
+    "vigencia": {
+      "fecha_inicio": "2025-08-29",
+      "fecha_fin": "2026-08-24",
+      "meses": 12
+    },
+    "prima": {
+      "monto_mensual": 2771.16,
+      "moneda": "MXN",
+      "forma_pago": "Semestral"
+    },
+    "suma_asegurada": 201717.55,
+    "coberturas": [
+      "Cristales",
+      "Asistencia Vial",
+      "Responsabilidad Civil",
+      "Robo Total"
+    ],
+    "deducible_pct": 3,
+    "estado": "Activa",
+    "agente_asignado": "Mariana Ortiz Cetina",
+    "siniestros_reportados": 1,
+    "renovacion_automatica": false,
+    "fecha_creacion_registro": "2024-09-15T12:14:27.273591"
+  },
+  {
+    "_id": "9ebd760f-81b3-48a1-ab1e-911aef5090ff",
+    "numero_poliza": "POL-2025-100037",
+    "tipo_seguro": "Auto",
+    "aseguradora": "Seguros Monterrey New York Life",
+    "titular": {
+      "nombre": "Sr. Juan Carlos Santana",
+      "rfc": "IGZX784991YVJ",
+      "correo": "hugo39@hotmail.com",
+      "telefono": "0257872982",
+      "direccion": {
+        "calle": "Callejón Sonora 495 Edif. 888 , Depto. 794",
+        "municipio": "Izamal",
+        "estado": "Yucatán",
+        "codigo_postal": "05516-9409"
+      },
+      "fecha_nacimiento": "1978-02-23"
+    },
+    "vigencia": {
+      "fecha_inicio": "2025-03-19",
+      "fecha_fin": "2026-03-14",
+      "meses": 12
+    },
+    "prima": {
+      "monto_mensual": 2411.63,
+      "moneda": "MXN",
+      "forma_pago": "Semestral"
+    },
+    "suma_asegurada": 391728.44,
+    "coberturas": [
+      "Cristales",
+      "Daños Materiales",
+      "Gastos Médicos Ocupantes",
+      "Responsabilidad Civil",
+      "Asistencia Vial"
+    ],
+    "deducible_pct": 2,
+    "estado": "En renovación",
+    "agente_asignado": "José Luis Pech Uc",
+    "siniestros_reportados": 0,
+    "renovacion_automatica": false,
+    "fecha_creacion_registro": "2026-07-09T22:10:49.957313"
+  },
+  {
+    "_id": "a73c186a-fb30-4881-a2ea-2cf872bab226",
+    "numero_poliza": "POL-2026-100038",
+    "tipo_seguro": "Vida",
+    "aseguradora": "AXA Seguros",
+    "titular": {
+      "nombre": "Lic. Elisa Ávalos",
+      "rfc": "JRPC972896KSH",
+      "correo": "alfonsoquintana@yahoo.com",
+      "telefono": "6897028385",
+      "direccion": {
+        "calle": "Continuación Sur Rico 585 Edif. 497 , Depto. 334",
+        "municipio": "Izamal",
+        "estado": "Yucatán",
+        "codigo_postal": "34437-5758"
+      },
+      "fecha_nacimiento": "2004-10-10"
+    },
+    "vigencia": {
+      "fecha_inicio": "2026-02-07",
+      "fecha_fin": "2027-02-02",
+      "meses": 12
+    },
+    "prima": {
+      "monto_mensual": 993.94,
+      "moneda": "MXN",
+      "forma_pago": "Semestral"
+    },
+    "suma_asegurada": 1218914.88,
+    "coberturas": [
+      "Fallecimiento",
+      "Invalidez Total y Permanente",
+      "Enfermedades Graves"
+    ],
+    "deducible_pct": 10,
+    "estado": "En renovación",
+    "agente_asignado": "Fernanda Interián Poot",
+    "siniestros_reportados": 0,
+    "renovacion_automatica": true,
+    "fecha_creacion_registro": "2026-01-02T19:50:56.497055"
+  },
+  {
+    "_id": "610e70a4-4822-4f78-beb3-2ea9a863c9be",
+    "numero_poliza": "POL-2024-100039",
+    "tipo_seguro": "Auto",
+    "aseguradora": "Quálitas Compañía de Seguros",
+    "titular": {
+      "nombre": "Ing. Cornelio Vela",
+      "rfc": "CSTF866524WCP",
+      "correo": "hermelinda33@hotmail.com",
+      "telefono": "1993308330",
+      "direccion": {
+        "calle": "Continuación Norte Camarillo 208 Edif. 267 , Depto. 734",
+        "municipio": "Tizimín",
+        "estado": "Yucatán",
+        "codigo_postal": "40193-8026"
+      },
+      "fecha_nacimiento": "2001-10-16"
+    },
+    "vigencia": {
+      "fecha_inicio": "2024-09-04",
+      "fecha_fin": "2025-08-30",
+      "meses": 12
+    },
+    "prima": {
+      "monto_mensual": 2296.28,
+      "moneda": "MXN",
+      "forma_pago": "Trimestral"
+    },
+    "suma_asegurada": 379654.52,
+    "coberturas": [
+      "Daños Materiales",
+      "Gastos Médicos Ocupantes",
+      "Asistencia Vial",
+      "Cristales",
+      "Responsabilidad Civil",
+      "Robo Total"
+    ],
+    "deducible_pct": 10,
+    "estado": "Cancelada",
+    "agente_asignado": "Carlos Dzul Chi",
+    "siniestros_reportados": 0,
+    "renovacion_automatica": false,
+    "fecha_creacion_registro": "2024-02-23T21:36:59.506755"
+  },
+  {
+    "_id": "ea557e53-ecbc-40dc-9076-db7a3a8a1f3a",
+    "numero_poliza": "POL-2026-100040",
+    "tipo_seguro": "Salud (Gastos Médicos Mayores)",
+    "aseguradora": "Quálitas Compañía de Seguros",
+    "titular": {
+      "nombre": "Leonardo Saldivar Escamilla",
+      "rfc": "GVSD400499PIH",
+      "correo": "gcervantes@yahoo.com",
+      "telefono": "2742054932",
+      "direccion": {
+        "calle": "Periférico Norte Briseño 122 Interior 753",
+        "municipio": "Tizimín",
+        "estado": "Yucatán",
+        "codigo_postal": "46374"
+      },
+      "fecha_nacimiento": "2005-12-15"
+    },
+    "vigencia": {
+      "fecha_inicio": "2026-02-02",
+      "fecha_fin": "2028-01-23",
+      "meses": 24
+    },
+    "prima": {
+      "monto_mensual": 3646.23,
+      "moneda": "MXN",
+      "forma_pago": "Trimestral"
+    },
+    "suma_asegurada": 3208835.61,
+    "coberturas": [
+      "Terapia Intensiva",
+      "Medicamentos",
+      "Consulta Médica",
+      "Cirugía"
+    ],
+    "deducible_pct": 10,
+    "estado": "Activa",
+    "agente_asignado": "Andrea Sosa Canul",
+    "siniestros_reportados": 0,
+    "renovacion_automatica": false,
+    "fecha_creacion_registro": "2024-07-11T03:12:21.448340"
+  },
+  {
+    "_id": "fad2444a-e6cb-46dd-87c5-eff32e3ab5a5",
+    "numero_poliza": "POL-2026-100041",
+    "tipo_seguro": "Hogar",
+    "aseguradora": "Grupo Nacional Provincial",
+    "titular": {
+      "nombre": "Sra. Esperanza Murillo",
+      "rfc": "ZRGT301742XTS",
+      "correo": "lucerobarbara@hotmail.com",
+      "telefono": "2795687833",
+      "direccion": {
+        "calle": "Periférico Norte Bernal 108 Edif. 839 , Depto. 822",
+        "municipio": "Umán",
+        "estado": "Yucatán",
+        "codigo_postal": "87139-7187"
+      },
+      "fecha_nacimiento": "1997-07-11"
+    },
+    "vigencia": {
+      "fecha_inicio": "2026-01-11",
+      "fecha_fin": "2028-01-01",
+      "meses": 24
+    },
+    "prima": {
+      "monto_mensual": 664.02,
+      "moneda": "MXN",
+      "forma_pago": "Mensual"
+    },
+    "suma_asegurada": 1135023.11,
+    "coberturas": [
+      "Robo con Violencia",
+      "Responsabilidad Civil Familiar"
+    ],
+    "deducible_pct": 2,
+    "estado": "Activa",
+    "agente_asignado": "Fernanda Interián Poot",
+    "siniestros_reportados": 0,
+    "renovacion_automatica": true,
+    "fecha_creacion_registro": "2024-12-24T02:53:16.171938"
+  },
+  {
+    "_id": "f6fcc4ea-6764-464a-8c37-81c50ed90c2b",
+    "numero_poliza": "POL-2024-100042",
+    "tipo_seguro": "Viaje",
+    "aseguradora": "Seguros Monterrey New York Life",
+    "titular": {
+      "nombre": "Liliana Reyes",
+      "rfc": "ZQAV908740NLE",
+      "correo": "pinaana-maria@hotmail.com",
+      "telefono": "7046226567",
+      "direccion": {
+        "calle": "Avenida Sur Montero 286 823",
+        "municipio": "Izamal",
+        "estado": "Yucatán",
+        "codigo_postal": "04786"
+      },
+      "fecha_nacimiento": "1981-06-22"
+    },
+    "vigencia": {
+      "fecha_inicio": "2024-10-26",
+      "fecha_fin": "2025-10-21",
+      "meses": 12
+    },
+    "prima": {
+      "monto_mensual": 756.54,
+      "moneda": "MXN",
+      "forma_pago": "Trimestral"
+    },
+    "suma_asegurada": 484473.94,
+    "coberturas": [
+      "Gastos Médicos en el Extranjero",
+      "Repatriación Sanitaria",
+      "Pérdida de Equipaje"
+    ],
+    "deducible_pct": 3,
+    "estado": "En renovación",
+    "agente_asignado": "Emilio Ku Tun",
+    "siniestros_reportados": 0,
+    "renovacion_automatica": true,
+    "fecha_creacion_registro": "2026-02-02T10:59:29.865336"
+  },
+  {
+    "_id": "5ae9581a-6745-4279-8375-60667f63b72d",
+    "numero_poliza": "POL-2025-100043",
+    "tipo_seguro": "Salud (Gastos Médicos Mayores)",
+    "aseguradora": "Quálitas Compañía de Seguros",
+    "titular": {
+      "nombre": "Maximiliano Montemayor",
+      "rfc": "NXBP243106NEG",
+      "correo": "ramonofelia@hotmail.com",
+      "telefono": "7383028439",
+      "direccion": {
+        "calle": "Cerrada Oaxaca 836 440",
+        "municipio": "Progreso",
+        "estado": "Yucatán",
+        "codigo_postal": "68705"
+      },
+      "fecha_nacimiento": "2005-03-26"
+    },
+    "vigencia": {
+      "fecha_inicio": "2025-05-18",
+      "fecha_fin": "2025-11-14",
+      "meses": 6
+    },
+    "prima": {
+      "monto_mensual": 11942.22,
+      "moneda": "MXN",
+      "forma_pago": "Mensual"
+    },
+    "suma_asegurada": 4906511.24,
+    "coberturas": [
+      "Cirugía",
+      "Terapia Intensiva"
+    ],
+    "deducible_pct": 5,
+    "estado": "En renovación",
+    "agente_asignado": "Rodrigo Balam Chan",
+    "siniestros_reportados": 1,
+    "renovacion_automatica": false,
+    "fecha_creacion_registro": "2025-08-19T21:20:02.456923"
+  },
+  {
+    "_id": "92086f21-94c4-4f25-a011-e829b88b0b34",
+    "numero_poliza": "POL-2026-100044",
+    "tipo_seguro": "Salud (Gastos Médicos Mayores)",
+    "aseguradora": "Grupo Nacional Provincial",
+    "titular": {
+      "nombre": "Guadalupe Peña",
+      "rfc": "EPOT624628TJZ",
+      "correo": "jbaeza@yahoo.com",
+      "telefono": "6343517518",
+      "direccion": {
+        "calle": "Circuito Ocasio 990 Edif. 139 , Depto. 837",
+        "municipio": "Kanasín",
+        "estado": "Yucatán",
+        "codigo_postal": "54033"
+      },
+      "fecha_nacimiento": "2006-06-03"
+    },
+    "vigencia": {
+      "fecha_inicio": "2026-07-19",
+      "fecha_fin": "2027-07-14",
+      "meses": 12
+    },
+    "prima": {
+      "monto_mensual": 8774.07,
+      "moneda": "MXN",
+      "forma_pago": "Trimestral"
+    },
+    "suma_asegurada": 2679056.24,
+    "coberturas": [
+      "Medicamentos",
+      "Consulta Médica",
+      "Hospitalización",
+      "Maternidad",
+      "Terapia Intensiva",
+      "Cirugía"
+    ],
+    "deducible_pct": 10,
+    "estado": "Activa",
+    "agente_asignado": "José Luis Pech Uc",
+    "siniestros_reportados": 0,
+    "renovacion_automatica": false,
+    "fecha_creacion_registro": "2023-12-21T19:56:55.003070"
+  },
+  {
+    "_id": "cb3efd4a-b729-4cec-a115-03a1c276bd94",
+    "numero_poliza": "POL-2025-100045",
+    "tipo_seguro": "Salud (Gastos Médicos Mayores)",
+    "aseguradora": "Quálitas Compañía de Seguros",
+    "titular": {
+      "nombre": "Elvira Victoria Zayas Flores",
+      "rfc": "DIPW638546TQX",
+      "correo": "grobledo@hotmail.com",
+      "telefono": "5609320489",
+      "direccion": {
+        "calle": "Calle Hidalgo 369 Interior 378",
+        "municipio": "Izamal",
+        "estado": "Yucatán",
+        "codigo_postal": "47772-5228"
+      },
+      "fecha_nacimiento": "1978-12-10"
+    },
+    "vigencia": {
+      "fecha_inicio": "2025-12-06",
+      "fecha_fin": "2027-11-26",
+      "meses": 24
+    },
+    "prima": {
+      "monto_mensual": 3176.21,
+      "moneda": "MXN",
+      "forma_pago": "Trimestral"
+    },
+    "suma_asegurada": 7467377.31,
+    "coberturas": [
+      "Hospitalización",
+      "Cirugía",
+      "Consulta Médica",
+      "Medicamentos"
+    ],
+    "deducible_pct": 10,
+    "estado": "En renovación",
+    "agente_asignado": "Rodrigo Balam Chan",
+    "siniestros_reportados": 0,
+    "renovacion_automatica": true,
+    "fecha_creacion_registro": "2026-05-15T22:48:41.937439"
+  },
+  {
+    "_id": "b6e772ce-deba-48a9-a686-4fb15c334672",
+    "numero_poliza": "POL-2026-100046",
+    "tipo_seguro": "Vida",
+    "aseguradora": "Quálitas Compañía de Seguros",
+    "titular": {
+      "nombre": "Sara Bahena",
+      "rfc": "IOOE801006TJA",
+      "correo": "juanaresendez@yahoo.com",
+      "telefono": "7008860084",
+      "direccion": {
+        "calle": "Periférico Posada 118 233",
+        "municipio": "Ticul",
+        "estado": "Yucatán",
+        "codigo_postal": "54615-6793"
+      },
+      "fecha_nacimiento": "2008-01-21"
+    },
+    "vigencia": {
+      "fecha_inicio": "2026-07-19",
+      "fecha_fin": "2027-07-14",
+      "meses": 12
+    },
+    "prima": {
+      "monto_mensual": 2497.08,
+      "moneda": "MXN",
+      "forma_pago": "Semestral"
+    },
+    "suma_asegurada": 1485714.31,
+    "coberturas": [
+      "Fallecimiento",
+      "Doble Indemnización por Accidente"
+    ],
+    "deducible_pct": 5,
+    "estado": "Activa",
+    "agente_asignado": "Fernanda Interián Poot",
+    "siniestros_reportados": 0,
+    "renovacion_automatica": false,
+    "fecha_creacion_registro": "2024-04-18T18:16:59.084547"
+  },
+  {
+    "_id": "c93cb3a2-856e-4114-bc8d-1f8713414573",
+    "numero_poliza": "POL-2025-100047",
+    "tipo_seguro": "Viaje",
+    "aseguradora": "Seguros Atlas",
+    "titular": {
+      "nombre": "Alejandro Bernabé Palomino",
+      "rfc": "SKFF668700BPY",
+      "correo": "martha18@gmail.com",
+      "telefono": "4014890250",
+      "direccion": {
+        "calle": "Diagonal Belice 293 Interior 968",
+        "municipio": "Ticul",
+        "estado": "Yucatán",
+        "codigo_postal": "62185-0163"
+      },
+      "fecha_nacimiento": "1999-04-07"
+    },
+    "vigencia": {
+      "fecha_inicio": "2025-07-06",
+      "fecha_fin": "2026-07-01",
+      "meses": 12
+    },
+    "prima": {
+      "monto_mensual": 537.92,
+      "moneda": "MXN",
+      "forma_pago": "Mensual"
+    },
+    "suma_asegurada": 153015.99,
+    "coberturas": [
+      "Gastos Médicos en el Extranjero",
+      "Pérdida de Equipaje"
+    ],
+    "deducible_pct": 10,
+    "estado": "Cancelada",
+    "agente_asignado": "Mariana Ortiz Cetina",
+    "siniestros_reportados": 3,
+    "renovacion_automatica": false,
+    "fecha_creacion_registro": "2024-08-22T11:30:52.152090"
+  },
+  {
+    "_id": "56d9c613-029e-49e6-827e-aced72316c1d",
+    "numero_poliza": "POL-2024-100048",
+    "tipo_seguro": "Viaje",
+    "aseguradora": "Seguros Monterrey New York Life",
+    "titular": {
+      "nombre": "Lic. Karla Mena",
+      "rfc": "JYBL047735RLQ",
+      "correo": "xbriones@hotmail.com",
+      "telefono": "4262655110",
+      "direccion": {
+        "calle": "Corredor Norte Canales 126 788",
+        "municipio": "Progreso",
+        "estado": "Yucatán",
+        "codigo_postal": "10158-1995"
+      },
+      "fecha_nacimiento": "2000-09-18"
+    },
+    "vigencia": {
+      "fecha_inicio": "2024-02-11",
+      "fecha_fin": "2025-02-05",
+      "meses": 12
+    },
+    "prima": {
+      "monto_mensual": 790.51,
+      "moneda": "MXN",
+      "forma_pago": "Anual"
+    },
+    "suma_asegurada": 199988.78,
+    "coberturas": [
+      "Repatriación Sanitaria",
+      "Pérdida de Equipaje",
+      "Gastos Médicos en el Extranjero",
+      "Cancelación de Viaje"
+    ],
+    "deducible_pct": 0,
+    "estado": "Cancelada",
+    "agente_asignado": "Andrea Sosa Canul",
+    "siniestros_reportados": 0,
+    "renovacion_automatica": false,
+    "fecha_creacion_registro": "2023-08-28T19:22:34.577912"
+  },
+  {
+    "_id": "47e02748-dff5-41e5-8294-8859c71604f7",
+    "numero_poliza": "POL-2025-100049",
+    "tipo_seguro": "Hogar",
+    "aseguradora": "MetLife México",
+    "titular": {
+      "nombre": "Julia Antonia Valdivia",
+      "rfc": "IRTR398262FJE",
+      "correo": "elvialeal@yahoo.com",
+      "telefono": "4379937124",
+      "direccion": {
+        "calle": "Continuación Norte Mendoza 569 Interior 245",
+        "municipio": "Tekax",
+        "estado": "Yucatán",
+        "codigo_postal": "75265"
+      },
+      "fecha_nacimiento": "1967-07-11"
+    },
+    "vigencia": {
+      "fecha_inicio": "2025-11-09",
+      "fecha_fin": "2026-11-04",
+      "meses": 12
+    },
+    "prima": {
+      "monto_mensual": 1793.62,
+      "moneda": "MXN",
+      "forma_pago": "Mensual"
+    },
+    "suma_asegurada": 1072075.48,
+    "coberturas": [
+      "Incendio",
+      "Responsabilidad Civil Familiar",
+      "Robo con Violencia",
+      "Fenómenos Hidrometeorológicos",
+      "Cristales y Cancelería"
+    ],
+    "deducible_pct": 10,
+    "estado": "Activa",
+    "agente_asignado": "Emilio Ku Tun",
+    "siniestros_reportados": 0,
+    "renovacion_automatica": true,
+    "fecha_creacion_registro": "2025-09-14T18:21:02.416734"
+  },
+  {
+    "_id": "4f074640-9928-43a5-9591-09ec925dea7f",
+    "numero_poliza": "POL-2025-100050",
+    "tipo_seguro": "Viaje",
+    "aseguradora": "AXA Seguros",
+    "titular": {
+      "nombre": "Olivia Elvira Melgar Ocampo",
+      "rfc": "LILR465193XJB",
+      "correo": "cfuentes@yahoo.com",
+      "telefono": "4342661797",
+      "direccion": {
+        "calle": "Privada Sur Murillo 891 Edif. 135 , Depto. 290",
+        "municipio": "Kanasín",
+        "estado": "Yucatán",
+        "codigo_postal": "56101-4388"
+      },
+      "fecha_nacimiento": "1982-12-26"
+    },
+    "vigencia": {
+      "fecha_inicio": "2025-01-05",
+      "fecha_fin": "2026-12-26",
+      "meses": 24
+    },
+    "prima": {
+      "monto_mensual": 753.83,
+      "moneda": "MXN",
+      "forma_pago": "Anual"
+    },
+    "suma_asegurada": 104641.74,
+    "coberturas": [
+      "Repatriación Sanitaria",
+      "Gastos Médicos en el Extranjero",
+      "Cancelación de Viaje",
+      "Pérdida de Equipaje"
+    ],
+    "deducible_pct": 10,
+    "estado": "En renovación",
+    "agente_asignado": "Rodrigo Balam Chan",
+    "siniestros_reportados": 1,
+    "renovacion_automatica": false,
+    "fecha_creacion_registro": "2025-09-06T18:33:18.615036"
+  },
+  {
+    "_id": "60f14c89-aa4f-410a-839e-d174cd2e53d0",
+    "numero_poliza": "POL-2024-100051",
+    "tipo_seguro": "Viaje",
+    "aseguradora": "Seguros Monterrey New York Life",
+    "titular": {
+      "nombre": "Mateo Noriega",
+      "rfc": "BEGS679825AFH",
+      "correo": "andreamarrero@yahoo.com",
+      "telefono": "5717751401",
+      "direccion": {
+        "calle": "Viaducto Chiapas 238 Edif. 282 , Depto. 586",
+        "municipio": "Progreso",
+        "estado": "Yucatán",
+        "codigo_postal": "36226-6093"
+      },
+      "fecha_nacimiento": "1976-09-11"
+    },
+    "vigencia": {
+      "fecha_inicio": "2024-01-15",
+      "fecha_fin": "2026-01-04",
+      "meses": 24
+    },
+    "prima": {
+      "monto_mensual": 994.87,
+      "moneda": "MXN",
+      "forma_pago": "Trimestral"
+    },
+    "suma_asegurada": 274268.98,
+    "coberturas": [
+      "Pérdida de Equipaje",
+      "Gastos Médicos en el Extranjero"
+    ],
+    "deducible_pct": 3,
+    "estado": "Cancelada",
+    "agente_asignado": "Fernanda Interián Poot",
+    "siniestros_reportados": 0,
+    "renovacion_automatica": false,
+    "fecha_creacion_registro": "2024-11-27T22:55:22.814245"
+  },
+  {
+    "_id": "8cba1e6a-255f-4425-b6fc-f3d31e33adc3",
+    "numero_poliza": "POL-2024-100052",
+    "tipo_seguro": "Salud (Gastos Médicos Mayores)",
+    "aseguradora": "GNP Seguros",
+    "titular": {
+      "nombre": "Fidel Flórez Leiva",
+      "rfc": "UMDH191825QQF",
+      "correo": "norma69@yahoo.com",
+      "telefono": "9249912513",
+      "direccion": {
+        "calle": "Callejón Niño 286 Edif. 692 , Depto. 966",
+        "municipio": "Kanasín",
+        "estado": "Yucatán",
+        "codigo_postal": "78282"
+      },
+      "fecha_nacimiento": "1979-01-08"
+    },
+    "vigencia": {
+      "fecha_inicio": "2024-09-06",
+      "fecha_fin": "2025-09-01",
+      "meses": 12
+    },
+    "prima": {
+      "monto_mensual": 9840.41,
+      "moneda": "MXN",
+      "forma_pago": "Anual"
+    },
+    "suma_asegurada": 3379126.7,
+    "coberturas": [
+      "Medicamentos",
+      "Cirugía",
+      "Maternidad"
+    ],
+    "deducible_pct": 10,
+    "estado": "En renovación",
+    "agente_asignado": "Fernanda Interián Poot",
+    "siniestros_reportados": 1,
+    "renovacion_automatica": false,
+    "fecha_creacion_registro": "2024-01-16T00:16:08.159388"
+  },
+  {
+    "_id": "08898064-be08-47e4-a72b-5162ae8357e2",
+    "numero_poliza": "POL-2026-100053",
+    "tipo_seguro": "Hogar",
+    "aseguradora": "Seguros Atlas",
+    "titular": {
+      "nombre": "Margarita Avilés Muñoz",
+      "rfc": "GPFA072368RFA",
+      "correo": "ksaenz@gmail.com",
+      "telefono": "4384279788",
+      "direccion": {
+        "calle": "Circuito Tórrez 807 Interior 836",
+        "municipio": "Tekax",
+        "estado": "Yucatán",
+        "codigo_postal": "34074"
+      },
+      "fecha_nacimiento": "1970-11-02"
+    },
+    "vigencia": {
+      "fecha_inicio": "2026-05-07",
+      "fecha_fin": "2028-04-26",
+      "meses": 24
+    },
+    "prima": {
+      "monto_mensual": 1685.03,
+      "moneda": "MXN",
+      "forma_pago": "Anual"
+    },
+    "suma_asegurada": 819180.77,
+    "coberturas": [
+      "Fenómenos Hidrometeorológicos",
+      "Cristales y Cancelería",
+      "Robo con Violencia"
+    ],
+    "deducible_pct": 3,
+    "estado": "En renovación",
+    "agente_asignado": "Rodrigo Balam Chan",
+    "siniestros_reportados": 3,
+    "renovacion_automatica": true,
+    "fecha_creacion_registro": "2026-01-26T04:35:31.032519"
+  },
+  {
+    "_id": "25d068a2-0c04-449e-b86f-856fb7ab3752",
+    "numero_poliza": "POL-2025-100054",
+    "tipo_seguro": "Viaje",
+    "aseguradora": "Seguros Monterrey New York Life",
+    "titular": {
+      "nombre": "Bianca Elsa Fuentes Villalobos",
+      "rfc": "YNNZ596292DKW",
+      "correo": "norma82@yahoo.com",
+      "telefono": "8126042232",
+      "direccion": {
+        "calle": "Diagonal Noruega 946 671",
+        "municipio": "Motul",
+        "estado": "Yucatán",
+        "codigo_postal": "68457"
+      },
+      "fecha_nacimiento": "2005-09-26"
+    },
+    "vigencia": {
+      "fecha_inicio": "2025-01-27",
+      "fecha_fin": "2026-01-22",
+      "meses": 12
+    },
+    "prima": {
+      "monto_mensual": 693.99,
+      "moneda": "MXN",
+      "forma_pago": "Trimestral"
+    },
+    "suma_asegurada": 272897.89,
+    "coberturas": [
+      "Cancelación de Viaje",
+      "Repatriación Sanitaria"
+    ],
+    "deducible_pct": 0,
+    "estado": "Cancelada",
+    "agente_asignado": "Andrea Sosa Canul",
+    "siniestros_reportados": 0,
+    "renovacion_automatica": false,
+    "fecha_creacion_registro": "2024-08-07T21:40:10.229006"
+  },
+  {
+    "_id": "94c7b7e3-970b-4f82-887c-b7038602f12e",
+    "numero_poliza": "POL-2026-100055",
+    "tipo_seguro": "Auto",
+    "aseguradora": "Seguros Monterrey New York Life",
+    "titular": {
+      "nombre": "Bernabé Reynoso Muñiz",
+      "rfc": "FRUS186363VJK",
+      "correo": "martharubio@yahoo.com",
+      "telefono": "0127706324",
+      "direccion": {
+        "calle": "Avenida San Luis Potosí 152 Interior 064",
+        "municipio": "Kanasín",
+        "estado": "Yucatán",
+        "codigo_postal": "61103"
+      },
+      "fecha_nacimiento": "1978-04-11"
+    },
+    "vigencia": {
+      "fecha_inicio": "2026-06-14",
+      "fecha_fin": "2027-06-09",
+      "meses": 12
+    },
+    "prima": {
+      "monto_mensual": 2052.68,
+      "moneda": "MXN",
+      "forma_pago": "Anual"
+    },
+    "suma_asegurada": 637377.49,
+    "coberturas": [
+      "Gastos Médicos Ocupantes",
+      "Responsabilidad Civil",
+      "Daños Materiales",
+      "Cristales",
+      "Asistencia Vial",
+      "Robo Total"
+    ],
+    "deducible_pct": 3,
+    "estado": "Activa",
+    "agente_asignado": "Gabriela Novelo Aguilar",
+    "siniestros_reportados": 2,
+    "renovacion_automatica": false,
+    "fecha_creacion_registro": "2024-01-07T16:29:42.913982"
+  },
+  {
+    "_id": "47023f5e-7f20-4af0-8e79-cc4ae628cd00",
+    "numero_poliza": "POL-2024-100056",
+    "tipo_seguro": "Viaje",
+    "aseguradora": "GNP Seguros",
+    "titular": {
+      "nombre": "Rafaél Rael",
+      "rfc": "EEOY005162FUZ",
+      "correo": "candelariazeferino@yahoo.com",
+      "telefono": "2189092753",
+      "direccion": {
+        "calle": "Retorno Norte Gamboa 121 965",
+        "municipio": "Motul",
+        "estado": "Yucatán",
+        "codigo_postal": "52341-3899"
+      },
+      "fecha_nacimiento": "1992-06-13"
+    },
+    "vigencia": {
+      "fecha_inicio": "2024-02-06",
+      "fecha_fin": "2026-01-26",
+      "meses": 24
+    },
+    "prima": {
+      "monto_mensual": 1375.09,
+      "moneda": "MXN",
+      "forma_pago": "Mensual"
+    },
+    "suma_asegurada": 249655.35,
+    "coberturas": [
+      "Cancelación de Viaje",
+      "Gastos Médicos en el Extranjero"
+    ],
+    "deducible_pct": 3,
+    "estado": "Vencida",
+    "agente_asignado": "Mariana Ortiz Cetina",
+    "siniestros_reportados": 0,
+    "renovacion_automatica": true,
+    "fecha_creacion_registro": "2024-06-22T11:29:38.346828"
+  },
+  {
+    "_id": "48088615-9d28-41b0-85ef-0472d4f10b8d",
+    "numero_poliza": "POL-2025-100057",
+    "tipo_seguro": "Hogar",
+    "aseguradora": "AXA Seguros",
+    "titular": {
+      "nombre": "Israel Flórez Sisneros",
+      "rfc": "YYPF983640YHP",
+      "correo": "evillegas@hotmail.com",
+      "telefono": "6965827109",
+      "direccion": {
+        "calle": "Circuito Galván 068 486",
+        "municipio": "Valladolid",
+        "estado": "Yucatán",
+        "codigo_postal": "61889-2414"
+      },
+      "fecha_nacimiento": "1955-03-16"
+    },
+    "vigencia": {
+      "fecha_inicio": "2025-01-02",
+      "fecha_fin": "2025-12-28",
+      "meses": 12
+    },
+    "prima": {
+      "monto_mensual": 656.37,
+      "moneda": "MXN",
+      "forma_pago": "Anual"
+    },
+    "suma_asegurada": 1024637.96,
+    "coberturas": [
+      "Robo con Violencia",
+      "Fenómenos Hidrometeorológicos",
+      "Responsabilidad Civil Familiar"
+    ],
+    "deducible_pct": 2,
+    "estado": "Cancelada",
+    "agente_asignado": "Emilio Ku Tun",
+    "siniestros_reportados": 2,
+    "renovacion_automatica": true,
+    "fecha_creacion_registro": "2026-05-20T08:40:13.932385"
+  },
+  {
+    "_id": "4ad56070-6787-4f51-94d6-495fcb49a05a",
+    "numero_poliza": "POL-2025-100058",
+    "tipo_seguro": "Vida",
+    "aseguradora": "AXA Seguros",
+    "titular": {
+      "nombre": "René Jerónimo Ornelas Villa",
+      "rfc": "FBHD146303NMD",
+      "correo": "virginia21@gmail.com",
+      "telefono": "5884252410",
+      "direccion": {
+        "calle": "Circuito Sur Irizarry 917 Edif. 785 , Depto. 079",
+        "municipio": "Progreso",
+        "estado": "Yucatán",
+        "codigo_postal": "52419"
+      },
+      "fecha_nacimiento": "1989-09-20"
+    },
+    "vigencia": {
+      "fecha_inicio": "2025-04-17",
+      "fecha_fin": "2026-04-12",
+      "meses": 12
+    },
+    "prima": {
+      "monto_mensual": 1636.84,
+      "moneda": "MXN",
+      "forma_pago": "Semestral"
+    },
+    "suma_asegurada": 2966659.58,
+    "coberturas": [
+      "Fallecimiento",
+      "Invalidez Total y Permanente",
+      "Enfermedades Graves"
+    ],
+    "deducible_pct": 3,
+    "estado": "Cancelada",
+    "agente_asignado": "Gabriela Novelo Aguilar",
+    "siniestros_reportados": 0,
+    "renovacion_automatica": false,
+    "fecha_creacion_registro": "2023-12-19T15:48:42.235966"
+  },
+  {
+    "_id": "e9181e03-e08d-43df-a136-31ab70996f60",
+    "numero_poliza": "POL-2024-100059",
+    "tipo_seguro": "Hogar",
+    "aseguradora": "Seguros Atlas",
+    "titular": {
+      "nombre": "Abigail Armendáriz",
+      "rfc": "JLCJ030756ZTV",
+      "correo": "ugarrido@gmail.com",
+      "telefono": "9518023806",
+      "direccion": {
+        "calle": "Circunvalación Norte Menchaca 870 534",
+        "municipio": "Ticul",
+        "estado": "Yucatán",
+        "codigo_postal": "93759-7383"
+      },
+      "fecha_nacimiento": "1959-05-09"
+    },
+    "vigencia": {
+      "fecha_inicio": "2024-07-22",
+      "fecha_fin": "2025-07-17",
+      "meses": 12
+    },
+    "prima": {
+      "monto_mensual": 867.78,
+      "moneda": "MXN",
+      "forma_pago": "Semestral"
+    },
+    "suma_asegurada": 277424.5,
+    "coberturas": [
+      "Robo con Violencia",
+      "Fenómenos Hidrometeorológicos"
+    ],
+    "deducible_pct": 5,
+    "estado": "Cancelada",
+    "agente_asignado": "Fernanda Interián Poot",
+    "siniestros_reportados": 0,
+    "renovacion_automatica": true,
+    "fecha_creacion_registro": "2026-06-01T22:22:14.344045"
+  },
+  {
+    "_id": "e49cf3d5-1cae-48ff-962a-9d927a637fab",
+    "numero_poliza": "POL-2026-100060",
+    "tipo_seguro": "Viaje",
+    "aseguradora": "Grupo Nacional Provincial",
+    "titular": {
+      "nombre": "Gabriel Toro Montemayor",
+      "rfc": "NHPA050641FDJ",
+      "correo": "esteban03@hotmail.com",
+      "telefono": "9182619906",
+      "direccion": {
+        "calle": "Circunvalación Georgia 655 Interior 743",
+        "municipio": "Ticul",
+        "estado": "Yucatán",
+        "codigo_postal": "32912"
+      },
+      "fecha_nacimiento": "1956-09-30"
+    },
+    "vigencia": {
+      "fecha_inicio": "2026-02-02",
+      "fecha_fin": "2027-01-28",
+      "meses": 12
+    },
+    "prima": {
+      "monto_mensual": 538.22,
+      "moneda": "MXN",
+      "forma_pago": "Trimestral"
+    },
+    "suma_asegurada": 332711.65,
+    "coberturas": [
+      "Cancelación de Viaje",
+      "Gastos Médicos en el Extranjero"
+    ],
+    "deducible_pct": 0,
+    "estado": "Activa",
+    "agente_asignado": "Fernanda Interián Poot",
+    "siniestros_reportados": 1,
+    "renovacion_automatica": true,
+    "fecha_creacion_registro": "2024-12-19T21:14:03.518460"
+  }
+]

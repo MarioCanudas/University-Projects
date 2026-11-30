@@ -1,0 +1,170 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Expediente clínico de tutor con pacientes",
+  "description": "Valida el documento de un tutor con sus pacientes, consultas, cirugías y pagos.",
+  "type": "object",
+  "required": ["id_tutor", "tutor", "pacientes"],
+  "additionalProperties": false,
+  "properties": {
+    "id_tutor": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "tutor": {
+      "type": "string",
+      "minLength": 1
+    },
+    "pacientes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id_paciente",
+          "nombre",
+          "fecha_nacimiento",
+          "edad",
+          "genero",
+          "consultas"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id_paciente": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "nombre": {
+            "type": "string",
+            "minLength": 1
+          },
+          "fecha_nacimiento": {
+            "type": "string",
+            "format": "date",
+            "description": "Fecha en formato AAAA-MM-DD."
+          },
+          "edad": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 120
+          },
+          "genero": {
+            "type": "string",
+            "enum": ["M", "F"]
+          },
+          "consultas": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "fecha",
+                "padecimientos",
+                "diagnostico",
+                "medicamentos_recetados",
+                "pago"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "fecha": {
+                  "type": "string",
+                  "format": "date",
+                  "description": "Fecha en formato AAAA-MM-DD."
+                },
+                "padecimientos": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "diagnostico": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "medicamentos_recetados": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "notas": {
+                  "type": "string"
+                },
+                "pago": {
+                  "$ref": "#/$defs/pago"
+                }
+              }
+            }
+          },
+          "cirugias": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "id_cirugia",
+                "fecha",
+                "tipo",
+                "anestesia",
+                "pago"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "id_cirugia": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "fecha": {
+                  "type": "string",
+                  "format": "date",
+                  "description": "Fecha en formato AAAA-MM-DD."
+                },
+                "tipo": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "anestesia": {
+                  "type": "boolean"
+                },
+                "anestesiologo": {
+                  "type": ["string", "null"]
+                },
+                "pago": {
+                  "$ref": "#/$defs/pago"
+                },
+                "notas": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "pago": {
+      "type": "object",
+      "required": ["cantidad", "forma_pago"],
+      "additionalProperties": false,
+      "properties": {
+        "cantidad": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "forma_pago": {
+          "type": "string",
+          "enum": ["efectivo", "tarjeta", "transferencia"]
+        },
+        "factura": {
+          "type": "boolean",
+          "default": false,
+          "description": "Indica si el pago requiere factura."
+        },
+        "descuento": {
+          "type": ["number", "null"],
+          "minimum": 0,
+          "maximum": 100,
+          "description": "Porcentaje de descuento; null si no aplica."
+        }
+      }
+    }
+  }
+}

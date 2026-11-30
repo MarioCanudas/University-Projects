@@ -1,0 +1,674 @@
+[
+  {
+    "cancionId": "TW-0001",
+    "titulo": "Luces de Neón",
+    "genero": "Pop",
+    "duracionSegundos": 198,
+    "reproducciones": 4200000,
+    "disponible": true,
+    "anioLanzamiento": 2022,
+    "artista": {
+      "nombre": "Ritmo Alterno",
+      "pais": "Argentina",
+      "anioDebut": 2016
+    },
+    "fechaLanzamiento": "2022-07-18",
+    "generosSecundarios": [
+      "Chill",
+      "Colaboración"
+    ],
+    "resenas": [
+      {
+        "usuario": "toño_ritmo",
+        "puntuacion": 3.0,
+        "recomienda": false
+      },
+      {
+        "usuario": "ale_beats",
+        "puntuacion": 3.3,
+        "recomienda": false
+      },
+      {
+        "usuario": "marianap",
+        "puntuacion": 5.3,
+        "recomienda": false
+      }
+    ]
+  },
+  {
+    "cancionId": "TW-0002",
+    "titulo": "Carretera al Sur",
+    "genero": "Rock",
+    "duracionSegundos": 231,
+    "reproducciones": 1850000,
+    "disponible": true,
+    "anioLanzamiento": 2019,
+    "artista": {
+      "nombre": "Nueve Once",
+      "pais": "España",
+      "anioDebut": 2010
+    },
+    "fechaLanzamiento": "2019-12-18",
+    "generosSecundarios": [
+      "Fiesta"
+    ],
+    "resenas": [
+      {
+        "usuario": "roc_kero23",
+        "puntuacion": 3.7,
+        "recomienda": false
+      },
+      {
+        "usuario": "elpana",
+        "puntuacion": 1.5,
+        "recomienda": false
+      },
+      {
+        "usuario": "sofia.mx",
+        "puntuacion": 1,
+        "recomienda": false
+      }
+    ]
+  },
+  {
+    "cancionId": "TW-0003",
+    "titulo": "Marea Baja",
+    "genero": "Reggaeton",
+    "duracionSegundos": 176,
+    "reproducciones": 8900000,
+    "disponible": true,
+    "anioLanzamiento": 2023,
+    "artista": {
+      "nombre": "Bahía Sur",
+      "pais": "Puerto Rico",
+      "anioDebut": 2018
+    },
+    "fechaLanzamiento": "2023-03-04",
+    "generosSecundarios": [
+      "Chill",
+      "Remix"
+    ],
+    "resenas": [
+      {
+        "usuario": "marianap",
+        "puntuacion": 8.7,
+        "recomienda": true
+      },
+      {
+        "usuario": "kevinrs",
+        "puntuacion": 10,
+        "recomienda": true
+      },
+      {
+        "usuario": "dj_nayeli",
+        "puntuacion": 9.3,
+        "recomienda": true
+      }
+    ]
+  },
+  {
+    "cancionId": "TW-0004",
+    "titulo": "Sinfonía Rota",
+    "genero": "Clásica",
+    "duracionSegundos": 342,
+    "reproducciones": 210000,
+    "disponible": true,
+    "anioLanzamiento": 2018,
+    "artista": {
+      "nombre": "Elena Duarte",
+      "pais": "México",
+      "anioDebut": 2014
+    },
+    "fechaLanzamiento": "2018-11-27",
+    "generosSecundarios": [
+      "Remix",
+      "Colaboración"
+    ],
+    "resenas": [
+      {
+        "usuario": "dj_nayeli",
+        "puntuacion": 1,
+        "recomienda": false
+      },
+      {
+        "usuario": "vero_v",
+        "puntuacion": 1,
+        "recomienda": false
+      },
+      {
+        "usuario": "sofia.mx",
+        "puntuacion": 1,
+        "recomienda": false
+      }
+    ]
+  },
+  {
+    "cancionId": "TW-0005",
+    "titulo": "Vuelo Nocturno",
+    "genero": "Electrónica",
+    "duracionSegundos": 254,
+    "reproducciones": 3100000,
+    "disponible": true,
+    "anioLanzamiento": 2021,
+    "artista": {
+      "nombre": "The Analog Kids",
+      "pais": "Reino Unido",
+      "anioDebut": 2005
+    },
+    "fechaLanzamiento": "2021-09-16",
+    "generosSecundarios": [
+      "Chill",
+      "Bailable"
+    ],
+    "resenas": [
+      {
+        "usuario": "elpana",
+        "puntuacion": 2.5,
+        "recomienda": false
+      },
+      {
+        "usuario": "vero_v",
+        "puntuacion": 4.2,
+        "recomienda": false
+      }
+    ]
+  },
+  {
+    "cancionId": "TW-0006",
+    "titulo": "Piel de Otoño",
+    "genero": "Pop",
+    "duracionSegundos": 205,
+    "reproducciones": 5200000,
+    "disponible": false,
+    "anioLanzamiento": 2020,
+    "artista": {
+      "nombre": "Los Cenzontles",
+      "pais": "México",
+      "anioDebut": 2008
+    },
+    "fechaLanzamiento": "2020-03-23",
+    "generosSecundarios": [
+      "Colaboración"
+    ],
+    "resenas": [
+      {
+        "usuario": "toño_ritmo",
+        "puntuacion": 4.2,
+        "recomienda": false
+      },
+      {
+        "usuario": "lu_music",
+        "puntuacion": 6.3,
+        "recomienda": false
+      },
+      {
+        "usuario": "kevinrs",
+        "puntuacion": 4.0,
+        "recomienda": false
+      }
+    ]
+  },
+  {
+    "cancionId": "TW-0007",
+    "titulo": "Callejón Sin Salida",
+    "genero": "Rock",
+    "duracionSegundos": 219,
+    "reproducciones": 970000,
+    "disponible": true,
+    "anioLanzamiento": 2017,
+    "artista": {
+      "nombre": "Bahía Sur",
+      "pais": "Puerto Rico",
+      "anioDebut": 2018
+    },
+    "fechaLanzamiento": "2017-08-14",
+    "generosSecundarios": [
+      "Chill"
+    ],
+    "resenas": [
+      {
+        "usuario": "kevinrs",
+        "puntuacion": 1,
+        "recomienda": false
+      },
+      {
+        "usuario": "sofia.mx",
+        "puntuacion": 1,
+        "recomienda": false
+      }
+    ]
+  },
+  {
+    "cancionId": "TW-0008",
+    "titulo": "Ritmo de Barrio",
+    "genero": "Reggaeton",
+    "duracionSegundos": 183,
+    "reproducciones": 6700000,
+    "disponible": true,
+    "anioLanzamiento": 2022,
+    "artista": {
+      "nombre": "DJ Vórtice",
+      "pais": "Colombia",
+      "anioDebut": 2017
+    },
+    "fechaLanzamiento": "2022-10-10",
+    "generosSecundarios": [
+      "Remix",
+      "Colaboración"
+    ],
+    "resenas": [
+      {
+        "usuario": "lu_music",
+        "puntuacion": 7.5,
+        "recomienda": true
+      },
+      {
+        "usuario": "roc_kero23",
+        "puntuacion": 6.1,
+        "recomienda": false
+      },
+      {
+        "usuario": "kevinrs",
+        "puntuacion": 6.8,
+        "recomienda": false
+      }
+    ]
+  },
+  {
+    "cancionId": "TW-0009",
+    "titulo": "Estudio en Sol Menor",
+    "genero": "Instrumental",
+    "duracionSegundos": 289,
+    "reproducciones": 150000,
+    "disponible": true,
+    "anioLanzamiento": 2016,
+    "artista": {
+      "nombre": "Filarmónica Estudio 9",
+      "pais": "Argentina",
+      "anioDebut": 2001
+    },
+    "fechaLanzamiento": "2016-06-20",
+    "generosSecundarios": [
+      "Bailable"
+    ],
+    "resenas": [
+      {
+        "usuario": "lu_music",
+        "puntuacion": 1,
+        "recomienda": false
+      },
+      {
+        "usuario": "toño_ritmo",
+        "puntuacion": 1,
+        "recomienda": false
+      }
+    ]
+  },
+  {
+    "cancionId": "TW-0010",
+    "titulo": "Pixeles Azules",
+    "genero": "Electrónica",
+    "duracionSegundos": 241,
+    "reproducciones": 2400000,
+    "disponible": true,
+    "anioLanzamiento": 2023,
+    "artista": {
+      "nombre": "Mara Solís",
+      "pais": "México",
+      "anioDebut": 2015
+    },
+    "fechaLanzamiento": "2023-01-16",
+    "generosSecundarios": [
+      "Remix"
+    ],
+    "resenas": [
+      {
+        "usuario": "dj_nayeli",
+        "puntuacion": 2.8,
+        "recomienda": false
+      },
+      {
+        "usuario": "marianap",
+        "puntuacion": 3.1,
+        "recomienda": false
+      },
+      {
+        "usuario": "toño_ritmo",
+        "puntuacion": 1.9,
+        "recomienda": false
+      }
+    ]
+  },
+  {
+    "cancionId": "TW-0011",
+    "titulo": "Corazón de Hojalata",
+    "genero": "Pop",
+    "duracionSegundos": 212,
+    "reproducciones": 3900000,
+    "disponible": true,
+    "anioLanzamiento": 2021,
+    "artista": {
+      "nombre": "Ritmo Alterno",
+      "pais": "Argentina",
+      "anioDebut": 2016
+    },
+    "fechaLanzamiento": "2021-06-15",
+    "generosSecundarios": [
+      "Remix",
+      "Bailable"
+    ],
+    "resenas": [
+      {
+        "usuario": "roc_kero23",
+        "puntuacion": 4.2,
+        "recomienda": false
+      },
+      {
+        "usuario": "ale_beats",
+        "puntuacion": 3.7,
+        "recomienda": false
+      }
+    ]
+  },
+  {
+    "cancionId": "TW-0012",
+    "titulo": "Tormenta en Vaso de Agua",
+    "genero": "Rock",
+    "duracionSegundos": 227,
+    "reproducciones": 1200000,
+    "disponible": false,
+    "anioLanzamiento": 2015,
+    "artista": {
+      "nombre": "Kai Rivers",
+      "pais": "Estados Unidos",
+      "anioDebut": 2012
+    },
+    "fechaLanzamiento": "2015-02-19",
+    "generosSecundarios": [
+      "Remix"
+    ],
+    "resenas": [
+      {
+        "usuario": "kevinrs",
+        "puntuacion": 1.6,
+        "recomienda": false
+      },
+      {
+        "usuario": "roc_kero23",
+        "puntuacion": 1.8,
+        "recomienda": false
+      }
+    ]
+  },
+  {
+    "cancionId": "TW-0013",
+    "titulo": "Under Rebeldes",
+    "genero": "Reggaeton",
+    "duracionSegundos": 190,
+    "reproducciones": 5400000,
+    "disponible": true,
+    "anioLanzamiento": 2024,
+    "artista": {
+      "nombre": "Elena Duarte",
+      "pais": "México",
+      "anioDebut": 2014
+    },
+    "fechaLanzamiento": "2024-09-25",
+    "generosSecundarios": [
+      "Chill",
+      "Acústico"
+    ],
+    "resenas": [
+      {
+        "usuario": "ale_beats",
+        "puntuacion": 7.0,
+        "recomienda": true
+      },
+      {
+        "usuario": "toño_ritmo",
+        "puntuacion": 4.9,
+        "recomienda": false
+      }
+    ]
+  },
+  {
+    "cancionId": "TW-0014",
+    "titulo": "Réquiem para un Lunes",
+    "genero": "Clásica",
+    "duracionSegundos": 356,
+    "reproducciones": 98000,
+    "disponible": true,
+    "anioLanzamiento": 2014,
+    "artista": {
+      "nombre": "DJ Vórtice",
+      "pais": "Colombia",
+      "anioDebut": 2017
+    },
+    "fechaLanzamiento": "2014-06-20",
+    "generosSecundarios": [
+      "Colaboración",
+      "Bailable"
+    ],
+    "resenas": [
+      {
+        "usuario": "vero_v",
+        "puntuacion": 1,
+        "recomienda": false
+      },
+      {
+        "usuario": "lu_music",
+        "puntuacion": 1,
+        "recomienda": false
+      }
+    ]
+  },
+  {
+    "cancionId": "TW-0015",
+    "titulo": "Satélite",
+    "genero": "Electrónica",
+    "duracionSegundos": 263,
+    "reproducciones": 4700000,
+    "disponible": true,
+    "anioLanzamiento": 2022,
+    "artista": {
+      "nombre": "The Analog Kids",
+      "pais": "Reino Unido",
+      "anioDebut": 2005
+    },
+    "fechaLanzamiento": "2022-05-05",
+    "generosSecundarios": [
+      "Colaboración"
+    ],
+    "resenas": [
+      {
+        "usuario": "vero_v",
+        "puntuacion": 5.0,
+        "recomienda": false
+      },
+      {
+        "usuario": "roc_kero23",
+        "puntuacion": 5.4,
+        "recomienda": false
+      },
+      {
+        "usuario": "marianap",
+        "puntuacion": 6.8,
+        "recomienda": false
+      }
+    ]
+  },
+  {
+    "cancionId": "TW-0016",
+    "titulo": "Confeti Usado",
+    "genero": "Pop",
+    "duracionSegundos": 201,
+    "reproducciones": 2900000,
+    "disponible": true,
+    "anioLanzamiento": 2019,
+    "artista": {
+      "nombre": "Los Cenzontles",
+      "pais": "México",
+      "anioDebut": 2008
+    },
+    "fechaLanzamiento": "2019-04-02",
+    "generosSecundarios": [
+      "Remix"
+    ],
+    "resenas": [
+      {
+        "usuario": "marianap",
+        "puntuacion": 3.5,
+        "recomienda": false
+      },
+      {
+        "usuario": "kevinrs",
+        "puntuacion": 3.5,
+        "recomienda": false
+      },
+      {
+        "usuario": "roc_kero23",
+        "puntuacion": 4.0,
+        "recomienda": false
+      }
+    ]
+  },
+  {
+    "cancionId": "TW-0017",
+    "titulo": "Herrumbre",
+    "genero": "Rock",
+    "duracionSegundos": 244,
+    "reproducciones": 810000,
+    "disponible": true,
+    "anioLanzamiento": 2013,
+    "artista": {
+      "nombre": "Kai Rivers",
+      "pais": "Estados Unidos",
+      "anioDebut": 2012
+    },
+    "fechaLanzamiento": "2013-02-07",
+    "generosSecundarios": [
+      "Acústico",
+      "Bailable"
+    ],
+    "resenas": [
+      {
+        "usuario": "lu_music",
+        "puntuacion": 1,
+        "recomienda": false
+      },
+      {
+        "usuario": "dj_nayeli",
+        "puntuacion": 1,
+        "recomienda": false
+      },
+      {
+        "usuario": "roc_kero23",
+        "puntuacion": 1,
+        "recomienda": false
+      }
+    ]
+  },
+  {
+    "cancionId": "TW-0018",
+    "titulo": "Perreo de Madrugada",
+    "genero": "Reggaeton",
+    "duracionSegundos": 179,
+    "reproducciones": 7300000,
+    "disponible": true,
+    "anioLanzamiento": 2023,
+    "artista": {
+      "nombre": "Mara Solís",
+      "pais": "México",
+      "anioDebut": 2015
+    },
+    "fechaLanzamiento": "2023-02-18",
+    "generosSecundarios": [
+      "Bailable",
+      "Fiesta"
+    ],
+    "resenas": [
+      {
+        "usuario": "ale_beats",
+        "puntuacion": 8.4,
+        "recomienda": true
+      },
+      {
+        "usuario": "dj_nayeli",
+        "puntuacion": 7.7,
+        "recomienda": true
+      }
+    ]
+  },
+  {
+    "cancionId": "TW-0019",
+    "titulo": "Nocturno Op. 2",
+    "genero": "Instrumental",
+    "duracionSegundos": 301,
+    "reproducciones": 175000,
+    "disponible": true,
+    "anioLanzamiento": 2020,
+    "artista": {
+      "nombre": "Filarmónica Estudio 9",
+      "pais": "Argentina",
+      "anioDebut": 2001
+    },
+    "fechaLanzamiento": "2020-08-22",
+    "generosSecundarios": [
+      "Remix",
+      "Colaboración"
+    ],
+    "resenas": [
+      {
+        "usuario": "sofia.mx",
+        "puntuacion": 1.4,
+        "recomienda": false
+      },
+      {
+        "usuario": "elpana",
+        "puntuacion": 1,
+        "recomienda": false
+      },
+      {
+        "usuario": "ale_beats",
+        "puntuacion": 1,
+        "recomienda": false
+      }
+    ]
+  },
+  {
+    "cancionId": "TW-0020",
+    "titulo": "Circuito Cerrado",
+    "genero": "Electrónica",
+    "duracionSegundos": 237,
+    "reproducciones": 3300000,
+    "disponible": true,
+    "anioLanzamiento": 2024,
+    "artista": {
+      "nombre": "Nueve Once",
+      "pais": "España",
+      "anioDebut": 2010
+    },
+    "fechaLanzamiento": "2024-08-19",
+    "generosSecundarios": [
+      "Bailable",
+      "Chill"
+    ],
+    "resenas": [
+      {
+        "usuario": "vero_v",
+        "puntuacion": 4.6,
+        "recomienda": false
+      },
+      {
+        "usuario": "roc_kero23",
+        "puntuacion": 2.9,
+        "recomienda": false
+      },
+      {
+        "usuario": "dj_nayeli",
+        "puntuacion": 4.0,
+        "recomienda": false
+      }
+    ]
+  }
+]

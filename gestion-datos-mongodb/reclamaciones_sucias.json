@@ -1,0 +1,130 @@
+[
+  {
+    "reclamacionId": "GMM-2024-1001",
+    "asegurado": "marta díaz",
+    "diagnostico": " ASMA ",
+    "hospital": "Star Médica Mérida",
+    "monto": "$18,500.00",
+    "fecha": "2024-02-11"
+  },
+  {
+    "reclamacionId": "GMM-2024-1002",
+    "asegurado": "juan carlos uc",
+    "diagnostico": "diabetes tipo 2",
+    "hospital": "Hospital Faro del Mayab",
+    "monto": "9500",
+    "fecha": "11/03/2024"
+  },
+  {
+    "reclamacionId": "GMM-2024-1003",
+    "asegurado": "Rosa Canul",
+    "diagnostico": "HIPERTENSIÓN",
+    "hospital": "",
+    "monto": "MXN 12000",
+    "fecha": "2024-04-01T00:00:00"
+  },
+  {
+    "reclamacionId": "GMM-2024-1004",
+    "asegurado": "pedro chan",
+    "diagnostico": "asma",
+    "hospital": "Clínica Mérida Centro",
+    "monto": "$7,200",
+    "fecha": "05/04/2024"
+  },
+  {
+    "reclamacionId": "GMM-2024-1005",
+    "asegurado": "Ana Cetina",
+    "diagnostico": "Diabetes Tipo 2 ",
+    "hospital": "Star Médica Mérida",
+    "monto": "15000.50",
+    "fecha": "2024-04-10"
+  },
+  {
+    "reclamacionId": "GMM-2024-1006",
+    "asegurado": "luis dzul",
+    "diagnostico": "gastritis",
+    "hospital": "",
+    "monto": "$4,300.00",
+    "fecha": "12/04/2024"
+  },
+  {
+    "reclamacionId": "GMM-2024-1007",
+    "asegurado": "Fernanda Poot",
+    "diagnostico": "MIGRAÑA",
+    "hospital": "Hospital Faro del Mayab",
+    "monto": "MXN 6800",
+    "fecha": "2024-04-15T00:00:00"
+  },
+  {
+    "reclamacionId": "GMM-2024-1008",
+    "asegurado": "carlos may",
+    "diagnostico": " Hipertensión",
+    "hospital": "Clínica Mérida Centro",
+    "monto": "11200",
+    "fecha": "18/04/2024"
+  },
+  {
+    "reclamacionId": "GMM-2024-1009",
+    "asegurado": "Sofia Chable",
+    "diagnostico": "asma",
+    "hospital": "Star Médica Mérida",
+    "monto": "$9,750.00",
+    "fecha": "2024-04-20"
+  },
+  {
+    "reclamacionId": "GMM-2024-1010",
+    "asegurado": "raul euan",
+    "diagnostico": "Gastritis",
+    "hospital": "",
+    "monto": "5100.00",
+    "fecha": "22/04/2024"
+  },
+  {
+    "reclamacionId": "GMM-2024-1011",
+    "asegurado": "Karla Tun",
+    "diagnostico": "diabetes tipo 2",
+    "hospital": "Hospital Faro del Mayab",
+    "monto": "MXN 16400",
+    "fecha": "2024-04-25T00:00:00"
+  },
+  {
+    "reclamacionId": "GMM-2024-1012",
+    "asegurado": "jorge balam",
+    "diagnostico": "MIGRAÑA ",
+    "hospital": "Clínica Mérida Centro",
+    "monto": "$6,100",
+    "fecha": "27/04/2024"
+  },
+  {
+    "reclamacionId": "GMM-2024-1013",
+    "asegurado": "Paola Chi",
+    "diagnostico": "hipertensión",
+    "hospital": "Star Médica Mérida",
+    "monto": "13800.00",
+    "fecha": "2024-04-29"
+  },
+  {
+    "reclamacionId": "GMM-2024-1014",
+    "asegurado": "manuel cauich",
+    "diagnostico": "Asma",
+    "hospital": "",
+    "monto": "$8,900.00",
+    "fecha": "02/05/2024"
+  },
+  {
+    "reclamacionId": "GMM-2024-1015",
+    "asegurado": "Ximena Cohuo",
+    "diagnostico": "GASTRITIS",
+    "hospital": "Hospital Faro del Mayab",
+    "monto": "MXN 4750",
+    "fecha": "2024-05-04T00:00:00"
+  },
+  {
+    "reclamacionId": "GMM-2024-1016",
+    "asegurado": "victor pech",
+    "diagnostico": "diabetes tipo 2",
+    "hospital": "Clínica Mérida Centro",
+    "monto": "17250.75",
+    "fecha": "06/05/2024"
+  }
+]

@@ -1,5 +1,17 @@
 /venv
 /.venv
 /env
-*/__pycache__
+**/__pycache__/
 *.lock
+
+# Local editor and OS files
+.DS_Store
+.ipynb_checkpoints/
+
+# R session artifacts
+.RData
+.Rhistory
+Rplots.pdf
+
+# Secrets and local configuration
+.env

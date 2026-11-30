@@ -1,0 +1,502 @@
+[
+  {
+    "poliza_id": "P001",
+    "cliente": "Cliente 01",
+    "agente": "Ana Torres",
+    "tipo": "Hogar",
+    "prima": 3763,
+    "siniestros": 0,
+    "exposicion": 328393,
+    "activa": true
+  },
+  {
+    "poliza_id": "P002",
+    "cliente": "Cliente 03",
+    "agente": "Sofia Uc",
+    "tipo": "Hogar",
+    "prima": 4064,
+    "siniestros": 0,
+    "exposicion": 216663,
+    "activa": true
+  },
+  {
+    "poliza_id": "P003",
+    "cliente": "Cliente 20",
+    "agente": "Sofia Uc",
+    "tipo": "Auto",
+    "prima": 3649,
+    "siniestros": 1,
+    "exposicion": 202124,
+    "activa": true
+  },
+  {
+    "poliza_id": "P004",
+    "cliente": "Cliente 08",
+    "agente": "Jorge Pat",
+    "tipo": "Vida",
+    "prima": 6913,
+    "siniestros": 1,
+    "exposicion": 545852,
+    "activa": false
+  },
+  {
+    "poliza_id": "P005",
+    "cliente": "Cliente 14",
+    "agente": "Luis Medina",
+    "tipo": "Vida",
+    "prima": 5638,
+    "siniestros": 0,
+    "exposicion": 481516,
+    "activa": true
+  },
+  {
+    "poliza_id": "P006",
+    "cliente": "Cliente 03",
+    "agente": "Ana Torres",
+    "tipo": "Vida",
+    "prima": 4896,
+    "siniestros": 2,
+    "exposicion": 588208,
+    "activa": true
+  },
+  {
+    "poliza_id": "P007",
+    "cliente": "Cliente 15",
+    "agente": "Ana Torres",
+    "tipo": "Hogar",
+    "prima": 3455,
+    "siniestros": 0,
+    "exposicion": 398461,
+    "activa": true
+  },
+  {
+    "poliza_id": "P008",
+    "cliente": "Cliente 12",
+    "agente": "Sofia Uc",
+    "tipo": "Hogar",
+    "prima": 3593,
+    "siniestros": 0,
+    "exposicion": 569398,
+    "activa": true
+  },
+  {
+    "poliza_id": "P009",
+    "cliente": "Cliente 03",
+    "agente": "Marta Cab",
+    "tipo": "Auto",
+    "prima": 2706,
+    "siniestros": 0,
+    "exposicion": 249647,
+    "activa": true
+  },
+  {
+    "poliza_id": "P010",
+    "cliente": "Cliente 06",
+    "agente": "Marta Cab",
+    "tipo": "Vida",
+    "prima": 5955,
+    "siniestros": 1,
+    "exposicion": 509842,
+    "activa": true
+  },
+  {
+    "poliza_id": "P011",
+    "cliente": "Cliente 20",
+    "agente": "Ana Torres",
+    "tipo": "Hogar",
+    "prima": 3550,
+    "siniestros": 1,
+    "exposicion": 480043,
+    "activa": false
+  },
+  {
+    "poliza_id": "P012",
+    "cliente": "Cliente 09",
+    "agente": "Jorge Pat",
+    "tipo": "Hogar",
+    "prima": 4609,
+    "siniestros": 0,
+    "exposicion": 492002,
+    "activa": true
+  },
+  {
+    "poliza_id": "P013",
+    "cliente": "Cliente 08",
+    "agente": "Ana Torres",
+    "tipo": "Auto",
+    "prima": 4148,
+    "siniestros": 0,
+    "exposicion": 232694,
+    "activa": false
+  },
+  {
+    "poliza_id": "P014",
+    "cliente": "Cliente 11",
+    "agente": "Sofia Uc",
+    "tipo": "Auto",
+    "prima": 3842,
+    "siniestros": 0,
+    "exposicion": 280870,
+    "activa": true
+  },
+  {
+    "poliza_id": "P015",
+    "cliente": "Cliente 05",
+    "agente": "Jorge Pat",
+    "tipo": "Vida",
+    "prima": 5071,
+    "siniestros": 1,
+    "exposicion": 529303,
+    "activa": true
+  },
+  {
+    "poliza_id": "P016",
+    "cliente": "Cliente 14",
+    "agente": "Sofia Uc",
+    "tipo": "Hogar",
+    "prima": 4017,
+    "siniestros": 0,
+    "exposicion": 389790,
+    "activa": true
+  },
+  {
+    "poliza_id": "P017",
+    "cliente": "Cliente 16",
+    "agente": "Sofia Uc",
+    "tipo": "Auto",
+    "prima": 4047,
+    "siniestros": 2,
+    "exposicion": 162351,
+    "activa": false
+  },
+  {
+    "poliza_id": "P018",
+    "cliente": "Cliente 14",
+    "agente": "Luis Medina",
+    "tipo": "Hogar",
+    "prima": 3330,
+    "siniestros": 0,
+    "exposicion": 401728,
+    "activa": true
+  },
+  {
+    "poliza_id": "P019",
+    "cliente": "Cliente 09",
+    "agente": "Sofia Uc",
+    "tipo": "Hogar",
+    "prima": 4962,
+    "siniestros": 1,
+    "exposicion": 206019,
+    "activa": false
+  },
+  {
+    "poliza_id": "P020",
+    "cliente": "Cliente 09",
+    "agente": "Sofia Uc",
+    "tipo": "Hogar",
+    "prima": 3896,
+    "siniestros": 0,
+    "exposicion": 258485,
+    "activa": false
+  },
+  {
+    "poliza_id": "P021",
+    "cliente": "Cliente 09",
+    "agente": "Ana Torres",
+    "tipo": "Hogar",
+    "prima": 4760,
+    "siniestros": 0,
+    "exposicion": 293665,
+    "activa": false
+  },
+  {
+    "poliza_id": "P022",
+    "cliente": "Cliente 17",
+    "agente": "Marta Cab",
+    "tipo": "Hogar",
+    "prima": 3607,
+    "siniestros": 0,
+    "exposicion": 280131,
+    "activa": false
+  },
+  {
+    "poliza_id": "P023",
+    "cliente": "Cliente 01",
+    "agente": "Sofia Uc",
+    "tipo": "Hogar",
+    "prima": 3863,
+    "siniestros": 0,
+    "exposicion": 456170,
+    "activa": true
+  },
+  {
+    "poliza_id": "P024",
+    "cliente": "Cliente 08",
+    "agente": "Marta Cab",
+    "tipo": "Auto",
+    "prima": 2993,
+    "siniestros": 2,
+    "exposicion": 298729,
+    "activa": false
+  },
+  {
+    "poliza_id": "P025",
+    "cliente": "Cliente 03",
+    "agente": "Jorge Pat",
+    "tipo": "Hogar",
+    "prima": 4768,
+    "siniestros": 0,
+    "exposicion": 265934,
+    "activa": true
+  },
+  {
+    "poliza_id": "P026",
+    "cliente": "Cliente 06",
+    "agente": "Sofia Uc",
+    "tipo": "Vida",
+    "prima": 6661,
+    "siniestros": 1,
+    "exposicion": 857406,
+    "activa": true
+  },
+  {
+    "poliza_id": "P027",
+    "cliente": "Cliente 07",
+    "agente": "Sofia Uc",
+    "tipo": "Hogar",
+    "prima": 3838,
+    "siniestros": 3,
+    "exposicion": 409186,
+    "activa": true
+  },
+  {
+    "poliza_id": "P028",
+    "cliente": "Cliente 17",
+    "agente": "Jorge Pat",
+    "tipo": "Vida",
+    "prima": 4995,
+    "siniestros": 0,
+    "exposicion": 529973,
+    "activa": true
+  },
+  {
+    "poliza_id": "P029",
+    "cliente": "Cliente 18",
+    "agente": "Sofia Uc",
+    "tipo": "Auto",
+    "prima": 3705,
+    "siniestros": 0,
+    "exposicion": 207728,
+    "activa": true
+  },
+  {
+    "poliza_id": "P030",
+    "cliente": "Cliente 08",
+    "agente": "Ana Torres",
+    "tipo": "Auto",
+    "prima": 2564,
+    "siniestros": 0,
+    "exposicion": 236619,
+    "activa": true
+  },
+  {
+    "poliza_id": "P031",
+    "cliente": "Cliente 07",
+    "agente": "Jorge Pat",
+    "tipo": "Hogar",
+    "prima": 3470,
+    "siniestros": 2,
+    "exposicion": 579245,
+    "activa": true
+  },
+  {
+    "poliza_id": "P032",
+    "cliente": "Cliente 08",
+    "agente": "Jorge Pat",
+    "tipo": "Vida",
+    "prima": 6167,
+    "siniestros": 0,
+    "exposicion": 499829,
+    "activa": true
+  },
+  {
+    "poliza_id": "P033",
+    "cliente": "Cliente 14",
+    "agente": "Marta Cab",
+    "tipo": "Vida",
+    "prima": 6412,
+    "siniestros": 1,
+    "exposicion": 852899,
+    "activa": true
+  },
+  {
+    "poliza_id": "P034",
+    "cliente": "Cliente 02",
+    "agente": "Ana Torres",
+    "tipo": "Vida",
+    "prima": 5889,
+    "siniestros": 2,
+    "exposicion": 819741,
+    "activa": true
+  },
+  {
+    "poliza_id": "P035",
+    "cliente": "Cliente 18",
+    "agente": "Luis Medina",
+    "tipo": "Vida",
+    "prima": 5074,
+    "siniestros": 0,
+    "exposicion": 621187,
+    "activa": true
+  },
+  {
+    "poliza_id": "P036",
+    "cliente": "Cliente 15",
+    "agente": "Ana Torres",
+    "tipo": "Hogar",
+    "prima": 3400,
+    "siniestros": 1,
+    "exposicion": 226522,
+    "activa": true
+  },
+  {
+    "poliza_id": "P037",
+    "cliente": "Cliente 03",
+    "agente": "Ana Torres",
+    "tipo": "Auto",
+    "prima": 2840,
+    "siniestros": 0,
+    "exposicion": 256539,
+    "activa": true
+  },
+  {
+    "poliza_id": "P038",
+    "cliente": "Cliente 02",
+    "agente": "Jorge Pat",
+    "tipo": "Auto",
+    "prima": 3276,
+    "siniestros": 3,
+    "exposicion": 150565,
+    "activa": true
+  },
+  {
+    "poliza_id": "P039",
+    "cliente": "Cliente 10",
+    "agente": "Jorge Pat",
+    "tipo": "Vida",
+    "prima": 6776,
+    "siniestros": 1,
+    "exposicion": 747011,
+    "activa": false
+  },
+  {
+    "poliza_id": "P040",
+    "cliente": "Cliente 07",
+    "agente": "Marta Cab",
+    "tipo": "Auto",
+    "prima": 3686,
+    "siniestros": 0,
+    "exposicion": 342869,
+    "activa": true
+  },
+  {
+    "poliza_id": "P041",
+    "cliente": "Cliente 02",
+    "agente": "Ana Torres",
+    "tipo": "Hogar",
+    "prima": 4176,
+    "siniestros": 2,
+    "exposicion": 463638,
+    "activa": true
+  },
+  {
+    "poliza_id": "P042",
+    "cliente": "Cliente 17",
+    "agente": "Ana Torres",
+    "tipo": "Auto",
+    "prima": 2880,
+    "siniestros": 1,
+    "exposicion": 167962,
+    "activa": true
+  },
+  {
+    "poliza_id": "P043",
+    "cliente": "Cliente 13",
+    "agente": "Luis Medina",
+    "tipo": "Auto",
+    "prima": 3666,
+    "siniestros": 1,
+    "exposicion": 214543,
+    "activa": false
+  },
+  {
+    "poliza_id": "P044",
+    "cliente": "Cliente 14",
+    "agente": "Ana Torres",
+    "tipo": "Hogar",
+    "prima": 4395,
+    "siniestros": 0,
+    "exposicion": 496341,
+    "activa": true
+  },
+  {
+    "poliza_id": "P045",
+    "cliente": "Cliente 11",
+    "agente": "Luis Medina",
+    "tipo": "Auto",
+    "prima": 3043,
+    "siniestros": 0,
+    "exposicion": 253752,
+    "activa": true
+  },
+  {
+    "poliza_id": "P046",
+    "cliente": "Cliente 11",
+    "agente": "Jorge Pat",
+    "tipo": "Auto",
+    "prima": 2519,
+    "siniestros": 1,
+    "exposicion": 270136,
+    "activa": true
+  },
+  {
+    "poliza_id": "P047",
+    "cliente": "Cliente 03",
+    "agente": "Ana Torres",
+    "tipo": "Hogar",
+    "prima": 3636,
+    "siniestros": 0,
+    "exposicion": 465229,
+    "activa": true
+  },
+  {
+    "poliza_id": "P048",
+    "cliente": "Cliente 08",
+    "agente": "Ana Torres",
+    "tipo": "Vida",
+    "prima": 5667,
+    "siniestros": 0,
+    "exposicion": 482704,
+    "activa": true
+  },
+  {
+    "poliza_id": "P049",
+    "cliente": "Cliente 20",
+    "agente": "Marta Cab",
+    "tipo": "Hogar",
+    "prima": 4283,
+    "siniestros": 1,
+    "exposicion": 204101,
+    "activa": true
+  },
+  {
+    "poliza_id": "P050",
+    "cliente": "Cliente 05",
+    "agente": "Ana Torres",
+    "tipo": "Vida",
+    "prima": 4972,
+    "siniestros": 0,
+    "exposicion": 866465,
+    "activa": true
+  }
+]

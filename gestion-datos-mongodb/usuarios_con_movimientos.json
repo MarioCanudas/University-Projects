@@ -1,0 +1,2892 @@
+[
+  {
+    "_id": "u1",
+    "nombre": "Ana Torres",
+    "email": "usuario1@ejemplo.com",
+    "fechaAlta": "2026-05-12T15:46:46Z",
+    "movimientos": [
+      {
+        "_id": "m1",
+        "id_usuario": "u1",
+        "tipo": "transferencia",
+        "monto": 3029.99,
+        "fecha": "2026-03-12T22:21:58Z"
+      },
+      {
+        "_id": "m2",
+        "id_usuario": "u1",
+        "tipo": "deposito",
+        "monto": 3594.3,
+        "fecha": "2026-06-29T17:38:42Z"
+      },
+      {
+        "_id": "m3",
+        "id_usuario": "u1",
+        "tipo": "transferencia",
+        "monto": 2126.62,
+        "fecha": "2025-12-15T21:51:48Z"
+      },
+      {
+        "_id": "m4",
+        "id_usuario": "u1",
+        "tipo": "transferencia",
+        "monto": 1427.04,
+        "fecha": "2025-01-06T01:08:44Z"
+      },
+      {
+        "_id": "m5",
+        "id_usuario": "u1",
+        "tipo": "deposito",
+        "monto": 3505.79,
+        "fecha": "2025-09-22T06:43:45Z"
+      },
+      {
+        "_id": "m6",
+        "id_usuario": "u1",
+        "tipo": "retiro",
+        "monto": 819.62,
+        "fecha": "2026-08-17T00:33:43Z"
+      },
+      {
+        "_id": "m7",
+        "id_usuario": "u1",
+        "tipo": "retiro",
+        "monto": 555.94,
+        "fecha": "2025-10-23T02:21:29Z"
+      },
+      {
+        "_id": "m8",
+        "id_usuario": "u1",
+        "tipo": "deposito",
+        "monto": 1826.95,
+        "fecha": "2025-09-25T03:47:57Z"
+      },
+      {
+        "_id": "m9",
+        "id_usuario": "u1",
+        "tipo": "transferencia",
+        "monto": 1359.38,
+        "fecha": "2025-02-03T17:58:29Z"
+      },
+      {
+        "_id": "m10",
+        "id_usuario": "u1",
+        "tipo": "transferencia",
+        "monto": 2324.15,
+        "fecha": "2025-04-07T22:55:41Z"
+      },
+      {
+        "_id": "m11",
+        "id_usuario": "u1",
+        "tipo": "retiro",
+        "monto": 440.06,
+        "fecha": "2025-08-16T17:14:21Z"
+      },
+      {
+        "_id": "m12",
+        "id_usuario": "u1",
+        "tipo": "transferencia",
+        "monto": 3111.67,
+        "fecha": "2025-10-08T21:21:55Z"
+      },
+      {
+        "_id": "m13",
+        "id_usuario": "u1",
+        "tipo": "transferencia",
+        "monto": 1001.83,
+        "fecha": "2025-02-24T00:36:07Z"
+      },
+      {
+        "_id": "m14",
+        "id_usuario": "u1",
+        "tipo": "deposito",
+        "monto": 3323.25,
+        "fecha": "2026-08-24T11:02:18Z"
+      },
+      {
+        "_id": "m15",
+        "id_usuario": "u1",
+        "tipo": "retiro",
+        "monto": 4926.85,
+        "fecha": "2025-06-30T19:32:11Z"
+      },
+      {
+        "_id": "m16",
+        "id_usuario": "u1",
+        "tipo": "deposito",
+        "monto": 1931.62,
+        "fecha": "2025-12-19T04:10:50Z"
+      },
+      {
+        "_id": "m17",
+        "id_usuario": "u1",
+        "tipo": "transferencia",
+        "monto": 4178.85,
+        "fecha": "2025-05-07T08:05:31Z"
+      }
+    ]
+  },
+  {
+    "_id": "u2",
+    "nombre": "Luis Peña",
+    "email": "usuario2@ejemplo.com",
+    "fechaAlta": "2025-03-28T11:21:41Z",
+    "movimientos": [
+      {
+        "_id": "m18",
+        "id_usuario": "u2",
+        "tipo": "retiro",
+        "monto": 1087.06,
+        "fecha": "2025-07-27T08:49:38Z"
+      },
+      {
+        "_id": "m19",
+        "id_usuario": "u2",
+        "tipo": "transferencia",
+        "monto": 4686.44,
+        "fecha": "2026-05-19T08:15:18Z"
+      },
+      {
+        "_id": "m20",
+        "id_usuario": "u2",
+        "tipo": "deposito",
+        "monto": 3065.2,
+        "fecha": "2025-05-13T22:15:20Z"
+      },
+      {
+        "_id": "m21",
+        "id_usuario": "u2",
+        "tipo": "transferencia",
+        "monto": 3659.18,
+        "fecha": "2025-05-07T22:02:35Z"
+      },
+      {
+        "_id": "m22",
+        "id_usuario": "u2",
+        "tipo": "retiro",
+        "monto": 1928.3,
+        "fecha": "2026-05-13T02:27:36Z"
+      },
+      {
+        "_id": "m23",
+        "id_usuario": "u2",
+        "tipo": "transferencia",
+        "monto": 2806.9,
+        "fecha": "2026-06-16T18:08:04Z"
+      },
+      {
+        "_id": "m24",
+        "id_usuario": "u2",
+        "tipo": "retiro",
+        "monto": 4222.12,
+        "fecha": "2026-08-26T17:41:12Z"
+      },
+      {
+        "_id": "m25",
+        "id_usuario": "u2",
+        "tipo": "deposito",
+        "monto": 1183.79,
+        "fecha": "2025-01-25T22:23:30Z"
+      },
+      {
+        "_id": "m26",
+        "id_usuario": "u2",
+        "tipo": "retiro",
+        "monto": 2035.77,
+        "fecha": "2025-02-21T09:50:42Z"
+      },
+      {
+        "_id": "m27",
+        "id_usuario": "u2",
+        "tipo": "deposito",
+        "monto": 4570.02,
+        "fecha": "2026-03-17T13:00:08Z"
+      },
+      {
+        "_id": "m28",
+        "id_usuario": "u2",
+        "tipo": "transferencia",
+        "monto": 1607.66,
+        "fecha": "2026-05-25T02:15:44Z"
+      },
+      {
+        "_id": "m29",
+        "id_usuario": "u2",
+        "tipo": "retiro",
+        "monto": 2008.38,
+        "fecha": "2026-05-15T07:37:38Z"
+      },
+      {
+        "_id": "m30",
+        "id_usuario": "u2",
+        "tipo": "retiro",
+        "monto": 757.21,
+        "fecha": "2025-04-19T10:53:52Z"
+      },
+      {
+        "_id": "m31",
+        "id_usuario": "u2",
+        "tipo": "deposito",
+        "monto": 3737.7,
+        "fecha": "2026-02-23T15:15:53Z"
+      },
+      {
+        "_id": "m32",
+        "id_usuario": "u2",
+        "tipo": "retiro",
+        "monto": 3747.72,
+        "fecha": "2025-11-29T18:35:07Z"
+      },
+      {
+        "_id": "m33",
+        "id_usuario": "u2",
+        "tipo": "transferencia",
+        "monto": 2027.03,
+        "fecha": "2025-06-20T08:26:06Z"
+      },
+      {
+        "_id": "m34",
+        "id_usuario": "u2",
+        "tipo": "deposito",
+        "monto": 2572.16,
+        "fecha": "2025-03-12T14:40:27Z"
+      },
+      {
+        "_id": "m35",
+        "id_usuario": "u2",
+        "tipo": "deposito",
+        "monto": 4312.46,
+        "fecha": "2025-04-29T17:10:07Z"
+      },
+      {
+        "_id": "m36",
+        "id_usuario": "u2",
+        "tipo": "transferencia",
+        "monto": 841.91,
+        "fecha": "2026-06-13T13:05:21Z"
+      },
+      {
+        "_id": "m37",
+        "id_usuario": "u2",
+        "tipo": "retiro",
+        "monto": 3002.22,
+        "fecha": "2025-10-26T20:34:57Z"
+      },
+      {
+        "_id": "m38",
+        "id_usuario": "u2",
+        "tipo": "retiro",
+        "monto": 2999.65,
+        "fecha": "2025-12-30T13:04:56Z"
+      }
+    ]
+  },
+  {
+    "_id": "u3",
+    "nombre": "María Uc",
+    "email": "usuario3@ejemplo.com",
+    "fechaAlta": "2025-01-20T10:14:03Z",
+    "movimientos": [
+      {
+        "_id": "m39",
+        "id_usuario": "u3",
+        "tipo": "retiro",
+        "monto": 4856.84,
+        "fecha": "2025-01-09T22:01:18Z"
+      },
+      {
+        "_id": "m40",
+        "id_usuario": "u3",
+        "tipo": "transferencia",
+        "monto": 3617.57,
+        "fecha": "2026-06-14T12:00:08Z"
+      },
+      {
+        "_id": "m41",
+        "id_usuario": "u3",
+        "tipo": "transferencia",
+        "monto": 3766.85,
+        "fecha": "2026-08-20T23:43:07Z"
+      },
+      {
+        "_id": "m42",
+        "id_usuario": "u3",
+        "tipo": "transferencia",
+        "monto": 1733.87,
+        "fecha": "2025-08-16T23:14:20Z"
+      },
+      {
+        "_id": "m43",
+        "id_usuario": "u3",
+        "tipo": "retiro",
+        "monto": 832.88,
+        "fecha": "2025-01-03T12:29:49Z"
+      },
+      {
+        "_id": "m44",
+        "id_usuario": "u3",
+        "tipo": "transferencia",
+        "monto": 4385.47,
+        "fecha": "2025-07-24T13:55:39Z"
+      },
+      {
+        "_id": "m45",
+        "id_usuario": "u3",
+        "tipo": "transferencia",
+        "monto": 3821.71,
+        "fecha": "2026-01-30T07:52:20Z"
+      },
+      {
+        "_id": "m46",
+        "id_usuario": "u3",
+        "tipo": "deposito",
+        "monto": 4359.07,
+        "fecha": "2025-08-20T19:24:50Z"
+      },
+      {
+        "_id": "m47",
+        "id_usuario": "u3",
+        "tipo": "transferencia",
+        "monto": 2562.93,
+        "fecha": "2025-06-04T11:58:18Z"
+      },
+      {
+        "_id": "m48",
+        "id_usuario": "u3",
+        "tipo": "deposito",
+        "monto": 1900.87,
+        "fecha": "2025-05-06T11:29:32Z"
+      },
+      {
+        "_id": "m49",
+        "id_usuario": "u3",
+        "tipo": "transferencia",
+        "monto": 4769.82,
+        "fecha": "2026-02-16T22:30:32Z"
+      },
+      {
+        "_id": "m50",
+        "id_usuario": "u3",
+        "tipo": "deposito",
+        "monto": 3014.78,
+        "fecha": "2026-01-15T12:16:14Z"
+      },
+      {
+        "_id": "m51",
+        "id_usuario": "u3",
+        "tipo": "deposito",
+        "monto": 603.75,
+        "fecha": "2025-10-09T22:27:06Z"
+      },
+      {
+        "_id": "m52",
+        "id_usuario": "u3",
+        "tipo": "retiro",
+        "monto": 1235.29,
+        "fecha": "2025-07-07T02:10:18Z"
+      },
+      {
+        "_id": "m53",
+        "id_usuario": "u3",
+        "tipo": "transferencia",
+        "monto": 4737.4,
+        "fecha": "2025-03-08T12:41:45Z"
+      },
+      {
+        "_id": "m54",
+        "id_usuario": "u3",
+        "tipo": "transferencia",
+        "monto": 2455.65,
+        "fecha": "2025-02-23T18:12:53Z"
+      },
+      {
+        "_id": "m55",
+        "id_usuario": "u3",
+        "tipo": "transferencia",
+        "monto": 3840.88,
+        "fecha": "2025-04-10T17:23:25Z"
+      },
+      {
+        "_id": "m56",
+        "id_usuario": "u3",
+        "tipo": "transferencia",
+        "monto": 2402.65,
+        "fecha": "2026-03-04T01:04:54Z"
+      },
+      {
+        "_id": "m57",
+        "id_usuario": "u3",
+        "tipo": "deposito",
+        "monto": 1362.03,
+        "fecha": "2026-04-17T03:43:48Z"
+      },
+      {
+        "_id": "m58",
+        "id_usuario": "u3",
+        "tipo": "retiro",
+        "monto": 4823.6,
+        "fecha": "2026-02-23T21:12:27Z"
+      },
+      {
+        "_id": "m59",
+        "id_usuario": "u3",
+        "tipo": "transferencia",
+        "monto": 3464.84,
+        "fecha": "2026-07-08T18:19:55Z"
+      },
+      {
+        "_id": "m60",
+        "id_usuario": "u3",
+        "tipo": "retiro",
+        "monto": 2025.01,
+        "fecha": "2026-06-06T17:09:08Z"
+      },
+      {
+        "_id": "m61",
+        "id_usuario": "u3",
+        "tipo": "transferencia",
+        "monto": 1898.43,
+        "fecha": "2026-02-07T00:18:46Z"
+      },
+      {
+        "_id": "m62",
+        "id_usuario": "u3",
+        "tipo": "retiro",
+        "monto": 648.97,
+        "fecha": "2025-06-24T12:39:43Z"
+      },
+      {
+        "_id": "m63",
+        "id_usuario": "u3",
+        "tipo": "deposito",
+        "monto": 1723.52,
+        "fecha": "2026-04-02T22:52:09Z"
+      },
+      {
+        "_id": "m64",
+        "id_usuario": "u3",
+        "tipo": "transferencia",
+        "monto": 1189.07,
+        "fecha": "2025-06-21T01:08:58Z"
+      }
+    ]
+  },
+  {
+    "_id": "u4",
+    "nombre": "Jorge Canul",
+    "email": "usuario4@ejemplo.com",
+    "fechaAlta": "2026-07-30T23:30:11Z",
+    "movimientos": [
+      {
+        "_id": "m65",
+        "id_usuario": "u4",
+        "tipo": "deposito",
+        "monto": 3553.81,
+        "fecha": "2025-02-15T17:29:11Z"
+      },
+      {
+        "_id": "m66",
+        "id_usuario": "u4",
+        "tipo": "deposito",
+        "monto": 383.63,
+        "fecha": "2025-01-25T09:34:47Z"
+      },
+      {
+        "_id": "m67",
+        "id_usuario": "u4",
+        "tipo": "retiro",
+        "monto": 400.74,
+        "fecha": "2025-07-04T20:43:40Z"
+      },
+      {
+        "_id": "m68",
+        "id_usuario": "u4",
+        "tipo": "retiro",
+        "monto": 3361.44,
+        "fecha": "2025-06-16T09:39:48Z"
+      },
+      {
+        "_id": "m69",
+        "id_usuario": "u4",
+        "tipo": "transferencia",
+        "monto": 704.94,
+        "fecha": "2026-03-20T13:00:53Z"
+      },
+      {
+        "_id": "m70",
+        "id_usuario": "u4",
+        "tipo": "transferencia",
+        "monto": 2389.72,
+        "fecha": "2026-01-03T08:51:16Z"
+      },
+      {
+        "_id": "m71",
+        "id_usuario": "u4",
+        "tipo": "retiro",
+        "monto": 992.53,
+        "fecha": "2025-03-17T06:55:16Z"
+      },
+      {
+        "_id": "m72",
+        "id_usuario": "u4",
+        "tipo": "transferencia",
+        "monto": 2183.7,
+        "fecha": "2025-11-26T00:04:40Z"
+      },
+      {
+        "_id": "m73",
+        "id_usuario": "u4",
+        "tipo": "retiro",
+        "monto": 2361.77,
+        "fecha": "2026-07-21T06:57:32Z"
+      },
+      {
+        "_id": "m74",
+        "id_usuario": "u4",
+        "tipo": "deposito",
+        "monto": 3383.15,
+        "fecha": "2026-05-17T21:39:49Z"
+      }
+    ]
+  },
+  {
+    "_id": "u5",
+    "nombre": "Sofía Dzul",
+    "email": "usuario5@ejemplo.com",
+    "fechaAlta": "2025-08-02T14:55:05Z",
+    "movimientos": [
+      {
+        "_id": "m75",
+        "id_usuario": "u5",
+        "tipo": "deposito",
+        "monto": 2042.98,
+        "fecha": "2025-09-21T13:03:32Z"
+      },
+      {
+        "_id": "m76",
+        "id_usuario": "u5",
+        "tipo": "deposito",
+        "monto": 1280.85,
+        "fecha": "2025-05-28T17:45:03Z"
+      },
+      {
+        "_id": "m77",
+        "id_usuario": "u5",
+        "tipo": "transferencia",
+        "monto": 2270.64,
+        "fecha": "2025-11-24T16:26:37Z"
+      },
+      {
+        "_id": "m78",
+        "id_usuario": "u5",
+        "tipo": "deposito",
+        "monto": 1428.8,
+        "fecha": "2025-07-14T00:43:46Z"
+      },
+      {
+        "_id": "m79",
+        "id_usuario": "u5",
+        "tipo": "deposito",
+        "monto": 2243.5,
+        "fecha": "2026-03-04T10:48:26Z"
+      },
+      {
+        "_id": "m80",
+        "id_usuario": "u5",
+        "tipo": "deposito",
+        "monto": 300.41,
+        "fecha": "2026-02-24T21:17:22Z"
+      },
+      {
+        "_id": "m81",
+        "id_usuario": "u5",
+        "tipo": "deposito",
+        "monto": 4846.53,
+        "fecha": "2026-08-09T07:28:44Z"
+      },
+      {
+        "_id": "m82",
+        "id_usuario": "u5",
+        "tipo": "deposito",
+        "monto": 873.24,
+        "fecha": "2026-01-13T05:00:24Z"
+      },
+      {
+        "_id": "m83",
+        "id_usuario": "u5",
+        "tipo": "retiro",
+        "monto": 1108.05,
+        "fecha": "2025-11-08T11:55:58Z"
+      },
+      {
+        "_id": "m84",
+        "id_usuario": "u5",
+        "tipo": "deposito",
+        "monto": 864.95,
+        "fecha": "2025-01-02T16:10:44Z"
+      },
+      {
+        "_id": "m85",
+        "id_usuario": "u5",
+        "tipo": "retiro",
+        "monto": 1362.76,
+        "fecha": "2025-12-20T09:58:14Z"
+      },
+      {
+        "_id": "m86",
+        "id_usuario": "u5",
+        "tipo": "retiro",
+        "monto": 2143.89,
+        "fecha": "2026-07-22T09:36:21Z"
+      },
+      {
+        "_id": "m87",
+        "id_usuario": "u5",
+        "tipo": "transferencia",
+        "monto": 3326.26,
+        "fecha": "2026-01-14T00:12:45Z"
+      }
+    ]
+  },
+  {
+    "_id": "u6",
+    "nombre": "Pedro Chan",
+    "email": "usuario6@ejemplo.com",
+    "fechaAlta": "2025-07-10T05:06:54Z",
+    "movimientos": [
+      {
+        "_id": "m88",
+        "id_usuario": "u6",
+        "tipo": "deposito",
+        "monto": 1518.7,
+        "fecha": "2025-02-15T10:12:27Z"
+      },
+      {
+        "_id": "m89",
+        "id_usuario": "u6",
+        "tipo": "transferencia",
+        "monto": 3691.9,
+        "fecha": "2025-02-17T08:19:53Z"
+      },
+      {
+        "_id": "m90",
+        "id_usuario": "u6",
+        "tipo": "transferencia",
+        "monto": 1602.34,
+        "fecha": "2025-02-08T22:43:15Z"
+      },
+      {
+        "_id": "m91",
+        "id_usuario": "u6",
+        "tipo": "transferencia",
+        "monto": 2410.1,
+        "fecha": "2026-02-17T12:54:31Z"
+      },
+      {
+        "_id": "m92",
+        "id_usuario": "u6",
+        "tipo": "deposito",
+        "monto": 331.55,
+        "fecha": "2026-01-30T10:36:33Z"
+      },
+      {
+        "_id": "m93",
+        "id_usuario": "u6",
+        "tipo": "deposito",
+        "monto": 4264.15,
+        "fecha": "2025-02-23T05:19:48Z"
+      },
+      {
+        "_id": "m94",
+        "id_usuario": "u6",
+        "tipo": "transferencia",
+        "monto": 386.41,
+        "fecha": "2025-07-02T16:31:06Z"
+      },
+      {
+        "_id": "m95",
+        "id_usuario": "u6",
+        "tipo": "retiro",
+        "monto": 643.44,
+        "fecha": "2026-03-19T11:31:09Z"
+      },
+      {
+        "_id": "m96",
+        "id_usuario": "u6",
+        "tipo": "deposito",
+        "monto": 2915.65,
+        "fecha": "2025-01-31T20:50:17Z"
+      },
+      {
+        "_id": "m97",
+        "id_usuario": "u6",
+        "tipo": "transferencia",
+        "monto": 455.82,
+        "fecha": "2026-05-26T14:19:26Z"
+      },
+      {
+        "_id": "m98",
+        "id_usuario": "u6",
+        "tipo": "transferencia",
+        "monto": 2847.87,
+        "fecha": "2025-09-03T17:33:40Z"
+      },
+      {
+        "_id": "m99",
+        "id_usuario": "u6",
+        "tipo": "retiro",
+        "monto": 1061.08,
+        "fecha": "2026-07-11T06:46:58Z"
+      },
+      {
+        "_id": "m100",
+        "id_usuario": "u6",
+        "tipo": "retiro",
+        "monto": 1231.5,
+        "fecha": "2025-11-04T09:58:58Z"
+      },
+      {
+        "_id": "m101",
+        "id_usuario": "u6",
+        "tipo": "deposito",
+        "monto": 3374.87,
+        "fecha": "2025-08-22T00:21:03Z"
+      }
+    ]
+  },
+  {
+    "_id": "u7",
+    "nombre": "Karla Ek",
+    "email": "usuario7@ejemplo.com",
+    "fechaAlta": "2025-06-23T08:56:59Z",
+    "movimientos": [
+      {
+        "_id": "m102",
+        "id_usuario": "u7",
+        "tipo": "retiro",
+        "monto": 4648.64,
+        "fecha": "2025-02-26T08:18:06Z"
+      },
+      {
+        "_id": "m103",
+        "id_usuario": "u7",
+        "tipo": "deposito",
+        "monto": 2318.51,
+        "fecha": "2026-03-14T06:57:43Z"
+      },
+      {
+        "_id": "m104",
+        "id_usuario": "u7",
+        "tipo": "deposito",
+        "monto": 412.64,
+        "fecha": "2025-06-15T13:29:03Z"
+      },
+      {
+        "_id": "m105",
+        "id_usuario": "u7",
+        "tipo": "transferencia",
+        "monto": 1362.74,
+        "fecha": "2025-09-29T01:59:46Z"
+      },
+      {
+        "_id": "m106",
+        "id_usuario": "u7",
+        "tipo": "deposito",
+        "monto": 4402.39,
+        "fecha": "2025-10-15T00:29:03Z"
+      },
+      {
+        "_id": "m107",
+        "id_usuario": "u7",
+        "tipo": "retiro",
+        "monto": 830.85,
+        "fecha": "2026-02-26T22:19:00Z"
+      },
+      {
+        "_id": "m108",
+        "id_usuario": "u7",
+        "tipo": "transferencia",
+        "monto": 1547.46,
+        "fecha": "2026-05-23T23:00:07Z"
+      },
+      {
+        "_id": "m109",
+        "id_usuario": "u7",
+        "tipo": "transferencia",
+        "monto": 88.72,
+        "fecha": "2026-03-07T18:32:09Z"
+      },
+      {
+        "_id": "m110",
+        "id_usuario": "u7",
+        "tipo": "retiro",
+        "monto": 4662.19,
+        "fecha": "2025-03-22T10:59:32Z"
+      },
+      {
+        "_id": "m111",
+        "id_usuario": "u7",
+        "tipo": "deposito",
+        "monto": 1359.11,
+        "fecha": "2025-03-25T03:17:42Z"
+      },
+      {
+        "_id": "m112",
+        "id_usuario": "u7",
+        "tipo": "transferencia",
+        "monto": 2788.46,
+        "fecha": "2025-07-31T12:56:19Z"
+      },
+      {
+        "_id": "m113",
+        "id_usuario": "u7",
+        "tipo": "retiro",
+        "monto": 3043.91,
+        "fecha": "2026-07-12T09:15:38Z"
+      },
+      {
+        "_id": "m114",
+        "id_usuario": "u7",
+        "tipo": "retiro",
+        "monto": 1057.81,
+        "fecha": "2026-05-08T15:03:08Z"
+      },
+      {
+        "_id": "m115",
+        "id_usuario": "u7",
+        "tipo": "retiro",
+        "monto": 2551.77,
+        "fecha": "2025-07-15T01:14:21Z"
+      },
+      {
+        "_id": "m116",
+        "id_usuario": "u7",
+        "tipo": "deposito",
+        "monto": 506.88,
+        "fecha": "2025-11-26T00:01:28Z"
+      },
+      {
+        "_id": "m117",
+        "id_usuario": "u7",
+        "tipo": "retiro",
+        "monto": 268.23,
+        "fecha": "2025-09-17T01:56:40Z"
+      },
+      {
+        "_id": "m118",
+        "id_usuario": "u7",
+        "tipo": "deposito",
+        "monto": 3203.71,
+        "fecha": "2025-07-23T11:12:00Z"
+      },
+      {
+        "_id": "m119",
+        "id_usuario": "u7",
+        "tipo": "deposito",
+        "monto": 3719.09,
+        "fecha": "2026-03-05T12:04:06Z"
+      },
+      {
+        "_id": "m120",
+        "id_usuario": "u7",
+        "tipo": "transferencia",
+        "monto": 2167.05,
+        "fecha": "2025-01-08T12:15:22Z"
+      },
+      {
+        "_id": "m121",
+        "id_usuario": "u7",
+        "tipo": "deposito",
+        "monto": 422.46,
+        "fecha": "2026-06-21T17:32:21Z"
+      },
+      {
+        "_id": "m122",
+        "id_usuario": "u7",
+        "tipo": "deposito",
+        "monto": 2750.67,
+        "fecha": "2025-10-14T18:41:05Z"
+      },
+      {
+        "_id": "m123",
+        "id_usuario": "u7",
+        "tipo": "transferencia",
+        "monto": 2785,
+        "fecha": "2025-11-30T19:48:18Z"
+      },
+      {
+        "_id": "m124",
+        "id_usuario": "u7",
+        "tipo": "deposito",
+        "monto": 257.05,
+        "fecha": "2025-10-11T05:35:48Z"
+      },
+      {
+        "_id": "m125",
+        "id_usuario": "u7",
+        "tipo": "deposito",
+        "monto": 4499.68,
+        "fecha": "2025-06-13T04:06:37Z"
+      }
+    ]
+  },
+  {
+    "_id": "u8",
+    "nombre": "Diego Pool",
+    "email": "usuario8@ejemplo.com",
+    "fechaAlta": "2025-04-19T09:10:31Z",
+    "movimientos": [
+      {
+        "_id": "m126",
+        "id_usuario": "u8",
+        "tipo": "transferencia",
+        "monto": 558.83,
+        "fecha": "2026-08-29T22:25:14Z"
+      },
+      {
+        "_id": "m127",
+        "id_usuario": "u8",
+        "tipo": "transferencia",
+        "monto": 4426.47,
+        "fecha": "2025-11-12T15:25:24Z"
+      },
+      {
+        "_id": "m128",
+        "id_usuario": "u8",
+        "tipo": "transferencia",
+        "monto": 3759.91,
+        "fecha": "2025-07-03T21:06:13Z"
+      },
+      {
+        "_id": "m129",
+        "id_usuario": "u8",
+        "tipo": "deposito",
+        "monto": 4882.22,
+        "fecha": "2025-05-18T12:29:43Z"
+      },
+      {
+        "_id": "m130",
+        "id_usuario": "u8",
+        "tipo": "retiro",
+        "monto": 172.69,
+        "fecha": "2026-07-27T02:33:24Z"
+      },
+      {
+        "_id": "m131",
+        "id_usuario": "u8",
+        "tipo": "retiro",
+        "monto": 3922.81,
+        "fecha": "2025-11-16T18:53:22Z"
+      },
+      {
+        "_id": "m132",
+        "id_usuario": "u8",
+        "tipo": "transferencia",
+        "monto": 4327.12,
+        "fecha": "2025-07-12T18:10:21Z"
+      },
+      {
+        "_id": "m133",
+        "id_usuario": "u8",
+        "tipo": "retiro",
+        "monto": 838.03,
+        "fecha": "2026-06-29T16:46:22Z"
+      },
+      {
+        "_id": "m134",
+        "id_usuario": "u8",
+        "tipo": "deposito",
+        "monto": 1943.58,
+        "fecha": "2025-01-31T01:52:44Z"
+      },
+      {
+        "_id": "m135",
+        "id_usuario": "u8",
+        "tipo": "retiro",
+        "monto": 1151.05,
+        "fecha": "2025-12-24T12:40:27Z"
+      },
+      {
+        "_id": "m136",
+        "id_usuario": "u8",
+        "tipo": "retiro",
+        "monto": 1560.69,
+        "fecha": "2025-06-26T18:41:14Z"
+      },
+      {
+        "_id": "m137",
+        "id_usuario": "u8",
+        "tipo": "deposito",
+        "monto": 167.14,
+        "fecha": "2025-05-31T00:12:00Z"
+      },
+      {
+        "_id": "m138",
+        "id_usuario": "u8",
+        "tipo": "retiro",
+        "monto": 1674.9,
+        "fecha": "2025-02-23T22:05:47Z"
+      },
+      {
+        "_id": "m139",
+        "id_usuario": "u8",
+        "tipo": "retiro",
+        "monto": 1788.17,
+        "fecha": "2026-01-31T16:00:36Z"
+      },
+      {
+        "_id": "m140",
+        "id_usuario": "u8",
+        "tipo": "retiro",
+        "monto": 3413.61,
+        "fecha": "2026-02-21T11:47:08Z"
+      },
+      {
+        "_id": "m141",
+        "id_usuario": "u8",
+        "tipo": "retiro",
+        "monto": 4699.22,
+        "fecha": "2025-03-31T14:07:33Z"
+      },
+      {
+        "_id": "m142",
+        "id_usuario": "u8",
+        "tipo": "retiro",
+        "monto": 933.91,
+        "fecha": "2025-07-26T04:39:06Z"
+      }
+    ]
+  },
+  {
+    "_id": "u9",
+    "nombre": "Renata Cetz",
+    "email": "usuario9@ejemplo.com",
+    "fechaAlta": "2026-07-27T00:49:06Z",
+    "movimientos": [
+      {
+        "_id": "m143",
+        "id_usuario": "u9",
+        "tipo": "deposito",
+        "monto": 3003.03,
+        "fecha": "2025-09-26T12:04:29Z"
+      },
+      {
+        "_id": "m144",
+        "id_usuario": "u9",
+        "tipo": "transferencia",
+        "monto": 3942.82,
+        "fecha": "2025-12-05T22:58:17Z"
+      },
+      {
+        "_id": "m145",
+        "id_usuario": "u9",
+        "tipo": "transferencia",
+        "monto": 4921.97,
+        "fecha": "2025-03-31T19:47:37Z"
+      },
+      {
+        "_id": "m146",
+        "id_usuario": "u9",
+        "tipo": "retiro",
+        "monto": 4502.55,
+        "fecha": "2025-05-28T15:19:30Z"
+      },
+      {
+        "_id": "m147",
+        "id_usuario": "u9",
+        "tipo": "retiro",
+        "monto": 269.71,
+        "fecha": "2025-12-05T16:42:04Z"
+      },
+      {
+        "_id": "m148",
+        "id_usuario": "u9",
+        "tipo": "deposito",
+        "monto": 2623.61,
+        "fecha": "2026-02-23T05:28:21Z"
+      },
+      {
+        "_id": "m149",
+        "id_usuario": "u9",
+        "tipo": "transferencia",
+        "monto": 3611.18,
+        "fecha": "2026-07-31T06:57:06Z"
+      },
+      {
+        "_id": "m150",
+        "id_usuario": "u9",
+        "tipo": "transferencia",
+        "monto": 3369.61,
+        "fecha": "2025-10-10T21:34:49Z"
+      },
+      {
+        "_id": "m151",
+        "id_usuario": "u9",
+        "tipo": "retiro",
+        "monto": 396.37,
+        "fecha": "2026-05-31T22:17:16Z"
+      },
+      {
+        "_id": "m152",
+        "id_usuario": "u9",
+        "tipo": "retiro",
+        "monto": 3134.62,
+        "fecha": "2026-05-31T06:26:19Z"
+      },
+      {
+        "_id": "m153",
+        "id_usuario": "u9",
+        "tipo": "deposito",
+        "monto": 3612.78,
+        "fecha": "2025-08-22T06:24:46Z"
+      }
+    ]
+  },
+  {
+    "_id": "u10",
+    "nombre": "Iván Balam",
+    "email": "usuario10@ejemplo.com",
+    "fechaAlta": "2025-03-21T14:38:54Z",
+    "movimientos": [
+      {
+        "_id": "m154",
+        "id_usuario": "u10",
+        "tipo": "retiro",
+        "monto": 3351.12,
+        "fecha": "2025-09-11T08:29:24Z"
+      },
+      {
+        "_id": "m155",
+        "id_usuario": "u10",
+        "tipo": "retiro",
+        "monto": 3501.18,
+        "fecha": "2026-03-07T14:59:51Z"
+      },
+      {
+        "_id": "m156",
+        "id_usuario": "u10",
+        "tipo": "deposito",
+        "monto": 999.61,
+        "fecha": "2026-06-01T11:10:58Z"
+      },
+      {
+        "_id": "m157",
+        "id_usuario": "u10",
+        "tipo": "retiro",
+        "monto": 3402.72,
+        "fecha": "2025-05-16T04:06:17Z"
+      },
+      {
+        "_id": "m158",
+        "id_usuario": "u10",
+        "tipo": "transferencia",
+        "monto": 2867.07,
+        "fecha": "2025-11-12T09:47:23Z"
+      },
+      {
+        "_id": "m159",
+        "id_usuario": "u10",
+        "tipo": "transferencia",
+        "monto": 4176.94,
+        "fecha": "2025-08-25T00:38:22Z"
+      },
+      {
+        "_id": "m160",
+        "id_usuario": "u10",
+        "tipo": "retiro",
+        "monto": 1090.4,
+        "fecha": "2026-03-27T11:41:59Z"
+      },
+      {
+        "_id": "m161",
+        "id_usuario": "u10",
+        "tipo": "transferencia",
+        "monto": 3290.79,
+        "fecha": "2025-12-28T04:00:29Z"
+      },
+      {
+        "_id": "m162",
+        "id_usuario": "u10",
+        "tipo": "retiro",
+        "monto": 2238.69,
+        "fecha": "2025-06-15T23:40:58Z"
+      },
+      {
+        "_id": "m163",
+        "id_usuario": "u10",
+        "tipo": "transferencia",
+        "monto": 2392.27,
+        "fecha": "2026-07-26T15:18:56Z"
+      },
+      {
+        "_id": "m164",
+        "id_usuario": "u10",
+        "tipo": "deposito",
+        "monto": 3311.31,
+        "fecha": "2025-08-09T10:09:43Z"
+      },
+      {
+        "_id": "m165",
+        "id_usuario": "u10",
+        "tipo": "transferencia",
+        "monto": 3336.08,
+        "fecha": "2026-04-26T23:51:29Z"
+      },
+      {
+        "_id": "m166",
+        "id_usuario": "u10",
+        "tipo": "retiro",
+        "monto": 512.27,
+        "fecha": "2026-08-07T10:13:47Z"
+      },
+      {
+        "_id": "m167",
+        "id_usuario": "u10",
+        "tipo": "deposito",
+        "monto": 3380.34,
+        "fecha": "2025-06-24T11:36:19Z"
+      },
+      {
+        "_id": "m168",
+        "id_usuario": "u10",
+        "tipo": "deposito",
+        "monto": 779.4,
+        "fecha": "2025-02-05T21:29:10Z"
+      },
+      {
+        "_id": "m169",
+        "id_usuario": "u10",
+        "tipo": "deposito",
+        "monto": 4920.48,
+        "fecha": "2026-04-20T18:58:21Z"
+      },
+      {
+        "_id": "m170",
+        "id_usuario": "u10",
+        "tipo": "deposito",
+        "monto": 2304.31,
+        "fecha": "2026-05-05T03:40:39Z"
+      },
+      {
+        "_id": "m171",
+        "id_usuario": "u10",
+        "tipo": "transferencia",
+        "monto": 1012.45,
+        "fecha": "2026-06-25T20:59:02Z"
+      },
+      {
+        "_id": "m172",
+        "id_usuario": "u10",
+        "tipo": "retiro",
+        "monto": 2497.17,
+        "fecha": "2025-07-09T12:11:58Z"
+      },
+      {
+        "_id": "m173",
+        "id_usuario": "u10",
+        "tipo": "deposito",
+        "monto": 3297.49,
+        "fecha": "2025-01-05T07:21:46Z"
+      },
+      {
+        "_id": "m174",
+        "id_usuario": "u10",
+        "tipo": "deposito",
+        "monto": 3903.18,
+        "fecha": "2025-06-19T23:29:40Z"
+      },
+      {
+        "_id": "m175",
+        "id_usuario": "u10",
+        "tipo": "deposito",
+        "monto": 4030.34,
+        "fecha": "2026-06-25T12:44:08Z"
+      },
+      {
+        "_id": "m176",
+        "id_usuario": "u10",
+        "tipo": "transferencia",
+        "monto": 2349.52,
+        "fecha": "2026-03-09T22:47:49Z"
+      },
+      {
+        "_id": "m177",
+        "id_usuario": "u10",
+        "tipo": "deposito",
+        "monto": 4591.48,
+        "fecha": "2025-04-05T06:17:17Z"
+      },
+      {
+        "_id": "m178",
+        "id_usuario": "u10",
+        "tipo": "retiro",
+        "monto": 710.03,
+        "fecha": "2025-12-27T21:34:39Z"
+      },
+      {
+        "_id": "m179",
+        "id_usuario": "u10",
+        "tipo": "transferencia",
+        "monto": 2679.1,
+        "fecha": "2026-03-11T03:07:21Z"
+      }
+    ]
+  },
+  {
+    "_id": "u11",
+    "nombre": "Paola Chi",
+    "email": "usuario11@ejemplo.com",
+    "fechaAlta": "2026-06-10T14:35:33Z",
+    "movimientos": [
+      {
+        "_id": "m180",
+        "id_usuario": "u11",
+        "tipo": "retiro",
+        "monto": 4752.7,
+        "fecha": "2025-12-10T18:09:59Z"
+      },
+      {
+        "_id": "m181",
+        "id_usuario": "u11",
+        "tipo": "transferencia",
+        "monto": 4084.28,
+        "fecha": "2026-01-28T01:44:49Z"
+      },
+      {
+        "_id": "m182",
+        "id_usuario": "u11",
+        "tipo": "retiro",
+        "monto": 4161.32,
+        "fecha": "2026-03-02T13:04:24Z"
+      },
+      {
+        "_id": "m183",
+        "id_usuario": "u11",
+        "tipo": "retiro",
+        "monto": 4491.18,
+        "fecha": "2026-08-01T14:44:31Z"
+      },
+      {
+        "_id": "m184",
+        "id_usuario": "u11",
+        "tipo": "retiro",
+        "monto": 2277.85,
+        "fecha": "2026-08-07T22:08:06Z"
+      },
+      {
+        "_id": "m185",
+        "id_usuario": "u11",
+        "tipo": "deposito",
+        "monto": 4207.32,
+        "fecha": "2025-08-04T09:27:29Z"
+      },
+      {
+        "_id": "m186",
+        "id_usuario": "u11",
+        "tipo": "transferencia",
+        "monto": 2448.76,
+        "fecha": "2025-07-05T19:51:58Z"
+      },
+      {
+        "_id": "m187",
+        "id_usuario": "u11",
+        "tipo": "retiro",
+        "monto": 2227.37,
+        "fecha": "2026-07-09T05:26:25Z"
+      },
+      {
+        "_id": "m188",
+        "id_usuario": "u11",
+        "tipo": "retiro",
+        "monto": 1210.74,
+        "fecha": "2025-09-18T20:39:06Z"
+      },
+      {
+        "_id": "m189",
+        "id_usuario": "u11",
+        "tipo": "retiro",
+        "monto": 4470.48,
+        "fecha": "2025-03-04T14:04:35Z"
+      },
+      {
+        "_id": "m190",
+        "id_usuario": "u11",
+        "tipo": "deposito",
+        "monto": 796.61,
+        "fecha": "2025-10-25T12:17:43Z"
+      },
+      {
+        "_id": "m191",
+        "id_usuario": "u11",
+        "tipo": "transferencia",
+        "monto": 806.39,
+        "fecha": "2025-06-16T04:22:14Z"
+      },
+      {
+        "_id": "m192",
+        "id_usuario": "u11",
+        "tipo": "deposito",
+        "monto": 2103.6,
+        "fecha": "2025-09-15T00:04:34Z"
+      },
+      {
+        "_id": "m193",
+        "id_usuario": "u11",
+        "tipo": "transferencia",
+        "monto": 2356.33,
+        "fecha": "2025-02-18T08:43:01Z"
+      },
+      {
+        "_id": "m194",
+        "id_usuario": "u11",
+        "tipo": "deposito",
+        "monto": 4172.81,
+        "fecha": "2025-10-30T12:22:26Z"
+      },
+      {
+        "_id": "m195",
+        "id_usuario": "u11",
+        "tipo": "transferencia",
+        "monto": 4733.01,
+        "fecha": "2025-01-16T04:06:07Z"
+      },
+      {
+        "_id": "m196",
+        "id_usuario": "u11",
+        "tipo": "transferencia",
+        "monto": 1932.89,
+        "fecha": "2025-01-05T13:54:39Z"
+      },
+      {
+        "_id": "m197",
+        "id_usuario": "u11",
+        "tipo": "retiro",
+        "monto": 1528.13,
+        "fecha": "2025-10-30T21:52:40Z"
+      },
+      {
+        "_id": "m198",
+        "id_usuario": "u11",
+        "tipo": "retiro",
+        "monto": 2714.19,
+        "fecha": "2026-07-25T14:34:17Z"
+      },
+      {
+        "_id": "m199",
+        "id_usuario": "u11",
+        "tipo": "transferencia",
+        "monto": 4009.35,
+        "fecha": "2025-06-21T07:08:21Z"
+      },
+      {
+        "_id": "m200",
+        "id_usuario": "u11",
+        "tipo": "retiro",
+        "monto": 1136.14,
+        "fecha": "2025-12-05T12:34:17Z"
+      },
+      {
+        "_id": "m201",
+        "id_usuario": "u11",
+        "tipo": "retiro",
+        "monto": 193.67,
+        "fecha": "2025-09-19T01:54:31Z"
+      },
+      {
+        "_id": "m202",
+        "id_usuario": "u11",
+        "tipo": "transferencia",
+        "monto": 3411.75,
+        "fecha": "2025-11-11T01:00:32Z"
+      },
+      {
+        "_id": "m203",
+        "id_usuario": "u11",
+        "tipo": "transferencia",
+        "monto": 866.97,
+        "fecha": "2025-12-30T00:47:01Z"
+      },
+      {
+        "_id": "m204",
+        "id_usuario": "u11",
+        "tipo": "deposito",
+        "monto": 4904.57,
+        "fecha": "2026-02-19T20:47:10Z"
+      },
+      {
+        "_id": "m205",
+        "id_usuario": "u11",
+        "tipo": "deposito",
+        "monto": 4539.3,
+        "fecha": "2026-04-05T17:40:51Z"
+      },
+      {
+        "_id": "m206",
+        "id_usuario": "u11",
+        "tipo": "transferencia",
+        "monto": 3331.85,
+        "fecha": "2025-03-07T04:53:38Z"
+      },
+      {
+        "_id": "m207",
+        "id_usuario": "u11",
+        "tipo": "transferencia",
+        "monto": 2171.63,
+        "fecha": "2025-12-25T14:40:58Z"
+      },
+      {
+        "_id": "m208",
+        "id_usuario": "u11",
+        "tipo": "deposito",
+        "monto": 298.91,
+        "fecha": "2025-10-22T11:00:29Z"
+      }
+    ]
+  },
+  {
+    "_id": "u12",
+    "nombre": "Emilio Moo",
+    "email": "usuario12@ejemplo.com",
+    "fechaAlta": "2026-07-30T07:02:50Z",
+    "movimientos": [
+      {
+        "_id": "m209",
+        "id_usuario": "u12",
+        "tipo": "deposito",
+        "monto": 2300.76,
+        "fecha": "2025-09-20T03:27:58Z"
+      },
+      {
+        "_id": "m210",
+        "id_usuario": "u12",
+        "tipo": "retiro",
+        "monto": 1427.37,
+        "fecha": "2025-11-24T10:32:16Z"
+      },
+      {
+        "_id": "m211",
+        "id_usuario": "u12",
+        "tipo": "retiro",
+        "monto": 4182.81,
+        "fecha": "2026-01-01T07:09:17Z"
+      },
+      {
+        "_id": "m212",
+        "id_usuario": "u12",
+        "tipo": "deposito",
+        "monto": 3757.67,
+        "fecha": "2025-02-10T10:56:45Z"
+      },
+      {
+        "_id": "m213",
+        "id_usuario": "u12",
+        "tipo": "retiro",
+        "monto": 1159.9,
+        "fecha": "2025-02-23T07:08:20Z"
+      },
+      {
+        "_id": "m214",
+        "id_usuario": "u12",
+        "tipo": "transferencia",
+        "monto": 249.28,
+        "fecha": "2025-01-25T02:26:27Z"
+      },
+      {
+        "_id": "m215",
+        "id_usuario": "u12",
+        "tipo": "deposito",
+        "monto": 1036.84,
+        "fecha": "2025-01-16T19:54:39Z"
+      },
+      {
+        "_id": "m216",
+        "id_usuario": "u12",
+        "tipo": "transferencia",
+        "monto": 804.29,
+        "fecha": "2025-04-09T00:55:46Z"
+      },
+      {
+        "_id": "m217",
+        "id_usuario": "u12",
+        "tipo": "retiro",
+        "monto": 3363.82,
+        "fecha": "2026-03-15T01:09:17Z"
+      },
+      {
+        "_id": "m218",
+        "id_usuario": "u12",
+        "tipo": "deposito",
+        "monto": 2351.92,
+        "fecha": "2025-07-19T00:43:43Z"
+      },
+      {
+        "_id": "m219",
+        "id_usuario": "u12",
+        "tipo": "retiro",
+        "monto": 880.56,
+        "fecha": "2026-04-17T15:54:49Z"
+      },
+      {
+        "_id": "m220",
+        "id_usuario": "u12",
+        "tipo": "transferencia",
+        "monto": 3605.87,
+        "fecha": "2026-08-28T03:05:29Z"
+      },
+      {
+        "_id": "m221",
+        "id_usuario": "u12",
+        "tipo": "deposito",
+        "monto": 4825.37,
+        "fecha": "2025-03-25T23:06:24Z"
+      },
+      {
+        "_id": "m222",
+        "id_usuario": "u12",
+        "tipo": "transferencia",
+        "monto": 177.11,
+        "fecha": "2025-08-31T07:18:16Z"
+      },
+      {
+        "_id": "m223",
+        "id_usuario": "u12",
+        "tipo": "transferencia",
+        "monto": 3402.87,
+        "fecha": "2025-10-19T12:13:43Z"
+      },
+      {
+        "_id": "m224",
+        "id_usuario": "u12",
+        "tipo": "retiro",
+        "monto": 4710.28,
+        "fecha": "2025-06-04T01:08:06Z"
+      },
+      {
+        "_id": "m225",
+        "id_usuario": "u12",
+        "tipo": "deposito",
+        "monto": 2980.88,
+        "fecha": "2026-05-03T04:38:44Z"
+      },
+      {
+        "_id": "m226",
+        "id_usuario": "u12",
+        "tipo": "deposito",
+        "monto": 554.41,
+        "fecha": "2026-08-24T00:05:14Z"
+      },
+      {
+        "_id": "m227",
+        "id_usuario": "u12",
+        "tipo": "retiro",
+        "monto": 4258.95,
+        "fecha": "2026-04-12T08:29:01Z"
+      },
+      {
+        "_id": "m228",
+        "id_usuario": "u12",
+        "tipo": "deposito",
+        "monto": 3991.32,
+        "fecha": "2026-03-16T13:44:50Z"
+      }
+    ]
+  },
+  {
+    "_id": "u13",
+    "nombre": "Valeria Tun",
+    "email": "usuario13@ejemplo.com",
+    "fechaAlta": "2026-02-28T14:22:08Z",
+    "movimientos": [
+      {
+        "_id": "m229",
+        "id_usuario": "u13",
+        "tipo": "retiro",
+        "monto": 2687.09,
+        "fecha": "2026-05-29T19:39:05Z"
+      },
+      {
+        "_id": "m230",
+        "id_usuario": "u13",
+        "tipo": "retiro",
+        "monto": 391.34,
+        "fecha": "2026-05-18T23:04:52Z"
+      },
+      {
+        "_id": "m231",
+        "id_usuario": "u13",
+        "tipo": "retiro",
+        "monto": 112.63,
+        "fecha": "2025-11-23T06:27:44Z"
+      },
+      {
+        "_id": "m232",
+        "id_usuario": "u13",
+        "tipo": "retiro",
+        "monto": 572.42,
+        "fecha": "2025-10-09T07:40:27Z"
+      },
+      {
+        "_id": "m233",
+        "id_usuario": "u13",
+        "tipo": "transferencia",
+        "monto": 4463.3,
+        "fecha": "2025-12-24T02:09:45Z"
+      },
+      {
+        "_id": "m234",
+        "id_usuario": "u13",
+        "tipo": "transferencia",
+        "monto": 807.31,
+        "fecha": "2025-05-17T19:25:51Z"
+      },
+      {
+        "_id": "m235",
+        "id_usuario": "u13",
+        "tipo": "transferencia",
+        "monto": 2632.65,
+        "fecha": "2026-05-21T05:24:18Z"
+      },
+      {
+        "_id": "m236",
+        "id_usuario": "u13",
+        "tipo": "retiro",
+        "monto": 3098.77,
+        "fecha": "2026-02-23T00:16:12Z"
+      },
+      {
+        "_id": "m237",
+        "id_usuario": "u13",
+        "tipo": "retiro",
+        "monto": 2351.13,
+        "fecha": "2026-07-22T19:18:58Z"
+      },
+      {
+        "_id": "m238",
+        "id_usuario": "u13",
+        "tipo": "transferencia",
+        "monto": 1378.56,
+        "fecha": "2025-07-10T16:21:41Z"
+      },
+      {
+        "_id": "m239",
+        "id_usuario": "u13",
+        "tipo": "deposito",
+        "monto": 1430.69,
+        "fecha": "2025-12-17T03:33:30Z"
+      }
+    ]
+  },
+  {
+    "_id": "u14",
+    "nombre": "Hugo Yam",
+    "email": "usuario14@ejemplo.com",
+    "fechaAlta": "2025-03-09T12:39:26Z",
+    "movimientos": [
+      {
+        "_id": "m240",
+        "id_usuario": "u14",
+        "tipo": "retiro",
+        "monto": 2870.76,
+        "fecha": "2026-06-03T23:56:09Z"
+      },
+      {
+        "_id": "m241",
+        "id_usuario": "u14",
+        "tipo": "retiro",
+        "monto": 1715.16,
+        "fecha": "2026-01-19T22:32:27Z"
+      },
+      {
+        "_id": "m242",
+        "id_usuario": "u14",
+        "tipo": "retiro",
+        "monto": 950.11,
+        "fecha": "2025-06-14T18:12:02Z"
+      },
+      {
+        "_id": "m243",
+        "id_usuario": "u14",
+        "tipo": "retiro",
+        "monto": 3999.27,
+        "fecha": "2025-09-22T08:22:33Z"
+      },
+      {
+        "_id": "m244",
+        "id_usuario": "u14",
+        "tipo": "retiro",
+        "monto": 4407.58,
+        "fecha": "2026-06-29T15:00:44Z"
+      },
+      {
+        "_id": "m245",
+        "id_usuario": "u14",
+        "tipo": "retiro",
+        "monto": 2801.17,
+        "fecha": "2026-02-06T06:37:47Z"
+      },
+      {
+        "_id": "m246",
+        "id_usuario": "u14",
+        "tipo": "deposito",
+        "monto": 473.78,
+        "fecha": "2026-07-14T07:09:52Z"
+      },
+      {
+        "_id": "m247",
+        "id_usuario": "u14",
+        "tipo": "retiro",
+        "monto": 2468.46,
+        "fecha": "2026-08-12T21:12:48Z"
+      },
+      {
+        "_id": "m248",
+        "id_usuario": "u14",
+        "tipo": "deposito",
+        "monto": 3468.52,
+        "fecha": "2026-05-17T16:30:09Z"
+      },
+      {
+        "_id": "m249",
+        "id_usuario": "u14",
+        "tipo": "transferencia",
+        "monto": 2479.57,
+        "fecha": "2025-01-14T09:26:15Z"
+      },
+      {
+        "_id": "m250",
+        "id_usuario": "u14",
+        "tipo": "deposito",
+        "monto": 1506.47,
+        "fecha": "2025-11-11T02:35:00Z"
+      },
+      {
+        "_id": "m251",
+        "id_usuario": "u14",
+        "tipo": "transferencia",
+        "monto": 1254.36,
+        "fecha": "2026-05-31T17:06:42Z"
+      },
+      {
+        "_id": "m252",
+        "id_usuario": "u14",
+        "tipo": "transferencia",
+        "monto": 1876.65,
+        "fecha": "2026-03-06T21:29:01Z"
+      },
+      {
+        "_id": "m253",
+        "id_usuario": "u14",
+        "tipo": "transferencia",
+        "monto": 1751.6,
+        "fecha": "2026-08-03T09:14:39Z"
+      },
+      {
+        "_id": "m254",
+        "id_usuario": "u14",
+        "tipo": "transferencia",
+        "monto": 1687.42,
+        "fecha": "2026-06-30T22:09:56Z"
+      },
+      {
+        "_id": "m255",
+        "id_usuario": "u14",
+        "tipo": "retiro",
+        "monto": 1391.04,
+        "fecha": "2025-07-15T06:30:15Z"
+      },
+      {
+        "_id": "m256",
+        "id_usuario": "u14",
+        "tipo": "deposito",
+        "monto": 647.25,
+        "fecha": "2025-05-30T14:01:53Z"
+      }
+    ]
+  },
+  {
+    "_id": "u15",
+    "nombre": "Camila Poot",
+    "email": "usuario15@ejemplo.com",
+    "fechaAlta": "2026-04-04T15:34:41Z",
+    "movimientos": [
+      {
+        "_id": "m257",
+        "id_usuario": "u15",
+        "tipo": "deposito",
+        "monto": 3727.26,
+        "fecha": "2026-08-16T00:14:38Z"
+      },
+      {
+        "_id": "m258",
+        "id_usuario": "u15",
+        "tipo": "transferencia",
+        "monto": 966.49,
+        "fecha": "2025-06-18T01:42:07Z"
+      },
+      {
+        "_id": "m259",
+        "id_usuario": "u15",
+        "tipo": "transferencia",
+        "monto": 2446.78,
+        "fecha": "2026-07-17T19:14:36Z"
+      },
+      {
+        "_id": "m260",
+        "id_usuario": "u15",
+        "tipo": "transferencia",
+        "monto": 4884.2,
+        "fecha": "2026-02-12T11:56:24Z"
+      },
+      {
+        "_id": "m261",
+        "id_usuario": "u15",
+        "tipo": "transferencia",
+        "monto": 1450.84,
+        "fecha": "2025-03-20T01:56:32Z"
+      },
+      {
+        "_id": "m262",
+        "id_usuario": "u15",
+        "tipo": "deposito",
+        "monto": 1516.42,
+        "fecha": "2025-10-08T07:18:38Z"
+      },
+      {
+        "_id": "m263",
+        "id_usuario": "u15",
+        "tipo": "deposito",
+        "monto": 1546.22,
+        "fecha": "2026-07-04T22:25:16Z"
+      },
+      {
+        "_id": "m264",
+        "id_usuario": "u15",
+        "tipo": "transferencia",
+        "monto": 676.59,
+        "fecha": "2025-02-05T08:28:26Z"
+      },
+      {
+        "_id": "m265",
+        "id_usuario": "u15",
+        "tipo": "deposito",
+        "monto": 2789.13,
+        "fecha": "2026-06-26T16:48:08Z"
+      },
+      {
+        "_id": "m266",
+        "id_usuario": "u15",
+        "tipo": "deposito",
+        "monto": 3207.45,
+        "fecha": "2026-08-08T17:03:47Z"
+      },
+      {
+        "_id": "m267",
+        "id_usuario": "u15",
+        "tipo": "retiro",
+        "monto": 557.81,
+        "fecha": "2025-01-10T12:38:37Z"
+      },
+      {
+        "_id": "m268",
+        "id_usuario": "u15",
+        "tipo": "transferencia",
+        "monto": 1457.48,
+        "fecha": "2026-01-07T19:52:46Z"
+      },
+      {
+        "_id": "m269",
+        "id_usuario": "u15",
+        "tipo": "retiro",
+        "monto": 1736.49,
+        "fecha": "2025-02-09T21:43:53Z"
+      },
+      {
+        "_id": "m270",
+        "id_usuario": "u15",
+        "tipo": "retiro",
+        "monto": 4708.26,
+        "fecha": "2026-01-07T01:31:03Z"
+      },
+      {
+        "_id": "m271",
+        "id_usuario": "u15",
+        "tipo": "deposito",
+        "monto": 4119.47,
+        "fecha": "2025-11-08T05:43:41Z"
+      },
+      {
+        "_id": "m272",
+        "id_usuario": "u15",
+        "tipo": "retiro",
+        "monto": 416.71,
+        "fecha": "2026-05-04T21:43:06Z"
+      },
+      {
+        "_id": "m273",
+        "id_usuario": "u15",
+        "tipo": "transferencia",
+        "monto": 315.36,
+        "fecha": "2025-04-26T21:14:40Z"
+      },
+      {
+        "_id": "m274",
+        "id_usuario": "u15",
+        "tipo": "transferencia",
+        "monto": 4748.17,
+        "fecha": "2025-03-08T03:53:13Z"
+      },
+      {
+        "_id": "m275",
+        "id_usuario": "u15",
+        "tipo": "deposito",
+        "monto": 636.34,
+        "fecha": "2026-08-17T18:15:31Z"
+      },
+      {
+        "_id": "m276",
+        "id_usuario": "u15",
+        "tipo": "retiro",
+        "monto": 3051.27,
+        "fecha": "2026-04-26T08:09:13Z"
+      }
+    ]
+  },
+  {
+    "_id": "u16",
+    "nombre": "Raúl Kú",
+    "email": "usuario16@ejemplo.com",
+    "fechaAlta": "2025-11-24T17:11:34Z",
+    "movimientos": [
+      {
+        "_id": "m277",
+        "id_usuario": "u16",
+        "tipo": "transferencia",
+        "monto": 1932.87,
+        "fecha": "2025-12-10T20:55:03Z"
+      },
+      {
+        "_id": "m278",
+        "id_usuario": "u16",
+        "tipo": "retiro",
+        "monto": 4307.82,
+        "fecha": "2025-11-30T01:58:03Z"
+      },
+      {
+        "_id": "m279",
+        "id_usuario": "u16",
+        "tipo": "retiro",
+        "monto": 2864.72,
+        "fecha": "2025-02-16T18:46:27Z"
+      },
+      {
+        "_id": "m280",
+        "id_usuario": "u16",
+        "tipo": "transferencia",
+        "monto": 4802.54,
+        "fecha": "2025-03-19T01:50:52Z"
+      },
+      {
+        "_id": "m281",
+        "id_usuario": "u16",
+        "tipo": "deposito",
+        "monto": 3146.3,
+        "fecha": "2025-07-25T13:21:40Z"
+      },
+      {
+        "_id": "m282",
+        "id_usuario": "u16",
+        "tipo": "transferencia",
+        "monto": 451.88,
+        "fecha": "2025-07-06T07:24:39Z"
+      },
+      {
+        "_id": "m283",
+        "id_usuario": "u16",
+        "tipo": "deposito",
+        "monto": 2782.36,
+        "fecha": "2025-05-02T13:58:46Z"
+      },
+      {
+        "_id": "m284",
+        "id_usuario": "u16",
+        "tipo": "deposito",
+        "monto": 2072.16,
+        "fecha": "2026-06-20T10:48:33Z"
+      },
+      {
+        "_id": "m285",
+        "id_usuario": "u16",
+        "tipo": "transferencia",
+        "monto": 2376.07,
+        "fecha": "2025-01-26T08:27:03Z"
+      },
+      {
+        "_id": "m286",
+        "id_usuario": "u16",
+        "tipo": "deposito",
+        "monto": 1476.12,
+        "fecha": "2025-08-08T14:15:08Z"
+      },
+      {
+        "_id": "m287",
+        "id_usuario": "u16",
+        "tipo": "transferencia",
+        "monto": 4305.05,
+        "fecha": "2025-02-25T06:53:12Z"
+      },
+      {
+        "_id": "m288",
+        "id_usuario": "u16",
+        "tipo": "transferencia",
+        "monto": 1205.45,
+        "fecha": "2025-07-25T11:39:20Z"
+      },
+      {
+        "_id": "m289",
+        "id_usuario": "u16",
+        "tipo": "transferencia",
+        "monto": 2969.46,
+        "fecha": "2025-06-03T15:37:02Z"
+      },
+      {
+        "_id": "m290",
+        "id_usuario": "u16",
+        "tipo": "retiro",
+        "monto": 618.14,
+        "fecha": "2025-06-24T14:45:06Z"
+      },
+      {
+        "_id": "m291",
+        "id_usuario": "u16",
+        "tipo": "transferencia",
+        "monto": 787.5,
+        "fecha": "2025-07-26T07:44:53Z"
+      },
+      {
+        "_id": "m292",
+        "id_usuario": "u16",
+        "tipo": "deposito",
+        "monto": 403.48,
+        "fecha": "2025-05-09T21:01:29Z"
+      },
+      {
+        "_id": "m293",
+        "id_usuario": "u16",
+        "tipo": "retiro",
+        "monto": 2995.47,
+        "fecha": "2026-03-19T02:47:18Z"
+      }
+    ]
+  },
+  {
+    "_id": "u17",
+    "nombre": "Fernanda Nah",
+    "email": "usuario17@ejemplo.com",
+    "fechaAlta": "2025-01-25T16:28:19Z",
+    "movimientos": [
+      {
+        "_id": "m294",
+        "id_usuario": "u17",
+        "tipo": "retiro",
+        "monto": 665.55,
+        "fecha": "2026-06-19T21:53:17Z"
+      },
+      {
+        "_id": "m295",
+        "id_usuario": "u17",
+        "tipo": "retiro",
+        "monto": 3513.68,
+        "fecha": "2025-07-31T11:02:12Z"
+      },
+      {
+        "_id": "m296",
+        "id_usuario": "u17",
+        "tipo": "transferencia",
+        "monto": 2722.91,
+        "fecha": "2025-12-07T00:25:00Z"
+      },
+      {
+        "_id": "m297",
+        "id_usuario": "u17",
+        "tipo": "deposito",
+        "monto": 3010.28,
+        "fecha": "2025-12-02T13:35:52Z"
+      },
+      {
+        "_id": "m298",
+        "id_usuario": "u17",
+        "tipo": "transferencia",
+        "monto": 1645.49,
+        "fecha": "2025-07-14T11:11:45Z"
+      },
+      {
+        "_id": "m299",
+        "id_usuario": "u17",
+        "tipo": "deposito",
+        "monto": 502.07,
+        "fecha": "2026-06-08T17:49:57Z"
+      },
+      {
+        "_id": "m300",
+        "id_usuario": "u17",
+        "tipo": "transferencia",
+        "monto": 2956.26,
+        "fecha": "2025-01-17T02:43:23Z"
+      },
+      {
+        "_id": "m301",
+        "id_usuario": "u17",
+        "tipo": "transferencia",
+        "monto": 4116.04,
+        "fecha": "2026-03-24T14:01:20Z"
+      },
+      {
+        "_id": "m302",
+        "id_usuario": "u17",
+        "tipo": "deposito",
+        "monto": 3827.39,
+        "fecha": "2025-05-17T01:47:30Z"
+      },
+      {
+        "_id": "m303",
+        "id_usuario": "u17",
+        "tipo": "retiro",
+        "monto": 2618.87,
+        "fecha": "2025-12-10T11:45:12Z"
+      },
+      {
+        "_id": "m304",
+        "id_usuario": "u17",
+        "tipo": "retiro",
+        "monto": 948.37,
+        "fecha": "2026-03-31T15:20:06Z"
+      },
+      {
+        "_id": "m305",
+        "id_usuario": "u17",
+        "tipo": "retiro",
+        "monto": 3192.18,
+        "fecha": "2026-01-17T22:25:59Z"
+      },
+      {
+        "_id": "m306",
+        "id_usuario": "u17",
+        "tipo": "deposito",
+        "monto": 2376.55,
+        "fecha": "2025-11-14T04:09:36Z"
+      },
+      {
+        "_id": "m307",
+        "id_usuario": "u17",
+        "tipo": "retiro",
+        "monto": 1639.24,
+        "fecha": "2025-03-23T05:52:59Z"
+      },
+      {
+        "_id": "m308",
+        "id_usuario": "u17",
+        "tipo": "deposito",
+        "monto": 1682.53,
+        "fecha": "2026-06-23T19:00:52Z"
+      },
+      {
+        "_id": "m309",
+        "id_usuario": "u17",
+        "tipo": "retiro",
+        "monto": 1476.68,
+        "fecha": "2025-11-08T00:58:15Z"
+      },
+      {
+        "_id": "m310",
+        "id_usuario": "u17",
+        "tipo": "transferencia",
+        "monto": 231.65,
+        "fecha": "2025-03-10T09:33:12Z"
+      },
+      {
+        "_id": "m311",
+        "id_usuario": "u17",
+        "tipo": "retiro",
+        "monto": 1299.37,
+        "fecha": "2025-04-01T00:56:06Z"
+      },
+      {
+        "_id": "m312",
+        "id_usuario": "u17",
+        "tipo": "retiro",
+        "monto": 4331.31,
+        "fecha": "2025-01-01T21:27:26Z"
+      }
+    ]
+  },
+  {
+    "_id": "u18",
+    "nombre": "Mateo Ake",
+    "email": "usuario18@ejemplo.com",
+    "fechaAlta": "2025-01-24T03:27:37Z",
+    "movimientos": [
+      {
+        "_id": "m313",
+        "id_usuario": "u18",
+        "tipo": "retiro",
+        "monto": 2095.58,
+        "fecha": "2025-05-26T16:47:31Z"
+      },
+      {
+        "_id": "m314",
+        "id_usuario": "u18",
+        "tipo": "transferencia",
+        "monto": 1840.81,
+        "fecha": "2026-08-11T13:07:20Z"
+      },
+      {
+        "_id": "m315",
+        "id_usuario": "u18",
+        "tipo": "retiro",
+        "monto": 3145.77,
+        "fecha": "2026-08-14T07:15:01Z"
+      },
+      {
+        "_id": "m316",
+        "id_usuario": "u18",
+        "tipo": "deposito",
+        "monto": 1057.61,
+        "fecha": "2026-03-03T14:11:46Z"
+      },
+      {
+        "_id": "m317",
+        "id_usuario": "u18",
+        "tipo": "deposito",
+        "monto": 4641.98,
+        "fecha": "2025-12-07T07:04:33Z"
+      },
+      {
+        "_id": "m318",
+        "id_usuario": "u18",
+        "tipo": "transferencia",
+        "monto": 2449.32,
+        "fecha": "2025-01-23T10:09:55Z"
+      },
+      {
+        "_id": "m319",
+        "id_usuario": "u18",
+        "tipo": "transferencia",
+        "monto": 3063.91,
+        "fecha": "2025-07-05T20:49:40Z"
+      },
+      {
+        "_id": "m320",
+        "id_usuario": "u18",
+        "tipo": "transferencia",
+        "monto": 833.97,
+        "fecha": "2026-03-04T20:23:00Z"
+      },
+      {
+        "_id": "m321",
+        "id_usuario": "u18",
+        "tipo": "deposito",
+        "monto": 2783.64,
+        "fecha": "2025-03-14T09:32:43Z"
+      },
+      {
+        "_id": "m322",
+        "id_usuario": "u18",
+        "tipo": "deposito",
+        "monto": 4961.67,
+        "fecha": "2025-03-30T03:04:06Z"
+      },
+      {
+        "_id": "m323",
+        "id_usuario": "u18",
+        "tipo": "retiro",
+        "monto": 4737.95,
+        "fecha": "2026-05-19T02:11:01Z"
+      },
+      {
+        "_id": "m324",
+        "id_usuario": "u18",
+        "tipo": "deposito",
+        "monto": 2516.96,
+        "fecha": "2026-07-11T14:27:15Z"
+      },
+      {
+        "_id": "m325",
+        "id_usuario": "u18",
+        "tipo": "retiro",
+        "monto": 2568.92,
+        "fecha": "2025-08-01T09:00:34Z"
+      },
+      {
+        "_id": "m326",
+        "id_usuario": "u18",
+        "tipo": "retiro",
+        "monto": 4181.88,
+        "fecha": "2026-01-02T18:48:53Z"
+      },
+      {
+        "_id": "m327",
+        "id_usuario": "u18",
+        "tipo": "deposito",
+        "monto": 2311.09,
+        "fecha": "2025-04-23T08:19:18Z"
+      },
+      {
+        "_id": "m328",
+        "id_usuario": "u18",
+        "tipo": "retiro",
+        "monto": 993.52,
+        "fecha": "2026-04-11T13:12:29Z"
+      },
+      {
+        "_id": "m329",
+        "id_usuario": "u18",
+        "tipo": "transferencia",
+        "monto": 3744.15,
+        "fecha": "2025-04-17T00:41:59Z"
+      },
+      {
+        "_id": "m330",
+        "id_usuario": "u18",
+        "tipo": "deposito",
+        "monto": 1417.42,
+        "fecha": "2025-11-19T07:05:14Z"
+      },
+      {
+        "_id": "m331",
+        "id_usuario": "u18",
+        "tipo": "retiro",
+        "monto": 4674.53,
+        "fecha": "2026-01-30T08:54:58Z"
+      },
+      {
+        "_id": "m332",
+        "id_usuario": "u18",
+        "tipo": "retiro",
+        "monto": 4111.72,
+        "fecha": "2025-08-08T16:30:02Z"
+      },
+      {
+        "_id": "m333",
+        "id_usuario": "u18",
+        "tipo": "transferencia",
+        "monto": 1527.85,
+        "fecha": "2026-04-01T21:18:43Z"
+      },
+      {
+        "_id": "m334",
+        "id_usuario": "u18",
+        "tipo": "transferencia",
+        "monto": 4994.57,
+        "fecha": "2026-01-16T07:33:27Z"
+      },
+      {
+        "_id": "m335",
+        "id_usuario": "u18",
+        "tipo": "deposito",
+        "monto": 2260.41,
+        "fecha": "2026-01-12T04:46:40Z"
+      },
+      {
+        "_id": "m336",
+        "id_usuario": "u18",
+        "tipo": "retiro",
+        "monto": 1695.58,
+        "fecha": "2026-08-16T12:58:38Z"
+      },
+      {
+        "_id": "m337",
+        "id_usuario": "u18",
+        "tipo": "transferencia",
+        "monto": 1917.19,
+        "fecha": "2025-09-07T22:21:52Z"
+      },
+      {
+        "_id": "m338",
+        "id_usuario": "u18",
+        "tipo": "deposito",
+        "monto": 4904.83,
+        "fecha": "2025-07-05T11:39:28Z"
+      },
+      {
+        "_id": "m339",
+        "id_usuario": "u18",
+        "tipo": "transferencia",
+        "monto": 1945.71,
+        "fecha": "2026-08-26T09:11:48Z"
+      }
+    ]
+  },
+  {
+    "_id": "u19",
+    "nombre": "Ximena Cauich",
+    "email": "usuario19@ejemplo.com",
+    "fechaAlta": "2025-03-14T18:36:21Z",
+    "movimientos": [
+      {
+        "_id": "m340",
+        "id_usuario": "u19",
+        "tipo": "deposito",
+        "monto": 1624.97,
+        "fecha": "2026-01-03T08:54:58Z"
+      },
+      {
+        "_id": "m341",
+        "id_usuario": "u19",
+        "tipo": "transferencia",
+        "monto": 4571.48,
+        "fecha": "2025-10-24T02:39:49Z"
+      },
+      {
+        "_id": "m342",
+        "id_usuario": "u19",
+        "tipo": "retiro",
+        "monto": 4942.65,
+        "fecha": "2026-05-22T10:30:54Z"
+      },
+      {
+        "_id": "m343",
+        "id_usuario": "u19",
+        "tipo": "deposito",
+        "monto": 2501.88,
+        "fecha": "2025-01-29T18:05:44Z"
+      },
+      {
+        "_id": "m344",
+        "id_usuario": "u19",
+        "tipo": "deposito",
+        "monto": 2536.34,
+        "fecha": "2026-04-04T09:45:38Z"
+      },
+      {
+        "_id": "m345",
+        "id_usuario": "u19",
+        "tipo": "retiro",
+        "monto": 4355.02,
+        "fecha": "2025-12-08T23:54:09Z"
+      },
+      {
+        "_id": "m346",
+        "id_usuario": "u19",
+        "tipo": "deposito",
+        "monto": 2653.46,
+        "fecha": "2025-12-21T21:45:24Z"
+      },
+      {
+        "_id": "m347",
+        "id_usuario": "u19",
+        "tipo": "deposito",
+        "monto": 3626.1,
+        "fecha": "2025-11-15T10:33:19Z"
+      },
+      {
+        "_id": "m348",
+        "id_usuario": "u19",
+        "tipo": "transferencia",
+        "monto": 4851.29,
+        "fecha": "2025-02-28T02:53:58Z"
+      },
+      {
+        "_id": "m349",
+        "id_usuario": "u19",
+        "tipo": "retiro",
+        "monto": 3918.55,
+        "fecha": "2025-07-25T20:22:57Z"
+      },
+      {
+        "_id": "m350",
+        "id_usuario": "u19",
+        "tipo": "retiro",
+        "monto": 3135.13,
+        "fecha": "2025-11-05T17:37:34Z"
+      },
+      {
+        "_id": "m351",
+        "id_usuario": "u19",
+        "tipo": "transferencia",
+        "monto": 447.56,
+        "fecha": "2025-09-13T04:54:23Z"
+      },
+      {
+        "_id": "m352",
+        "id_usuario": "u19",
+        "tipo": "transferencia",
+        "monto": 4303.74,
+        "fecha": "2025-10-23T03:53:18Z"
+      },
+      {
+        "_id": "m353",
+        "id_usuario": "u19",
+        "tipo": "retiro",
+        "monto": 3152.66,
+        "fecha": "2026-08-13T20:16:32Z"
+      },
+      {
+        "_id": "m354",
+        "id_usuario": "u19",
+        "tipo": "retiro",
+        "monto": 4368.3,
+        "fecha": "2025-01-28T21:12:27Z"
+      },
+      {
+        "_id": "m355",
+        "id_usuario": "u19",
+        "tipo": "transferencia",
+        "monto": 388.68,
+        "fecha": "2026-05-06T05:41:38Z"
+      },
+      {
+        "_id": "m356",
+        "id_usuario": "u19",
+        "tipo": "transferencia",
+        "monto": 4608.6,
+        "fecha": "2025-06-26T16:39:05Z"
+      },
+      {
+        "_id": "m357",
+        "id_usuario": "u19",
+        "tipo": "transferencia",
+        "monto": 497.38,
+        "fecha": "2025-03-18T11:06:46Z"
+      },
+      {
+        "_id": "m358",
+        "id_usuario": "u19",
+        "tipo": "transferencia",
+        "monto": 3534.26,
+        "fecha": "2025-03-20T01:35:26Z"
+      },
+      {
+        "_id": "m359",
+        "id_usuario": "u19",
+        "tipo": "retiro",
+        "monto": 873.51,
+        "fecha": "2025-08-21T14:27:08Z"
+      },
+      {
+        "_id": "m360",
+        "id_usuario": "u19",
+        "tipo": "deposito",
+        "monto": 277.66,
+        "fecha": "2025-02-13T14:08:17Z"
+      },
+      {
+        "_id": "m361",
+        "id_usuario": "u19",
+        "tipo": "retiro",
+        "monto": 1824.39,
+        "fecha": "2025-12-01T12:35:01Z"
+      },
+      {
+        "_id": "m362",
+        "id_usuario": "u19",
+        "tipo": "deposito",
+        "monto": 1258.78,
+        "fecha": "2025-11-17T01:12:04Z"
+      }
+    ]
+  },
+  {
+    "_id": "u20",
+    "nombre": "Bruno Chable",
+    "email": "usuario20@ejemplo.com",
+    "fechaAlta": "2025-06-19T19:42:26Z",
+    "movimientos": [
+      {
+        "_id": "m363",
+        "id_usuario": "u20",
+        "tipo": "transferencia",
+        "monto": 3972.97,
+        "fecha": "2025-05-13T00:43:29Z"
+      },
+      {
+        "_id": "m364",
+        "id_usuario": "u20",
+        "tipo": "deposito",
+        "monto": 440.89,
+        "fecha": "2025-10-25T03:08:33Z"
+      },
+      {
+        "_id": "m365",
+        "id_usuario": "u20",
+        "tipo": "transferencia",
+        "monto": 3431.52,
+        "fecha": "2026-01-22T13:11:23Z"
+      },
+      {
+        "_id": "m366",
+        "id_usuario": "u20",
+        "tipo": "transferencia",
+        "monto": 758.43,
+        "fecha": "2025-12-25T04:27:26Z"
+      },
+      {
+        "_id": "m367",
+        "id_usuario": "u20",
+        "tipo": "transferencia",
+        "monto": 1307.19,
+        "fecha": "2025-07-18T07:38:05Z"
+      },
+      {
+        "_id": "m368",
+        "id_usuario": "u20",
+        "tipo": "transferencia",
+        "monto": 96.52,
+        "fecha": "2025-12-28T08:56:57Z"
+      },
+      {
+        "_id": "m369",
+        "id_usuario": "u20",
+        "tipo": "retiro",
+        "monto": 3404.17,
+        "fecha": "2025-05-03T16:52:44Z"
+      },
+      {
+        "_id": "m370",
+        "id_usuario": "u20",
+        "tipo": "deposito",
+        "monto": 2236.56,
+        "fecha": "2025-09-26T09:48:36Z"
+      },
+      {
+        "_id": "m371",
+        "id_usuario": "u20",
+        "tipo": "transferencia",
+        "monto": 1530.81,
+        "fecha": "2025-11-26T13:41:30Z"
+      },
+      {
+        "_id": "m372",
+        "id_usuario": "u20",
+        "tipo": "transferencia",
+        "monto": 1287.99,
+        "fecha": "2025-08-23T15:57:22Z"
+      },
+      {
+        "_id": "m373",
+        "id_usuario": "u20",
+        "tipo": "deposito",
+        "monto": 4996.9,
+        "fecha": "2026-01-11T07:39:04Z"
+      },
+      {
+        "_id": "m374",
+        "id_usuario": "u20",
+        "tipo": "deposito",
+        "monto": 1224.17,
+        "fecha": "2026-03-21T05:24:42Z"
+      },
+      {
+        "_id": "m375",
+        "id_usuario": "u20",
+        "tipo": "retiro",
+        "monto": 2895.32,
+        "fecha": "2026-06-28T03:30:24Z"
+      },
+      {
+        "_id": "m376",
+        "id_usuario": "u20",
+        "tipo": "retiro",
+        "monto": 158.6,
+        "fecha": "2026-05-27T06:17:35Z"
+      },
+      {
+        "_id": "m377",
+        "id_usuario": "u20",
+        "tipo": "retiro",
+        "monto": 1408.68,
+        "fecha": "2026-03-16T13:40:53Z"
+      },
+      {
+        "_id": "m378",
+        "id_usuario": "u20",
+        "tipo": "transferencia",
+        "monto": 3902.64,
+        "fecha": "2025-02-08T02:15:03Z"
+      },
+      {
+        "_id": "m379",
+        "id_usuario": "u20",
+        "tipo": "transferencia",
+        "monto": 3738.6,
+        "fecha": "2025-08-11T07:02:44Z"
+      },
+      {
+        "_id": "m380",
+        "id_usuario": "u20",
+        "tipo": "deposito",
+        "monto": 3054.97,
+        "fecha": "2025-10-01T15:44:19Z"
+      },
+      {
+        "_id": "m381",
+        "id_usuario": "u20",
+        "tipo": "deposito",
+        "monto": 3201.26,
+        "fecha": "2026-04-28T06:15:00Z"
+      },
+      {
+        "_id": "m382",
+        "id_usuario": "u20",
+        "tipo": "retiro",
+        "monto": 3404.93,
+        "fecha": "2026-07-14T23:04:44Z"
+      },
+      {
+        "_id": "m383",
+        "id_usuario": "u20",
+        "tipo": "transferencia",
+        "monto": 3420.23,
+        "fecha": "2025-04-17T05:44:59Z"
+      },
+      {
+        "_id": "m384",
+        "id_usuario": "u20",
+        "tipo": "transferencia",
+        "monto": 530.96,
+        "fecha": "2026-05-03T08:40:00Z"
+      },
+      {
+        "_id": "m385",
+        "id_usuario": "u20",
+        "tipo": "transferencia",
+        "monto": 245.14,
+        "fecha": "2025-12-09T09:32:23Z"
+      },
+      {
+        "_id": "m386",
+        "id_usuario": "u20",
+        "tipo": "deposito",
+        "monto": 2918.89,
+        "fecha": "2026-07-23T20:10:32Z"
+      },
+      {
+        "_id": "m387",
+        "id_usuario": "u20",
+        "tipo": "deposito",
+        "monto": 496.16,
+        "fecha": "2025-08-18T05:15:27Z"
+      },
+      {
+        "_id": "m388",
+        "id_usuario": "u20",
+        "tipo": "retiro",
+        "monto": 3750.03,
+        "fecha": "2025-05-17T10:10:05Z"
+      },
+      {
+        "_id": "m389",
+        "id_usuario": "u20",
+        "tipo": "deposito",
+        "monto": 704.19,
+        "fecha": "2026-02-23T23:17:21Z"
+      },
+      {
+        "_id": "m390",
+        "id_usuario": "u20",
+        "tipo": "retiro",
+        "monto": 2677.72,
+        "fecha": "2025-07-31T16:16:40Z"
+      }
+    ]
+  }
+]

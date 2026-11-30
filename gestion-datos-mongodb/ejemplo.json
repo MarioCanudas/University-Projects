@@ -1,0 +1,44 @@
+{
+    "id_tutor": 1,
+    "tutor": "nombre",
+    "pacientes" : [
+        {
+            "id_paciente" : 1,
+            "nombre": "hijo1",
+            "fecha_nacimiento": "yyyy-mm-dd",
+            "edad" : 10,
+            "genero" : "M",
+            "consultas" : [
+                {
+                    "fecha" : "yyyy-mm-dd",
+                    "padecimientos" : ["enfermedad1", "enfermedad2"],
+                    "diagnostico" : "asdfsa",
+                    "medicamentos_recetados" : ["medicamento1", "medicamento2"],
+                    "notas" : "alsdjflajs",
+                    "pago" : {
+                        "cantidad" : 700,
+                        "forma_pago" : "tarjeta",
+                        "factura": true,
+                        "descuento" : null
+                    }
+                }
+            ],
+            "cirugias" : [
+                {
+                    "id_cirugia": 1,
+                    "fecha": "yyyy-mm-dd",
+                    "tipo" : "cirugia1",
+                    "anestesia" : true,
+                    "anestesiologo" : "anestesiologo1",
+                    "pago" : {
+                        "cantidad" : 70000,
+                        "forma_pago" : "efectivo",
+                        "factura": true,
+                        "descuento" : null
+                    },
+                    "notas": "lkgjdfkj"
+                }
+            ]
+        }
+    ]
+}
