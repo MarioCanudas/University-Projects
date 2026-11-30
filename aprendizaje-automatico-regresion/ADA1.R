@@ -7,6 +7,7 @@ library(ggplot2)
 library(magrittr)
 library(interactions)
 library(GGally)
+source("forward_selection_F_mixed.R")
 
 ## Simple Linear Regression
 

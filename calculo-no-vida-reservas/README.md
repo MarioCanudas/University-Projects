@@ -13,6 +13,6 @@ ADA 3 de la materia **Cálculo Actuarial de No Vida**. El proyecto analiza una c
 
 ## Notas
 
-- La versión original del notebook lee un archivo desde una ruta absoluta de Windows. Los datos equivalentes están en `data_ada3.csv` y `2026 BASE RESERVAS.xlsx`, por lo que la ruta debe actualizarse para ejecutarlo en otro equipo.
-- El notebook importa `mi_libreria.exploratory`, una librería personal no incluida en el repositorio.
+- La versión original del notebook leía un archivo desde una ruta absoluta de Windows. Ahora usa la copia local `data_ada3.csv`, por lo que puede ejecutarse en cualquier equipo.
+- El notebook importa `mi_libreria.exploratory`. Como la librería personal original no es pública, el repositorio incluye `mi_libreria/exploratory.py` con las funciones necesarias.
 - Se requieren `pandas`, `numpy`, `matplotlib`, `seaborn` y `scipy`.

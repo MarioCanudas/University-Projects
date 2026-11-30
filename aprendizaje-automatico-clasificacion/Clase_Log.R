@@ -18,9 +18,8 @@ library(dplyr)
 # ---------------------------------------------------------------------
 # 2. Cargar y preparar el dataset
 # ---------------------------------------------------------------------
-# Alternativa si no está disponible en tu versión de ISLR2:
-url <- "https://web.stanford.edu/~hastie/ElemStatLearn/datasets/SAheart.data"
-SAheart <- read.csv(url, row.names = 1)
+# Se usa la copia local incluida en el repositorio para que el script sea reproducible.
+SAheart <- read.csv("SAheart.csv", row.names = 1)
 
 SAheart$famhist <- factor(SAheart$famhist)
 SAheart$chd <- factor(SAheart$chd, levels = c(0, 1), labels = c("No", "Si"))

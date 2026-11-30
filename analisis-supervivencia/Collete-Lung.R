@@ -59,8 +59,7 @@ summary(modelo_final)
 
 d0 <-transform(lung,
   event= as.integer(status ==2),
-  sex= factor(sex, levels = c(1,2),
-  labels = c("Hombre","Mujer")),
+  sex = sex,
   ph.ecog= factor(ph.ecog)
 )
 d0 <- na.omit(d0)

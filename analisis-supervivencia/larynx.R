@@ -21,7 +21,7 @@ library(flexsurv)
 
 data("larynx")
 head(larynx)
-View(larynx)
+print(larynx)
 str(larynx)
 
 attach(larynx)
@@ -36,7 +36,7 @@ plot(laryn.km, conf.int=T, xlab="Tiempo en años", ylab="Supervivencia",  col=2)
 laryn.km.stage<-survfit(larynx.surv~stage, type="kaplan-meier",data=larynx, conf.type="log-log")
 
 plot(laryn.km.stage, conf.int=F, xlab="Tiempo en años", ylab="Supervivencia",  col=1:4,lab=c(10,10,7), cex=2, lty=1:4)
-legend(locator(1), legend=c("I", "II", "III", "IV"), lty=1:4, col=1:4)
+legend("topright", legend=c("I", "II", "III", "IV"), lty=1:4, col=1:4)
 
 print(laryn.km.stage,print.rmean = TRUE)
 
@@ -63,9 +63,8 @@ larynx4.km<-survfit(larynx4.surv~1, type="kaplan-meier",data=larynx4)
 
 dists <- c("exp", "weibull", "lnorm", "gamma", "llogis", "pareto")
 
-for (dist in dists) {
-  print(PPlot(dist, larynx4.km))
-}
+# La versión actual de survMisc ya no exporta PPlot: se usa el gráfico base.
+plot(larynx4.km, main = "Kaplan-Meier etapa IV")
 
 
 yl<-log(larynx4.km$time)
@@ -99,10 +98,10 @@ ajuste.weibull.1
 ajuste.loglogis.1<- flexsurvreg(Surv(larynx1$time,larynx1$delta) ~ 1, data = larynx1, dist = "llogis") 
 ajuste.loglogis.1
 
-alfa<-exp(ajustesurvreg$coeff)
-ajustesurvreg$var
+alfa<-exp(ajuste.w$coeff)
+ajuste.w$var
 
- survreg�s scale = 1/(rweibull shape)
-# survreg�s intercept = log(rweibull scale)
+# survreg's scale = 1/(rweibull shape)
+# survreg's intercept = log(rweibull scale)
 
-prob4Logistico <- flexsurvreg(Surv())
+# prob4Logistico <- flexsurvreg(Surv())  # pendiente: faltaba completar la fórmula

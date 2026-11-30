@@ -11,5 +11,5 @@ ADA 2 de la materia **Cálculo Actuarial de No Vida**. El trabajo estudia distri
 
 ## Notas
 
-- `ADA 2.ipynb` importa `mi_libreria.actuarial`, una librería personal que no forma parte de este repositorio. Para reproducir el notebook es necesario contar con esa librería o sustituir sus funciones por una implementación local.
+- `ADA 2.ipynb` importa `mi_libreria.actuarial`. Como la librería personal original no es pública, el repositorio incluye `mi_libreria/actuarial.py`, una implementación local mínima de las recursiones que usa el notebook.
 - El notebook de simulación funciona únicamente con `numpy`.

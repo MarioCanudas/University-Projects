@@ -5,7 +5,7 @@ str(data)
 # evento: stag
 # delta: event
 
-to_factor <- c("stag", "gender", "industry", "profession",
+to_factor <- c("gender", "industry", "profession",
                "traffic", "coach", "head_gender", "greywage",
                "way")
 

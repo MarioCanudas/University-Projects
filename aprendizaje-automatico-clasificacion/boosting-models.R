@@ -1,6 +1,8 @@
 # Instalar paquetes si es necesario
-install.packages(c("caret", "adabag", "gbm",
-                   "xgboost", "pROC", "dplyr"))
+options(repos = c(CRAN = "https://cloud.r-project.org"))
+paquetes <- c("caret", "adabag", "gbm", "xgboost", "pROC", "dplyr")
+faltantes <- paquetes[!vapply(paquetes, requireNamespace, logical(1), quietly = TRUE)]
+if (length(faltantes) > 0) install.packages(faltantes)
 
 library(caret)
 library(adabag)
@@ -203,7 +205,7 @@ cv_xgb <- xgb.cv(
 )
 
 # Número óptimo de iteraciones
-mejor_iteracion <- cv_xgb$best_iteration
+mejor_iteracion <- if (!is.null(cv_xgb$best_iteration)) cv_xgb$best_iteration else cv_xgb$niter
 
 mejor_iteracion
 

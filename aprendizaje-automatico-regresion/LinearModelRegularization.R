@@ -13,7 +13,7 @@ library(ggplot2)
 library(magrittr)
 library(interactions)
 
-View(Hitters)
+print(Hitters)
 names(Hitters)
 dim(Hitters)
 sum(is.na(Hitters$Salary))
@@ -30,7 +30,7 @@ summary(regfit.full)
 regfit.full <- regsubsets(Salary ~ ., data = Hitters, nvmax = 19)
 reg.summary <- summary(regfit.full)
 regit.full.df <- as.data.frame(reg.summary$outmat)
-View(regit.full.df)
+print(regit.full.df)
 
 ###
 names(reg.summary)
@@ -221,7 +221,7 @@ mean((ridge.pred - y.test)^2)
 out <- glmnet(x, y, alpha = 0)
 predict(out, type = "coefficients", s = bestlam)[1:20, ]
 
-¿Que sigue ahora que ya se tiene el valor de lamda?
+# ¿Que sigue ahora que ya se tiene el valor de lamda?
 
 ### The Lasso
 

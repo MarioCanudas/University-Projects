@@ -14,6 +14,7 @@ ADA 1 de la materia **Aprendizaje Automático**. El trabajo cubre el análisis e
 | `LinearModelRegularization.R` | Ejercicio de modelos lineales y métodos de regularización. |
 | `linearModel_limpio.R` | Versión limpia del ejercicio de regularización. |
 | `Regresion lineal criterio F Mixto.R` | Ejercicio de selección de variables con criterio F mixto. |
+| `forward_selection_F_mixed.R` | Función de selección hacia adelante usada por `ADA1.R` y por el ejercicio de criterio F mixto. |
 
 ## Notas
 

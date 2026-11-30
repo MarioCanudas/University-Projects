@@ -66,6 +66,20 @@ calcular_metricas_cm <- function(modelo_o_matriz, datos_test = NULL, var_objetiv
   ))
 }
 
+# Resumen compacto de métricas a partir de probabilidades predichas.
+metricas <- function(real, prob, umbral = 0.5) {
+  pred <- factor(ifelse(prob >= umbral, "Si", "No"), levels = levels(real))
+  cm <- table(Predicho = pred, Real = real)
+  tp <- cm["Si", "Si"]; tn <- cm["No", "No"]
+  fp <- cm["Si", "No"]; fn <- cm["No", "Si"]
+  c(
+    AUC = as.numeric(pROC::auc(real, prob)),
+    Exactitud = (tp + tn) / sum(cm),
+    Sensibilidad = tp / (tp + fn),
+    Especificidad = tn / (tn + fp)
+  )
+}
+
 
 datos <- read.csv("SAheart.csv")
 
@@ -143,6 +157,5 @@ plot (rf_cv.all ) # AUC de CV par
 prob_rf <- predict(rf , newdata = test , type = "prob")[, "Si"]
 prob_bag <- predict(bag , newdata = test , type = "prob")[, "Si"]
 
-round( rbind( Arbol = metricas( test$chd , prob_arbol ) ,
-                Bagging = metricas( test$chd , prob_bag ) ,
+round( rbind( Bagging = metricas( test$chd , prob_bag ) ,
                 RF = metricas( test$chd , prob_rf) ) , 4)

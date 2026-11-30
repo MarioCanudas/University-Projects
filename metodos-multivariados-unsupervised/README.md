@@ -15,5 +15,5 @@ Ejercicios de análisis exploratorio multivariado, componentes principales y an�
 
 ## Notas
 
-- `Ejercicio7Final.ipynb` lee `Univer_4var.csv`, un archivo que no estaba presente en el material original. El notebook se conserva como evidencia del ejercicio, pero necesita ese CSV para ejecutarse.
+- `Ejercicio7Final.ipynb` lee `Univer_4var.csv`, un archivo que no estaba presente en el material original. El CSV incluido se reconstruyó a partir de las tablas y los estadísticos impresos en el propio notebook, de modo que el ejercicio puede ejecutarse.
 - Se requieren `pandas`, `numpy`, `matplotlib`, `seaborn`, `scikit-learn`, `scipy` y `statsmodels`.

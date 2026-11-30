@@ -37,6 +37,20 @@ This repository documents my learning process in Actuarial Science through vario
 |---|---|---|
 | [`gestion-datos-mongodb`](gestion-datos-mongodb) | Gestión y Modelado de Datos | MongoDB exercises, JSON Schema validation, data cleaning and a music catalogue report. |
 
+## Environment
+
+- Python **3.14** (pinned in `.python-version`) with dependencies managed by [`uv`](https://docs.astral.sh/uv/).
+- R 4.6 for the R scripts and R notebooks.
+- Recreate the Python environment and register the notebook kernel with:
+
+  ```bash
+  uv sync
+  uv run python -m ipykernel install --prefix .venv --name university-projects
+  ```
+
+- Some original course notebooks imported a private `mi_libreria` package. Small local compatibility modules are included in `calculo-no-vida-distribuciones` and `calculo-no-vida-reservas` so those notebooks can run without the private package.
+- The MongoDB project needs connection credentials in `gestion-datos-mongodb/.env`; see `.env.example` in that folder.
+
 ## Notes
 
 - Course labs taken directly from the professor's repository are intentionally **not** included as personal projects.
