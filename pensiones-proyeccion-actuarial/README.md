@@ -13,12 +13,15 @@ Proyecto de la materia **Seguro Social y Pensiones Privadas**. Consiste en una v
 | `nomina.csv` | Censo de empleados activos. |
 | `pensiones.csv` | Censo de pensionados. |
 | `demograficos.csv` | Base biométrica de mortalidad por edad y sexo. |
-| `matrices_actuariales_OLS.xlsx` | Libro de salida con las matrices actuariales. |
+| `matrices_actuariales_OLS.xlsx` | Libro de salida previo con las matrices actuariales. |
 | `ADA3_Canudas_Mario.xlsx` | Libro de trabajo del ADA 3 utilizado por `test.py`. |
+| `resultado/` | Archivos CSV exportados por el notebook y libro final `valuacion_actuarial_OLS_final.xlsx`. |
+| `reporte/` | Fuente en Typst (`main.typ`, `template.typ`, `referencias.bib`) y gráficas del reporte actuarial (`imagenes/`). |
 | `OLS.pdf`, `Rúbrica-2026.pdf`, `anexo.docx` | Documentación y material de apoyo del proyecto. |
 
 ## Notas
 
-- El notebook lee los CSV por nombre de archivo, por lo que debe ejecutarse desde esta carpeta.
+- El notebook lee los CSV por nombre de archivo y exporta sus salidas a `resultado/`, por lo que debe ejecutarse desde esta carpeta.
+- El reporte en `reporte/main.typ` puede compilarse localmente con Typst desde la carpeta `reporte/`.
 - Se requieren `pandas`, `numpy`, `openpyxl` y `matplotlib`.
 - `test.py` requiere `openpyxl` para leer el libro `ADA3_Canudas_Mario.xlsx`.

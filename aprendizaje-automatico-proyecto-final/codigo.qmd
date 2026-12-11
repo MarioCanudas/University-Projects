@@ -1,0 +1,1516 @@
+---
+title: "Comparación de modelos de aprendizaje automático para predecir la probabilidad de impago en crédito"
+subtitle: "Código reproducible del proyecto final de Aprendizaje Automático"
+author: "Canudas Zertuche Mario Alexis"
+date: "2026-12-11"
+lang: es
+format:
+  html:
+    toc: true
+    toc-depth: 3
+    code-fold: false
+    embed-resources: true
+    theme: cosmo
+jupyter: python3
+execute:
+  echo: true
+  warning: false
+  error: false
+---
+
+## Declaración de uso de inteligencia artificial
+
+Este cuaderno parte de una base de análisis, preprocesamiento y modelado elaborada por el autor. A partir de dicha base, se empleó un agente de inteligencia artificial como herramienta de apoyo principalmente en dos frentes:
+
+- Diseño de gráficas estilizadas siguiendo la identidad visual y los lineamientos estéticos propuestos por el autor.
+- Auditoría del código para detectar inconsistencias, corregir errores y refinar su estructura, legibilidad y reproducibilidad.
+
+Todas las decisiones metodológicas, modificaciones de código y resultados fueron revisados y validados directamente por el autor.
+
+## Requisitos de ejecución
+
+- **Fuente de datos:** se descarga directamente desde UCI Machine Learning Repository (conjunto 350, *Default of Credit Card Clients*) mediante `ucimlrepo`, sin depender de ningún archivo CSV local.
+- **Dependencias:** las librerías necesarias se verifican e instalan en la primera celda de código. Se requiere **`seaborn >= 0.13`** (necesario para el parámetro `legend=False` en `sns.boxplot`).
+
+```{python}
+# Verificación e instalación de dependencias necesarias para ejecutar el notebook
+import importlib.util
+import subprocess
+import sys
+
+PAQUETES_REQUERIDOS = {
+    "numpy": "numpy",
+    "pandas": "pandas",
+    "matplotlib": "matplotlib",
+    "seaborn": "seaborn",
+    "scipy": "scipy",
+    "sklearn": "scikit-learn",
+    "xgboost": "xgboost",
+    "ucimlrepo": "ucimlrepo",
+}
+
+faltantes = [
+    paquete_pip
+    for modulo, paquete_pip in PAQUETES_REQUERIDOS.items()
+    if importlib.util.find_spec(modulo) is None
+]
+
+if faltantes:
+    print(f"Instalando librerías faltantes: {', '.join(faltantes)}")
+    subprocess.check_call([sys.executable, "-m", "pip", "install", *faltantes])
+    print("Instalación completada.")
+else:
+    print("Todas las librerías requeridas ya están instaladas:")
+
+for modulo, paquete_pip in PAQUETES_REQUERIDOS.items():
+    mod = __import__(modulo)
+    version = getattr(mod, "__version__", "instalada")
+    print(f"  - {paquete_pip}: {version}")
+```
+
+```{python}
+from pathlib import Path
+
+import numpy as np
+import pandas as pd
+import matplotlib.pyplot as plt
+import seaborn as sns
+from matplotlib.colors import LinearSegmentedColormap
+from matplotlib.lines import Line2D
+from matplotlib.patches import Patch
+from matplotlib.ticker import FuncFormatter
+from scipy.stats import linregress, pointbiserialr
+from sklearn.base import clone
+from sklearn.compose import ColumnTransformer
+from sklearn.ensemble import RandomForestClassifier
+from sklearn.metrics import (
+    accuracy_score,
+    confusion_matrix,
+    f1_score,
+    precision_score,
+    recall_score,
+    roc_auc_score,
+    roc_curve,
+)
+from sklearn.model_selection import GridSearchCV, StratifiedKFold, cross_val_predict, train_test_split
+from sklearn.pipeline import Pipeline
+from sklearn.preprocessing import StandardScaler
+from sklearn.svm import SVC
+import xgboost as xgb
+```
+
+```{python}
+from ucimlrepo import fetch_ucirepo
+
+# fetch dataset
+default_of_credit_card_clients = fetch_ucirepo(id=350)
+
+# data (as pandas dataframes)
+X = default_of_credit_card_clients.data.features
+y = default_of_credit_card_clients.data.targets
+
+# metadata
+print(default_of_credit_card_clients.metadata)
+
+# variable information
+print(default_of_credit_card_clients.variables)
+
+# Estandarizar nombres de columnas (X1..X23 y Y -> nombres oficiales del análisis)
+NOMBRES_UCI = {
+    "X1": "LIMIT_BAL", "X2": "SEX", "X3": "EDUCATION", "X4": "MARRIAGE", "X5": "AGE",
+    "X6": "PAY_0", "X7": "PAY_2", "X8": "PAY_3", "X9": "PAY_4", "X10": "PAY_5", "X11": "PAY_6",
+    "X12": "BILL_AMT1", "X13": "BILL_AMT2", "X14": "BILL_AMT3", "X15": "BILL_AMT4", "X16": "BILL_AMT5", "X17": "BILL_AMT6",
+    "X18": "PAY_AMT1", "X19": "PAY_AMT2", "X20": "PAY_AMT3", "X21": "PAY_AMT4", "X22": "PAY_AMT5", "X23": "PAY_AMT6",
+}
+data = pd.concat(
+    [X.rename(columns=NOMBRES_UCI), y.iloc[:, 0].rename("default payment next month")],
+    axis=1,
+)
+data.info()
+```
+
+```{python}
+data["EDUCATION"].unique()
+```
+
+```{python}
+data["SEX"].unique()
+```
+
+```{python}
+data["MARRIAGE"].unique()
+```
+
+```{python}
+IMAGES_DIR = Path("images/analisis-exploratorio")
+MODELS_DIR = Path("images/modelos")
+EVAL_DIR = Path("images/evaluacion")
+IMAGES_DIR.mkdir(parents=True, exist_ok=True)
+MODELS_DIR.mkdir(parents=True, exist_ok=True)
+EVAL_DIR.mkdir(parents=True, exist_ok=True)
+
+from matplotlib import font_manager
+
+_fuentes_instaladas = {f.name for f in font_manager.fontManager.ttflist}
+_fuentes_preferidas = [f for f in ["Helvetica Neue", "Helvetica"] if f in _fuentes_instaladas]
+_fuentes_default = list(plt.rcParamsDefault["font.sans-serif"])
+
+THEME = {
+    "primary": "#0B2A5B",
+    "accent": "#C29B2E",
+    "tertiary": "#8B2635",
+    "quaternary": "#2E7D6F",
+    "slate": "#475569",
+    "bg": "white",
+    "grid": "#E5E9F0",
+    "spine": "#94A3B8",
+    "text": "#1F2937",
+    # Usa las fuentes preferidas si están instaladas; de lo contrario, usa el font por defecto de matplotlib/seaborn
+    "font": _fuentes_preferidas + [f for f in _fuentes_default if f not in _fuentes_preferidas],
+}
+
+plt.rcParams.update(
+    {
+        "figure.dpi": 300,
+        "savefig.dpi": 300,
+        "figure.facecolor": THEME["bg"],
+        "savefig.facecolor": THEME["bg"],
+        "axes.facecolor": THEME["bg"],
+        "axes.edgecolor": THEME["spine"],
+        "axes.linewidth": 0.7,
+        "axes.labelcolor": THEME["text"],
+        "axes.titlecolor": THEME["primary"],
+        "axes.titlesize": 10.5,
+        "axes.titleweight": "bold",
+        "axes.labelsize": 9.0,
+        "xtick.color": THEME["text"],
+        "ytick.color": THEME["text"],
+        "xtick.labelsize": 8.5,
+        "ytick.labelsize": 8.5,
+        "grid.color": THEME["grid"],
+        "grid.linewidth": 0.6,
+        "legend.frameon": False,
+        "legend.fontsize": 8.5,
+        "font.family": "sans-serif",
+        "font.sans-serif": THEME["font"],
+    }
+)
+
+CMAP_DIV = LinearSegmentedColormap.from_list(
+    "uady_div", [THEME["primary"], "#FFFFFF", THEME["accent"]]
+)
+CMAP_SEQ = LinearSegmentedColormap.from_list(
+    "uady_seq", ["#FFFFFF", THEME["primary"]]
+)
+
+PALETA_CLASE = {"Paga": THEME["primary"], "No paga": THEME["accent"]}
+ORDEN_CLASE = ["Paga", "No paga"]
+
+
+def style_axes(ax, grid_axis="both"):
+    ax.set_facecolor(THEME["bg"])
+    ax.set_axisbelow(True)
+    if grid_axis:
+        ax.grid(axis=grid_axis, color=THEME["grid"], linewidth=0.6)
+    else:
+        ax.grid(False)
+    sns.despine(ax=ax, top=True, right=True)
+    for spine in ("left", "bottom"):
+        ax.spines[spine].set_color(THEME["spine"])
+        ax.spines[spine].set_linewidth(0.7)
+
+
+def save_editorial(fig, filename, folder=IMAGES_DIR):
+    out_path = folder / filename
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    fig.savefig(
+        out_path,
+        dpi=300,
+        bbox_inches="tight",
+        pad_inches=0.06,
+        facecolor=THEME["bg"],
+    )
+    plt.show()
+    plt.close(fig)
+
+
+def _fmt_k(x, _pos):
+    if abs(x) >= 1000:
+        val = x / 1000.0
+        if abs(val - round(val)) < 1e-6:
+            return f"{int(round(val)):,}k"
+        return f"{val:,.1f}k"
+    if abs(x) < 1e-9:
+        return "0"
+    if abs(x - round(x)) < 1e-6:
+        return f"{int(round(x)):,}"
+    return f"{x:,.1f}"
+
+
+fmt_k = FuncFormatter(_fmt_k)
+fmt_miles = FuncFormatter(lambda x, _pos: f"{int(round(x)):,}")
+fmt_pct = FuncFormatter(lambda x, _pos: f"{x:.1f}%")
+
+NOMBRES_ES = {
+    "LIMIT_BAL": "Límite de crédito (NT$)",
+    "AGE": "Edad (años)",
+    "PAY_0": "Estado de pago sept.",
+    "PAY_2": "Estado de pago ago.",
+    "PAY_3": "Estado de pago jul.",
+    "PAY_4": "Estado de pago jun.",
+    "PAY_5": "Estado de pago may.",
+    "PAY_6": "Estado de pago abr.",
+    "BILL_AMT1": "Saldo sept. (NT$)",
+    "BILL_AMT2": "Saldo ago. (NT$)",
+    "BILL_AMT3": "Saldo jul. (NT$)",
+    "BILL_AMT4": "Saldo jun. (NT$)",
+    "BILL_AMT5": "Saldo may. (NT$)",
+    "BILL_AMT6": "Saldo abr. (NT$)",
+    "PAY_AMT1": "Pago sept. (NT$)",
+    "PAY_AMT2": "Pago ago. (NT$)",
+    "PAY_AMT3": "Pago jul. (NT$)",
+    "PAY_AMT4": "Pago jun. (NT$)",
+    "PAY_AMT5": "Pago may. (NT$)",
+    "PAY_AMT6": "Pago abr. (NT$)",
+}
+
+NOMBRES_CORTOS = {
+    "LIMIT_BAL": "Límite créd.",
+    "AGE": "Edad",
+    "PAY_0": "Est. sept.",
+    "PAY_2": "Est. ago.",
+    "PAY_3": "Est. jul.",
+    "PAY_4": "Est. jun.",
+    "PAY_5": "Est. may.",
+    "PAY_6": "Est. abr.",
+    "BILL_AMT1": "Saldo sept.",
+    "BILL_AMT2": "Saldo ago.",
+    "BILL_AMT3": "Saldo jul.",
+    "BILL_AMT4": "Saldo jun.",
+    "BILL_AMT5": "Saldo may.",
+    "BILL_AMT6": "Saldo abr.",
+    "PAY_AMT1": "Pago sept.",
+    "PAY_AMT2": "Pago ago.",
+    "PAY_AMT3": "Pago jul.",
+    "PAY_AMT4": "Pago jun.",
+    "PAY_AMT5": "Pago may.",
+    "PAY_AMT6": "Pago abr.",
+}
+
+COLS_CATEGORICAS = ["SEX", "EDUCATION", "MARRIAGE"]
+```
+
+# 1. Análisis exploratorio
+
+## 1.1. Proporción de clases y códigos categóricos
+
+```{python}
+X_raw = data.drop(columns=["default payment next month"])
+y = data["default payment next month"]
+COLS_NUMERICAS = [col for col in X_raw.columns if col not in COLS_CATEGORICAS]
+
+n = len(y)
+no_pagan = (y == 1).sum()
+prop_no_pagan = no_pagan / len(y)
+
+print(f"Numero total de clientes: {n:,}")
+print(f"Numero de clientes que no pagan: {no_pagan:,}")
+print(f"Proporcion de clientes que no pagan: {prop_no_pagan:.2%}")
+```
+
+```{python}
+doc_codes = {
+    "SEX": {1, 2},
+    "EDUCATION": {1, 2, 3, 4},
+    "MARRIAGE": {1, 2, 3},
+}
+cat_rows = []
+for cat in COLS_CATEGORICAS:
+    vc = X_raw[cat].value_counts().sort_index()
+    tasa_def = y.groupby(X_raw[cat]).mean() * 100
+    for codigo in vc.index:
+        cat_rows.append(
+            {
+                "Variable": cat,
+                "Codigo": int(codigo),
+                "Documentado": "Sí" if int(codigo) in doc_codes[cat] else "No",
+                "Conteo": int(vc.loc[codigo]),
+                "Porcentaje": vc.loc[codigo] / len(X_raw) * 100,
+                "Tasa_no_paga_pct": tasa_def.loc[codigo],
+            }
+        )
+pd.DataFrame(cat_rows).round(2)
+```
+
+## 1.2. Boxplots por variable respuesta
+
+```{python}
+df_box = X_raw[COLS_NUMERICAS].copy()
+df_box["Clase"] = y.map({0: "Paga", 1: "No paga"})
+
+
+def _dibujar_panel_boxplot(ax, df_plot, var, rng, symlog_thresh=None, formatter=None, y_label=""):
+    sns.boxplot(
+        data=df_plot,
+        x="Clase",
+        y=var,
+        hue="Clase",
+        order=ORDEN_CLASE,
+        hue_order=ORDEN_CLASE,
+        palette=PALETA_CLASE,
+        showfliers=False,
+        width=0.52,
+        linewidth=1.3,
+        legend=False,
+        ax=ax,
+    )
+    for patch, clase in zip(ax.patches, ORDEN_CLASE):
+        r, g, b, _ = patch.get_facecolor()
+        patch.set_facecolor((r, g, b, 0.22))
+        patch.set_edgecolor(PALETA_CLASE[clase])
+        patch.set_linewidth(1.3)
+
+    for line_idx, line in enumerate(ax.lines):
+        clase = ORDEN_CLASE[line_idx // 5]
+        line.set_color(PALETA_CLASE[clase])
+        line.set_linewidth(1.4 if line_idx % 5 == 4 else 1.2)
+
+    for pos, clase in enumerate(ORDEN_CLASE):
+        vals = df_plot.loc[df_plot["Clase"] == clase, var].to_numpy()
+        q1, q3 = np.percentile(vals, [25, 75])
+        iqr = q3 - q1
+        outliers = vals[(vals < q1 - 1.5 * iqr) | (vals > q3 + 1.5 * iqr)]
+        if len(outliers) > 0:
+            jitter = rng.uniform(-0.14, 0.14, size=len(outliers))
+            ax.scatter(
+                np.full(len(outliers), pos) + jitter,
+                outliers,
+                marker="D",
+                s=12,
+                color=PALETA_CLASE[clase],
+                alpha=0.45,
+                edgecolors=THEME["text"],
+                linewidths=0.25,
+                zorder=4,
+            )
+
+    if symlog_thresh is not None:
+        ax.set_yscale("symlog", linthresh=symlog_thresh)
+    if formatter is not None:
+        ax.yaxis.set_major_formatter(formatter)
+
+    ax.set_title(NOMBRES_ES[var], pad=8)
+    ax.set_xlabel("")
+    ax.set_ylabel(y_label)
+    style_axes(ax, grid_axis="y")
+
+
+def graficar_tira_boxplots(
+    df_plot,
+    variables,
+    filename,
+    figsize,
+    symlog_threshs=None,
+    formatters=None,
+    y_labels=None,
+):
+    n_vars = len(variables)
+    fig, axes = plt.subplots(1, n_vars, figsize=figsize)
+    if n_vars == 1:
+        axes = [axes]
+
+    rng = np.random.default_rng(42)
+    for idx, (ax, var) in enumerate(zip(axes, variables)):
+        sym = symlog_threshs[idx] if isinstance(symlog_threshs, list) else symlog_threshs
+        fmt = formatters[idx] if isinstance(formatters, list) else formatters
+        ylab = y_labels[idx] if isinstance(y_labels, list) else (y_labels if idx == 0 else "")
+        _dibujar_panel_boxplot(
+            ax, df_plot, var, rng, symlog_thresh=sym, formatter=fmt, y_label=ylab
+        )
+
+    legend_handles = [
+        Patch(facecolor=PALETA_CLASE["Paga"], edgecolor=PALETA_CLASE["Paga"], alpha=0.35, label="Paga"),
+        Patch(facecolor=PALETA_CLASE["No paga"], edgecolor=PALETA_CLASE["No paga"], alpha=0.35, label="No paga"),
+        Line2D([0], [0], marker="D", color="none", markerfacecolor=THEME["slate"], markeredgecolor=THEME["text"], markersize=4.5, label="Atípico (>1.5×IQR)"),
+    ]
+    fig.legend(
+        handles=legend_handles,
+        loc="upper center",
+        bbox_to_anchor=(0.5, 1.03),
+        ncol=3,
+        frameon=False,
+    )
+    fig.tight_layout(rect=[0, 0, 1, 0.92])
+    save_editorial(fig, filename)
+```
+
+```{python}
+graficar_tira_boxplots(
+    df_box,
+    ["LIMIT_BAL", "AGE", "PAY_0"],
+    "boxplots_principales.png",
+    figsize=(9.6, 3.0),
+    formatters=[fmt_k, None, None],
+    y_labels=["Monto (NT$)", "Años", "Código de retraso"],
+)
+```
+
+```{python}
+graficar_tira_boxplots(
+    df_box,
+    ["BILL_AMT1", "PAY_AMT1"],
+    "boxplots_montos.png",
+    figsize=(9.2, 3.0),
+    symlog_threshs=[5e4, 5e3],
+    formatters=fmt_k,
+    y_labels=["Saldo (NT$, symlog)", "Pago (NT$, symlog)"],
+)
+```
+
+## 1.3. Correlación entre variables
+
+```{python}
+df_num = X_raw[COLS_NUMERICAS].copy()
+corr_pearson = df_num.corr(method="pearson")
+corr_spearman = df_num.corr(method="spearman")
+
+pares = []
+for i, c1 in enumerate(COLS_NUMERICAS):
+    for j in range(i + 1, len(COLS_NUMERICAS)):
+        c2 = COLS_NUMERICAS[j]
+        rp = corr_pearson.loc[c1, c2]
+        rs = corr_spearman.loc[c1, c2]
+        pares.append(
+            {
+                "Var_1": c1,
+                "Var_2": c2,
+                "Pearson_r": rp,
+                "Spearman_rho": rs,
+                "Dif_abs": abs(rp - rs),
+            }
+        )
+df_pares = pd.DataFrame(pares)
+
+resp_rows = []
+for col in COLS_NUMERICAS:
+    r_pb, p_pb = pointbiserialr(y, df_num[col])
+    rho_sp = df_num[col].corr(y, method="spearman")
+    resp_rows.append(
+        {
+            "Variable": col,
+            "Etiqueta": NOMBRES_CORTOS[col],
+            "Pearson_rpb": r_pb,
+            "p_valor_pb": p_pb,
+            "Spearman_rho": rho_sp,
+            "Abs_rpb": abs(r_pb),
+        }
+    )
+df_corr_resp = pd.DataFrame(resp_rows).sort_values("Abs_rpb", ascending=False).reset_index(drop=True)
+
+indicadores_cat = pd.DataFrame(
+    {
+        "Sexo: Hombre (1)": (X_raw["SEX"] == 1).astype(int),
+        "Educ.: Posgrado (1)": (X_raw["EDUCATION"] == 1).astype(int),
+        "Educ.: Universidad (2)": (X_raw["EDUCATION"] == 2).astype(int),
+        "Educ.: Preparatoria (3)": (X_raw["EDUCATION"] == 3).astype(int),
+        "Educ.: Otros (0,4,5,6)": X_raw["EDUCATION"].isin([0, 4, 5, 6]).astype(int),
+        "E. civil: Casado (1)": (X_raw["MARRIAGE"] == 1).astype(int),
+        "E. civil: Soltero (2)": (X_raw["MARRIAGE"] == 2).astype(int),
+        "E. civil: Otros (0,3)": X_raw["MARRIAGE"].isin([0, 3]).astype(int),
+    }
+)
+
+cols_clave = ["LIMIT_BAL", "AGE", "PAY_0", "BILL_AMT1", "PAY_AMT1"]
+pb_mat = pd.DataFrame(
+    index=indicadores_cat.columns,
+    columns=[NOMBRES_CORTOS[c] for c in cols_clave] + ["Incumpl. (y=1)"],
+    dtype=float,
+)
+pb_records = []
+for ind_name in indicadores_cat.columns:
+    ind_vals = indicadores_cat[ind_name]
+    for col in COLS_NUMERICAS:
+        r_val, p_val = pointbiserialr(ind_vals, df_num[col])
+        if col in cols_clave:
+            pb_mat.loc[ind_name, NOMBRES_CORTOS[col]] = r_val
+        pb_records.append(
+            {
+                "Indicador_cat": ind_name,
+                "Variable_num": col,
+                "r_pb": r_val,
+                "p_valor": p_val,
+                "abs_r": abs(r_val),
+            }
+        )
+    r_y, p_y = pointbiserialr(ind_vals, y)
+    pb_mat.loc[ind_name, "Incumpl. (y=1)"] = r_y
+    pb_records.append(
+        {
+            "Indicador_cat": ind_name,
+            "Variable_num": "y (Incumple)",
+            "r_pb": r_y,
+            "p_valor": p_y,
+            "abs_r": abs(r_y),
+        }
+    )
+
+df_pb = pd.DataFrame(pb_records).sort_values("abs_r", ascending=False).reset_index(drop=True)
+```
+
+```{python}
+top_col = df_pares.sort_values("Pearson_r", key=lambda s: s.abs(), ascending=False).head(8).assign(Criterio="Mayor |Pearson|")
+top_dif = df_pares.sort_values("Dif_abs", ascending=False).head(5).assign(Criterio="Mayor |Pearson - Spearman|")
+pd.concat([top_col, top_dif], ignore_index=True)[["Criterio", "Var_1", "Var_2", "Pearson_r", "Spearman_rho", "Dif_abs"]].round(4)
+```
+
+```{python}
+vars_rep = ["LIMIT_BAL", "AGE", "PAY_0", "PAY_2", "BILL_AMT1", "BILL_AMT2", "PAY_AMT1", "PAY_AMT2"]
+etiq_rep = [NOMBRES_CORTOS[c] for c in vars_rep]
+cp_sub = corr_pearson.loc[vars_rep, vars_rep].copy()
+cs_sub = corr_spearman.loc[vars_rep, vars_rep].copy()
+cp_sub.index = cp_sub.columns = etiq_rep
+cs_sub.index = cs_sub.columns = etiq_rep
+mask_rep = np.triu(np.ones_like(cp_sub, dtype=bool), k=1)
+
+fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(9.6, 4.0))
+cbar_ax = fig.add_axes([0.92, 0.18, 0.018, 0.68])
+
+for idx, (ax, mat, titulo) in enumerate(
+    [(ax1, cp_sub, "Pearson (r)"), (ax2, cs_sub, "Spearman (ρ)")]
+):
+    sns.heatmap(
+        mat,
+        mask=mask_rep,
+        cmap=CMAP_DIV,
+        vmin=-1.0,
+        vmax=1.0,
+        center=0.0,
+        square=True,
+        annot=True,
+        fmt=".2f",
+        annot_kws={"size": 7.5, "weight": "bold"},
+        linewidths=0.8,
+        linecolor=THEME["bg"],
+        cbar=(idx == 1),
+        cbar_ax=cbar_ax if idx == 1 else None,
+        cbar_kws={"label": "Correlación"} if idx == 1 else None,
+        ax=ax,
+    )
+    ax.set_facecolor(THEME["bg"])
+    ax.set_title(titulo, pad=8)
+    ax.tick_params(axis="x", rotation=40, labelsize=8.0)
+    for label in ax.get_xticklabels():
+        label.set_ha("right")
+    if idx == 0:
+        ax.tick_params(axis="y", rotation=0, labelsize=8.0)
+    else:
+        ax.set_yticklabels([])
+        ax.tick_params(axis="y", length=0)
+
+fig.subplots_adjust(left=0.11, right=0.89, top=0.90, bottom=0.18, wspace=0.08)
+save_editorial(fig, "correlacion_pearson_spearman.png")
+```
+
+```{python}
+df_pb.head(10).drop(columns=["abs_r"])
+```
+
+```{python}
+df_resp_top10 = df_corr_resp.head(10).sort_values("Abs_rpb", ascending=True)
+y_pos = np.arange(len(df_resp_top10))
+bar_h = 0.36
+
+fig, (ax1, ax2) = plt.subplots(
+    1, 2, figsize=(9.8, 4.3), gridspec_kw={"width_ratios": [1.0, 1.15]}
+)
+
+ax1.barh(
+    y_pos + bar_h / 2,
+    df_resp_top10["Pearson_rpb"],
+    height=bar_h,
+    color=THEME["primary"],
+    label="Pearson ($r_{pb}$)",
+)
+ax1.barh(
+    y_pos - bar_h / 2,
+    df_resp_top10["Spearman_rho"],
+    height=bar_h,
+    color=THEME["accent"],
+    label="Spearman (ρ)",
+)
+ax1.axvline(0, color=THEME["spine"], linewidth=0.9)
+ax1.set_yticks(y_pos)
+ax1.set_yticklabels(df_resp_top10["Etiqueta"], fontsize=8.0)
+ax1.set_title("Top 10 numéricas vs. respuesta", pad=8)
+ax1.set_xlabel("Correlación con y (1 = Incumple)")
+ax1.legend(loc="lower right", frameon=True, facecolor=THEME["bg"], edgecolor=THEME["grid"], fontsize=7.8)
+style_axes(ax1, grid_axis="x")
+
+vmax_pb = max(0.35, float(pb_mat.abs().max().max()))
+sns.heatmap(
+    pb_mat,
+    cmap=CMAP_DIV,
+    vmin=-vmax_pb,
+    vmax=vmax_pb,
+    center=0.0,
+    annot=True,
+    fmt=".2f",
+    annot_kws={"size": 7.0, "weight": "bold"},
+    linewidths=0.7,
+    linecolor=THEME["bg"],
+    cbar_kws={"shrink": 0.82, "aspect": 22, "pad": 0.03, "label": "$r_{pb}$"},
+    ax=ax2,
+)
+ax2.set_facecolor(THEME["bg"])
+ax2.set_title("Punto-biserial: categóricas vs. clave", pad=8)
+ax2.tick_params(axis="x", rotation=35, labelsize=7.8)
+ax2.tick_params(axis="y", rotation=0, labelsize=7.8)
+for label in ax2.get_xticklabels():
+    label.set_ha("right")
+
+fig.tight_layout()
+save_editorial(fig, "correlacion_respuesta_cat.png")
+```
+
+## 1.4. Revisión de valores atípicos (IQR)
+
+```{python}
+sc_iqr = StandardScaler()
+Z_all = pd.DataFrame(
+    sc_iqr.fit_transform(X_raw[COLS_NUMERICAS]),
+    columns=COLS_NUMERICAS,
+    index=X_raw.index,
+)
+
+rows_iqr = []
+mask_outliers_15 = pd.DataFrame(False, index=X_raw.index, columns=COLS_NUMERICAS)
+
+for col in COLS_NUMERICAS:
+    s = X_raw[col]
+    q1, q3 = s.quantile(0.25), s.quantile(0.75)
+    iqr = q3 - q1
+    out_15 = (s < q1 - 1.5 * iqr) | (s > q3 + 1.5 * iqr)
+    out_30 = (s < q1 - 3.0 * iqr) | (s > q3 + 3.0 * iqr)
+    mask_outliers_15[col] = out_15
+
+    n_15 = int(out_15.sum())
+    de_all, de_clean = s.std(), s[~out_15].std()
+    rows_iqr.append(
+        {
+            "Variable": col,
+            "Etiqueta": NOMBRES_CORTOS[col],
+            "Pct_atip_1.5": n_15 / len(s) * 100,
+            "Pct_atip_3.0": int(out_30.sum()) / len(s) * 100,
+            "Razon_DE": de_all / de_clean if de_clean > 1e-9 else np.nan,
+            "Max_abs_Z": Z_all[col].abs().max(),
+            "Incumple_normal_pct": (y[~out_15] == 1).mean() * 100,
+            "Incumple_atip_pct": (y[out_15] == 1).mean() * 100 if n_15 > 0 else np.nan,
+        }
+    )
+
+df_iqr = pd.DataFrame(rows_iqr)
+n_cli_al_menos_1 = int((mask_outliers_15.sum(axis=1) >= 1).sum())
+```
+
+```{python}
+bloques = [
+    ("LIMIT_BAL", ["LIMIT_BAL"]),
+    ("AGE", ["AGE"]),
+    ("PAY_0..6", ["PAY_0", "PAY_2", "PAY_3", "PAY_4", "PAY_5", "PAY_6"]),
+    ("BILL_AMT1–6", [f"BILL_AMT{i}" for i in range(1, 7)]),
+    ("PAY_AMT1–6", [f"PAY_AMT{i}" for i in range(1, 7)]),
+]
+
+def _rng_str(vals, dec=2, suf=""):
+    lo, hi = vals.min(), vals.max()
+    if abs(lo - hi) < 1e-9:
+        return f"{lo:.{dec}f}{suf}"
+    return f"{lo:.{dec}f}–{hi:.{dec}f}{suf}"
+
+res_rows = []
+for nombre, cols in bloques:
+    sub = df_iqr[df_iqr["Variable"].isin(cols)]
+    res_rows.append(
+        {
+            "Bloque": nombre,
+            "Pct_atip_1.5": _rng_str(sub["Pct_atip_1.5"], 2, "%"),
+            "Pct_atip_3.0": _rng_str(sub["Pct_atip_3.0"], 2, "%"),
+            "Razon_DE": _rng_str(sub["Razon_DE"], 2, "×"),
+            "Max_abs_Z": f"{sub['Max_abs_Z'].max():.2f}",
+            "Incumple_normal_pct": _rng_str(sub["Incumple_normal_pct"], 2, "%"),
+            "Incumple_atip_pct": _rng_str(sub["Incumple_atip_pct"], 2, "%"),
+        }
+    )
+
+bill_neg = (X_raw[[f"BILL_AMT{i}" for i in range(1, 7)]] < 0).sum()
+res_rows.append(
+    {
+        "Bloque": "Resumen global (n=30,000)",
+        "Pct_atip_1.5": f"{n_cli_al_menos_1/n:.2%} clientes (>=1 atípico)",
+        "Pct_atip_3.0": "—",
+        "Razon_DE": "—",
+        "Max_abs_Z": f"{df_iqr['Max_abs_Z'].max():.2f}",
+        "Incumple_normal_pct": f"{prop_no_pagan:.2%} (tasa global)",
+        "Incumple_atip_pct": f"{int(bill_neg.min()):,}–{int(bill_neg.max()):,} saldos < 0",
+    }
+)
+pd.DataFrame(res_rows)
+```
+
+```{python}
+vars_iqr_rep = ["PAY_0", "PAY_AMT1", "BILL_AMT1", "AGE", "LIMIT_BAL"]
+df_plot_iqr = df_iqr[df_iqr["Variable"].isin(vars_iqr_rep)].copy()
+df_plot_iqr["Pct_moderados"] = df_plot_iqr["Pct_atip_1.5"] - df_plot_iqr["Pct_atip_3.0"]
+df_plot_iqr = df_plot_iqr.sort_values("Pct_atip_1.5", ascending=True)
+y_pos_iqr = np.arange(len(df_plot_iqr))
+
+fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(9.4, 3.0), sharey=True)
+
+ax1.barh(y_pos_iqr, df_plot_iqr["Pct_moderados"], height=0.58, color=THEME["accent"], label="Moderados (1.5–3×IQR)")
+ax1.barh(y_pos_iqr, df_plot_iqr["Pct_atip_3.0"], height=0.58, left=df_plot_iqr["Pct_moderados"], color=THEME["tertiary"], label="Extremos (>3×IQR)")
+for yp, total in zip(y_pos_iqr, df_plot_iqr["Pct_atip_1.5"]):
+    ax1.text(total + 0.25, yp, f"{total:.1f}%", va="center", ha="left", fontsize=7.8, color=THEME["text"])
+ax1.set_yticks(y_pos_iqr)
+ax1.set_yticklabels(df_plot_iqr["Etiqueta"], fontsize=8.5)
+ax1.set_xlim(0, df_plot_iqr["Pct_atip_1.5"].max() * 1.24)
+ax1.xaxis.set_major_formatter(fmt_pct)
+ax1.set_title("Frecuencia de atípicos (IQR)", pad=8)
+ax1.set_xlabel("Observaciones atípicas (%)")
+style_axes(ax1, grid_axis="x")
+
+for yp, d_norm, d_atip in zip(y_pos_iqr, df_plot_iqr["Incumple_normal_pct"], df_plot_iqr["Incumple_atip_pct"]):
+    if pd.notna(d_atip):
+        ax2.plot([d_norm, d_atip], [yp, yp], color=THEME["spine"], linewidth=1.3, zorder=2)
+ax2.scatter(df_plot_iqr["Incumple_normal_pct"], y_pos_iqr, color=THEME["primary"], s=38, zorder=3, label="Dentro de IQR")
+ax2.scatter(df_plot_iqr["Incumple_atip_pct"], y_pos_iqr, color=THEME["accent"], marker="D", s=34, zorder=4, label="Atípicos (>1.5×IQR)")
+ax2.axvline(prop_no_pagan * 100, color=THEME["slate"], linestyle="--", linewidth=1.0, label="Tasa global (22.1%)")
+ax2.xaxis.set_major_formatter(fmt_pct)
+ax2.set_xlim(0, max(df_plot_iqr["Incumple_atip_pct"].max(), df_plot_iqr["Incumple_normal_pct"].max()) * 1.14)
+ax2.set_title("Incumplimiento por grupo", pad=8)
+ax2.set_xlabel("Incumplimiento (% No paga)")
+style_axes(ax2, grid_axis="x")
+
+h1, l1 = ax1.get_legend_handles_labels()
+h2, l2 = ax2.get_legend_handles_labels()
+fig.legend(
+    h1 + h2,
+    l1 + l2,
+    loc="upper center",
+    bbox_to_anchor=(0.5, 1.05),
+    ncol=5,
+    frameon=False,
+    fontsize=7.6,
+)
+fig.tight_layout(rect=[0, 0, 1, 0.90])
+save_editorial(fig, "outliers_diagnostico_iqr.png")
+```
+
+# 2. Preprocesado
+
+## 2.1. Tratamiento de variables categoricas
+
+```{python}
+cols_categoricas = ["SEX", "EDUCATION", "MARRIAGE"]
+cols_continuas = [col for col in X_raw.columns if col not in cols_categoricas]
+
+X_cat = X_raw.copy()
+X_cat["SEX"] = (X_cat["SEX"] == 1).astype(int)  # 1 = Hombre, 0 = Mujer
+X_cat["EDUCATION"] = X_cat["EDUCATION"].replace({0: 4, 5: 4, 6: 4})  # 4 = Otros
+X_cat["MARRIAGE"] = X_cat["MARRIAGE"].replace({0: 3})  # 3 = Otros
+
+X = pd.get_dummies(
+    X_cat,
+    columns=["EDUCATION", "MARRIAGE"],
+    dtype=int,
+    drop_first=True,
+)
+X.describe().round(2)
+```
+
+```{python}
+# Distribución de variables categóricas tras recodificación
+pd.DataFrame(
+    [
+        {
+            "Variable": cat,
+            "Codigo": int(cod),
+            "Conteo": int(cnt),
+            "Porcentaje": round(cnt / len(X_cat) * 100, 2),
+            "Tasa_no_paga_pct": round(y.groupby(X_cat[cat]).mean().loc[cod] * 100, 2),
+        }
+        for cat in cols_categoricas
+        for cod, cnt in X_cat[cat].value_counts().sort_index().items()
+    ]
+)
+```
+
+## 2.2. Separación de los datos
+
+```{python}
+SEED = 33
+X_train, X_test, y_train, y_test = train_test_split(
+    X,
+    y,
+    test_size=0.30,
+    stratify=y,
+    random_state=SEED,
+)
+pd.DataFrame(
+    [
+        {"Conjunto": "Entrenamiento (70%)", "Registros": len(X_train), "Variables": X_train.shape[1], "Incumplen": int(y_train.sum()), "Tasa_incumplimiento_pct": round(y_train.mean() * 100, 2)},
+        {"Conjunto": "Prueba (30%)", "Registros": len(X_test), "Variables": X_test.shape[1], "Incumplen": int(y_test.sum()), "Tasa_incumplimiento_pct": round(y_test.mean() * 100, 2)},
+    ]
+)
+```
+
+## 2.3. Estandarización de datos
+
+```{python}
+sc = StandardScaler()
+X_std_train = X_train.copy(deep=True)
+X_std_test = X_test.copy(deep=True)
+
+X_std_train[cols_continuas] = sc.fit_transform(X_train[cols_continuas])
+X_std_test[cols_continuas] = sc.transform(X_test[cols_continuas])
+X_std_train[cols_continuas].describe().round(2)
+```
+
+# 3. Modelos de aprendizaje automático
+
+```{python}
+# Configuración común de validación cruzada (5 pliegues) y utilidades para bosques OOB
+p_features = X_train.shape[1]
+cv_5 = StratifiedKFold(n_splits=5, shuffle=True, random_state=SEED)
+cv_folds = list(cv_5.split(X_train, y_train))
+
+
+def evaluar_rf_oob(**kwargs):
+    rf = RandomForestClassifier(
+        bootstrap=True, oob_score=True, n_jobs=-1, random_state=SEED, **kwargs
+    ).fit(X_train, y_train)
+    auc_oob = roc_auc_score(y_train, rf.oob_decision_function_[:, 1])
+    return rf, 1.0 - rf.oob_score_, auc_oob
+
+
+def graficar_curva_oob(x, y_vals, x_sel, y_sel, xlabel, ylabel, filename, log_x=False, extra_point=None):
+    fig, ax = plt.subplots(figsize=(7.8, 3.1))
+    ax.plot(x, y_vals, color=THEME["primary"], linewidth=1.8, marker="o", markersize=4.2)
+    ax.axvline(x_sel, color=THEME["tertiary"], linestyle="--", linewidth=1.1)
+    ax.scatter([x_sel], [y_sel], color=THEME["tertiary"], s=70, zorder=5, label=f"Elegido: {x_sel} ({y_sel:.4f})")
+    if extra_point is not None:
+        xp, yp, lbl = extra_point
+        ax.axvline(xp, color=THEME["accent"], linestyle=":", linewidth=1.2)
+        ax.scatter([xp], [yp], color=THEME["accent"], marker="D", s=58, zorder=5, label=f"{lbl} ({yp:.4f})")
+    if log_x:
+        ax.set_xscale("log")
+    ax.set_xticks(list(x))
+    ax.set_xticklabels([str(v) for v in x], fontsize=7.8)
+    ax.set_xlabel(xlabel)
+    ax.set_ylabel(ylabel)
+    ax.legend(frameon=True, facecolor=THEME["bg"], edgecolor=THEME["grid"], fontsize=8.0)
+    style_axes(ax, grid_axis="both")
+    fig.tight_layout()
+    save_editorial(fig, filename, folder=MODELS_DIR)
+```
+
+## 3.1. Bagging
+
+```{python}
+# Error OOB contra ntree (Bagging: max_features=None)
+ntree_grid = list(range(50, 501, 50))
+rf_ws = RandomForestClassifier(
+    max_features=None, bootstrap=True, oob_score=True, warm_start=True, n_jobs=-1, random_state=SEED
+)
+df_bag_ntree = pd.DataFrame(
+    [{"ntree": nt, "Error_OOB": 1.0 - rf_ws.set_params(n_estimators=nt).fit(X_train, y_train).oob_score_} for nt in ntree_grid]
+)
+ntree_bag = int(df_bag_ntree.loc[(df_bag_ntree["ntree"] < 500) & (df_bag_ntree["Error_OOB"] <= df_bag_ntree["Error_OOB"].min() + 0.0005), "ntree"].iloc[0])
+```
+
+```{python}
+# AUC OOB contra nodesize y ajuste final de Bagging
+nodesize_grid = [1, 5, 10, 20, 40, 80, 120]
+df_bag_node = pd.DataFrame(
+    [
+        {"nodesize": ns, "Error_OOB": err, "AUC_OOB": auc}
+        for ns in nodesize_grid
+        for _, err, auc in [evaluar_rf_oob(n_estimators=ntree_bag, max_features=None, min_samples_leaf=ns)]
+    ]
+)
+best_bag = df_bag_node.loc[df_bag_node["AUC_OOB"].idxmax()]
+nodesize_bag, auc_oob_bag = int(best_bag["nodesize"]), float(best_bag["AUC_OOB"])
+modelo_bagging, _, _ = evaluar_rf_oob(n_estimators=ntree_bag, max_features=None, min_samples_leaf=nodesize_bag)
+```
+
+```{python}
+# Tabla resumen de ajuste OOB para Bagging
+df_bag_node.assign(ntree=ntree_bag, Elegido=lambda d: np.where(d["nodesize"] == nodesize_bag, "Sí", "")).round(4)
+```
+
+```{python}
+# Gráfica Error OOB contra ntree (Bagging)
+err_bag_sel = float(df_bag_ntree.loc[df_bag_ntree["ntree"] == ntree_bag, "Error_OOB"].iloc[0])
+graficar_curva_oob(df_bag_ntree["ntree"], df_bag_ntree["Error_OOB"], ntree_bag, err_bag_sel, "Número de árboles (ntree)", "Error OOB", "bagging_oob_ntree.png")
+```
+
+```{python}
+# Gráfica AUC OOB contra nodesize (Bagging)
+graficar_curva_oob(df_bag_node["nodesize"], df_bag_node["AUC_OOB"], nodesize_bag, auc_oob_bag, "Tamaño mínimo de hoja (nodesize, escala log)", "AUC OOB", "bagging_auc_nodesize.png", log_x=True)
+```
+
+## 3.2. Bosque aleatorio
+
+```{python}
+# Error OOB contra ntree (Bosque aleatorio)
+rf_ws = RandomForestClassifier(
+    max_features="sqrt", bootstrap=True, oob_score=True, warm_start=True, n_jobs=-1, random_state=SEED
+)
+df_rf_ntree = pd.DataFrame(
+    [{"ntree": nt, "Error_OOB": 1.0 - rf_ws.set_params(n_estimators=nt).fit(X_train, y_train).oob_score_} for nt in ntree_grid]
+)
+ntree_rf = int(df_rf_ntree.loc[(df_rf_ntree["ntree"] < 500) & (df_rf_ntree["Error_OOB"] <= df_rf_ntree["Error_OOB"].min() + 0.0005), "ntree"].iloc[0])
+```
+
+```{python}
+# AUC OOB contra mtry (incluyendo mtry = p para comparar con Bagging)
+mtry_grid = [1, 2, 4, 6, 8, 12, 16, 22, p_features]
+df_rf_mtry = pd.DataFrame(
+    [
+        {"mtry": m, "Error_OOB": err, "AUC_OOB": auc}
+        for m in mtry_grid
+        for _, err, auc in [evaluar_rf_oob(n_estimators=ntree_rf, max_features=m)]
+    ]
+)
+mtry_rf = int(df_rf_mtry.loc[df_rf_mtry["AUC_OOB"].idxmax(), "mtry"])
+```
+
+```{python}
+# AUC OOB contra nodesize y ajuste final de Bosque aleatorio
+df_rf_node = pd.DataFrame(
+    [
+        {"nodesize": ns, "Error_OOB": err, "AUC_OOB": auc}
+        for ns in nodesize_grid
+        for _, err, auc in [evaluar_rf_oob(n_estimators=ntree_rf, max_features=mtry_rf, min_samples_leaf=ns)]
+    ]
+)
+best_rf = df_rf_node.loc[df_rf_node["AUC_OOB"].idxmax()]
+nodesize_rf, auc_oob_rf = int(best_rf["nodesize"]), float(best_rf["AUC_OOB"])
+modelo_rf, _, _ = evaluar_rf_oob(n_estimators=ntree_rf, max_features=mtry_rf, min_samples_leaf=nodesize_rf)
+```
+
+```{python}
+# Tabla resumen de hiperparámetros elegidos (Bosque aleatorio)
+pd.DataFrame([
+    {"Hiperparámetro": "ntree", "Elegido": ntree_rf, "Métrica_OOB": f"Error = {float(df_rf_ntree.loc[df_rf_ntree['ntree']==ntree_rf, 'Error_OOB'].iloc[0]):.4f}"},
+    {"Hiperparámetro": "mtry", "Elegido": mtry_rf, "Métrica_OOB": f"AUC = {float(df_rf_mtry.loc[df_rf_mtry['mtry']==mtry_rf, 'AUC_OOB'].iloc[0]):.4f} (p={p_features}: {float(df_rf_mtry.loc[df_rf_mtry['mtry']==p_features, 'AUC_OOB'].iloc[0]):.4f})"},
+    {"Hiperparámetro": "nodesize", "Elegido": nodesize_rf, "Métrica_OOB": f"AUC = {auc_oob_rf:.4f}"},
+])
+```
+
+```{python}
+# Gráfica Error OOB contra ntree (Bosque aleatorio)
+err_rf_sel = float(df_rf_ntree.loc[df_rf_ntree["ntree"] == ntree_rf, "Error_OOB"].iloc[0])
+graficar_curva_oob(df_rf_ntree["ntree"], df_rf_ntree["Error_OOB"], ntree_rf, err_rf_sel, "Número de árboles (ntree)", "Error OOB", "rf_oob_ntree.png")
+```
+
+```{python}
+# Gráfica AUC OOB contra mtry (Bosque aleatorio)
+auc_m_sel = float(df_rf_mtry.loc[df_rf_mtry["mtry"] == mtry_rf, "AUC_OOB"].iloc[0])
+auc_m_bag = float(df_rf_mtry.loc[df_rf_mtry["mtry"] == p_features, "AUC_OOB"].iloc[0])
+graficar_curva_oob(df_rf_mtry["mtry"], df_rf_mtry["AUC_OOB"], mtry_rf, auc_m_sel, "Variables por división (mtry)", "AUC OOB", "rf_auc_mtry.png", extra_point=(p_features, auc_m_bag, f"Bagging (p = {p_features})"))
+```
+
+```{python}
+# Gráfica AUC OOB contra nodesize (Bosque aleatorio)
+graficar_curva_oob(df_rf_node["nodesize"], df_rf_node["AUC_OOB"], nodesize_rf, auc_oob_rf, "Tamaño mínimo de hoja (nodesize, escala log)", "AUC OOB", "rf_auc_nodesize.png", log_x=True)
+```
+
+## 3.3. XGBoost
+
+```{python}
+# Validación cruzada (5 pliegues) con xgb.cv para eta y max_depth
+dtrain_xgb = xgb.DMatrix(X_train, label=y_train)
+eta_grid, depth_grid = [0.005, 0.01, 0.03, 0.05, 0.10], [2, 3, 4, 5, 6, 8]
+
+
+def _cv_xgb(eta_v, depth_v, sub_v, rounds=2500, es=30):
+    params = {"objective": "binary:logistic", "eval_metric": "auc", "eta": eta_v, "max_depth": depth_v, "subsample": sub_v, "colsample_bytree": 0.8, "nthread": -1, "seed": SEED}
+    return xgb.cv(params, dtrain_xgb, num_boost_round=rounds, folds=cv_folds, early_stopping_rounds=es, verbose_eval=False)
+
+
+xgb_rows = []
+for eta_v in eta_grid:
+    for depth_v in depth_grid:
+        res = _cv_xgb(eta_v, depth_v, 0.8)
+        idx = int(res["test-auc-mean"].idxmax())
+        xgb_rows.append({"eta": eta_v, "max_depth": depth_v, "subsample": 0.8, "nrounds": idx + 1, "AUC_CV_media": res.loc[idx, "test-auc-mean"], "AUC_CV_DE": res.loc[idx, "test-auc-std"]})
+df_xgb_grid = pd.DataFrame(xgb_rows)
+best_1 = df_xgb_grid.loc[df_xgb_grid["AUC_CV_media"].idxmax()]
+eta_xgb, depth_xgb = float(best_1["eta"]), int(best_1["max_depth"])
+```
+
+```{python}
+# Ajuste de subsample con xgb.cv en la mejor combinación (eta, max_depth)
+sub_rows = []
+for sub_v in [0.5, 0.6, 0.7, 0.8, 0.9, 1.0]:
+    res = _cv_xgb(eta_xgb, depth_xgb, sub_v)
+    idx = int(res["test-auc-mean"].idxmax())
+    sub_rows.append({"eta": eta_xgb, "max_depth": depth_xgb, "subsample": sub_v, "nrounds": idx + 1, "AUC_CV_media": res.loc[idx, "test-auc-mean"], "AUC_CV_DE": res.loc[idx, "test-auc-std"]})
+df_xgb_sub = pd.DataFrame(sub_rows)
+best_2 = df_xgb_sub.loc[df_xgb_sub["AUC_CV_media"].idxmax()]
+subsample_xgb, nrounds_xgb, auc_cv_xgb = float(best_2["subsample"]), int(best_2["nrounds"]), float(best_2["AUC_CV_media"])
+```
+
+```{python}
+# Curva de nrounds (detención temprana) y ajuste final de XGBoost
+cv_hist_xgb = _cv_xgb(eta_xgb, depth_xgb, subsample_xgb, rounds=nrounds_xgb + 80, es=None)
+cv_hist_xgb["nrounds"] = np.arange(1, len(cv_hist_xgb) + 1)
+
+modelo_xgb = xgb.XGBClassifier(
+    n_estimators=nrounds_xgb, learning_rate=eta_xgb, max_depth=depth_xgb, subsample=subsample_xgb, colsample_bytree=0.8, eval_metric="auc", random_state=SEED, n_jobs=-1
+).fit(X_train, y_train)
+```
+
+```{python}
+# Tabla top 8 configuraciones de validación cruzada (XGBoost)
+pd.concat([df_xgb_grid, df_xgb_sub]).drop_duplicates(["eta", "max_depth", "subsample"]).sort_values("AUC_CV_media", ascending=False).head(8).assign(
+    Elegido=lambda d: np.where((d["eta"] == eta_xgb) & (d["max_depth"] == depth_xgb) & (d["subsample"] == subsample_xgb), "Sí", "")
+).reset_index(drop=True).round(4)
+```
+
+```{python}
+# Gráfica AUC de entrenamiento y validación contra nrounds (XGBoost)
+fig, ax = plt.subplots(figsize=(8.0, 3.2))
+r = cv_hist_xgb["nrounds"]
+for col_m, col_s, color, lbl in [
+    ("train-auc-mean", "train-auc-std", THEME["primary"], "Entrenamiento (5-fold CV)"),
+    ("test-auc-mean", "test-auc-std", THEME["accent"], "Validación (5-fold CV ± 1 DE)"),
+]:
+    ax.plot(r, cv_hist_xgb[col_m], color=color, linewidth=1.8, label=lbl)
+    ax.fill_between(r, cv_hist_xgb[col_m] - cv_hist_xgb[col_s], cv_hist_xgb[col_m] + cv_hist_xgb[col_s], color=color, alpha=0.14)
+ax.axvline(nrounds_xgb, color=THEME["tertiary"], linestyle="--", linewidth=1.1)
+ax.scatter([nrounds_xgb], [auc_cv_xgb], color=THEME["tertiary"], s=70, zorder=5, label=f"Elegido: nrounds = {nrounds_xgb} ({auc_cv_xgb:.4f})")
+ax.set(xlabel="Número de iteraciones (nrounds)", ylabel="AUC")
+ax.legend(loc="lower right", frameon=True, facecolor=THEME["bg"], edgecolor=THEME["grid"], fontsize=8.0)
+style_axes(ax, grid_axis="both")
+fig.tight_layout()
+save_editorial(fig, "xgb_auc_nrounds.png", folder=MODELS_DIR)
+```
+
+```{python}
+# Gráfica AUC de validación cruzada contra max_depth por valor de eta (XGBoost)
+fig, ax = plt.subplots(figsize=(8.0, 3.5))
+colores_eta = ["#64748B", THEME["primary"], THEME["quaternary"], THEME["accent"], "#B45309"]
+for eta_v, col_hex in zip(eta_grid, colores_eta):
+    sub = df_xgb_grid[df_xgb_grid["eta"] == eta_v].sort_values("max_depth")
+    ax.errorbar(sub["max_depth"], sub["AUC_CV_media"], yerr=sub["AUC_CV_DE"], color=col_hex, marker="o", markersize=4.5, linewidth=1.7, capsize=3, elinewidth=1.0, label=f"eta = {eta_v:g}")
+ax.scatter([depth_xgb], [float(best_1["AUC_CV_media"])], color=THEME["tertiary"], s=115, marker="*", zorder=6, label=f"Elegido: depth={depth_xgb}, eta={eta_xgb:g}")
+ax.set_xticks(depth_grid)
+ax.set(xlabel="Profundidad máxima (max_depth)", ylabel="AUC de validación cruzada (5 pliegues)")
+ax.legend(loc="upper center", bbox_to_anchor=(0.5, 1.19), ncol=3, frameon=False, fontsize=7.8)
+style_axes(ax, grid_axis="both")
+fig.tight_layout(rect=[0, 0, 1, 0.88])
+save_editorial(fig, "xgb_auc_maxdepth_eta.png", folder=MODELS_DIR)
+```
+
+## 3.4. Maquina de soporte vectorial con kernel radial
+
+```{python}
+# Malla gruesa (2^-5..2^15 y 2^-15..2^3) y refinada con GridSearchCV en submuestra estratificada (n = 5,000)
+pipe_svm = Pipeline([
+    ("prep", ColumnTransformer([("num", StandardScaler(), cols_continuas)], remainder="passthrough")),
+    ("svc", SVC(kernel="rbf", cache_size=200)),
+])
+X_svm_sub, _, y_svm_sub, _ = train_test_split(X_train, y_train, train_size=5000, stratify=y_train, random_state=SEED)
+
+gs_coarse = GridSearchCV(
+    pipe_svm,
+    {"svc__C": [2.0**k for k in range(-5, 16, 2)], "svc__gamma": [2.0**k for k in range(-15, 4, 2)]},
+    scoring="roc_auc", cv=cv_5, n_jobs=6, refit=False,
+).fit(X_svm_sub, y_svm_sub)
+
+lc_center = int(round(np.log2(gs_coarse.best_params_["svc__C"])))
+lg_center = int(round(np.log2(gs_coarse.best_params_["svc__gamma"])))
+
+gs_svm = GridSearchCV(
+    pipe_svm,
+    {"svc__C": [2.0**k for k in range(lc_center - 2, lc_center + 3)], "svc__gamma": [2.0**k for k in range(lg_center - 2, lg_center + 3)]},
+    scoring="roc_auc", cv=cv_5, n_jobs=6, refit=False,
+).fit(X_svm_sub, y_svm_sub)
+```
+
+```{python}
+# Reajuste final de SVM con el mejor (C, gamma) sobre todo el conjunto de entrenamiento (n = 21,000)
+c_svm, gamma_svm = gs_svm.best_params_["svc__C"], gs_svm.best_params_["svc__gamma"]
+log2_c_svm, log2_g_svm = int(round(np.log2(c_svm))), int(round(np.log2(gamma_svm)))
+auc_cv_svm = float(gs_svm.best_score_)
+
+modelo_svm = pipe_svm.set_params(
+    svc__C=c_svm, svc__gamma=gamma_svm, svc__probability=True, svc__random_state=SEED
+).fit(X_train, y_train)
+```
+
+```{python}
+# Tabla top 8 de la malla refinada de validación cruzada (SVM)
+df_svm_fine = pd.DataFrame({
+    "log2_C": np.log2(gs_svm.cv_results_["param_svc__C"].astype(float)).round().astype(int),
+    "log2_gamma": np.log2(gs_svm.cv_results_["param_svc__gamma"].astype(float)).round().astype(int),
+    "C": gs_svm.cv_results_["param_svc__C"].astype(float),
+    "gamma": gs_svm.cv_results_["param_svc__gamma"].astype(float),
+    "AUC_CV_media": gs_svm.cv_results_["mean_test_score"],
+    "AUC_CV_DE": gs_svm.cv_results_["std_test_score"],
+})
+df_svm_fine.sort_values("AUC_CV_media", ascending=False).head(8).assign(
+    Elegido=lambda d: np.where((d["log2_C"] == log2_c_svm) & (d["log2_gamma"] == log2_g_svm), "Sí", "")
+).reset_index(drop=True).round(4)
+```
+
+```{python}
+# Mapa de calor del AUC de validación cruzada sobre la malla log C y log gamma (SVM)
+df_svm_coarse = pd.DataFrame({
+    "log2_C": np.log2(gs_coarse.cv_results_["param_svc__C"].astype(float)).round().astype(int),
+    "log2_gamma": np.log2(gs_coarse.cv_results_["param_svc__gamma"].astype(float)).round().astype(int),
+    "AUC_CV_media": gs_coarse.cv_results_["mean_test_score"],
+})
+piv_c = df_svm_coarse.pivot(index="log2_gamma", columns="log2_C", values="AUC_CV_media").sort_index(ascending=False)
+piv_fm = df_svm_fine.pivot(index="log2_gamma", columns="log2_C", values="AUC_CV_media").sort_index(ascending=False)
+piv_fs = df_svm_fine.pivot(index="log2_gamma", columns="log2_C", values="AUC_CV_DE").sort_index(ascending=False)
+annot_f = piv_fm.apply(lambda col: [f"{m:.4f}\n±{s:.4f}" for m, s in zip(col, piv_fs[col.name])])
+
+fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(9.8, 4.4))
+sns.heatmap(piv_c, cmap=CMAP_SEQ, annot=True, fmt=".3f", annot_kws={"size": 6.3}, linewidths=0.6, linecolor=THEME["bg"], cbar=False, ax=ax1)
+ax1.set(title="Malla gruesa (submuestra n = 5,000)", xlabel=r"$\log_2(C)$", ylabel=r"$\log_2(\gamma)$")
+ax1.add_patch(plt.Rectangle((list(piv_c.columns).index(lc_center), list(piv_c.index).index(lg_center)), 1, 1, fill=False, edgecolor=THEME["accent"], linewidth=2.2))
+
+sns.heatmap(piv_fm, cmap=CMAP_SEQ, annot=annot_f, fmt="", annot_kws={"size": 6.8, "weight": "bold"}, linewidths=0.8, linecolor=THEME["bg"], cbar_kws={"shrink": 0.85, "pad": 0.03, "label": "AUC CV (5 pliegues)"}, ax=ax2)
+ax2.set(title="Malla refinada (submuestra n = 5,000)", xlabel=r"$\log_2(C)$", ylabel=r"$\log_2(\gamma)$")
+ci, ri = list(piv_fm.columns).index(log2_c_svm), list(piv_fm.index).index(log2_g_svm)
+ax2.add_patch(plt.Rectangle((ci, ri), 1, 1, fill=False, edgecolor=THEME["tertiary"], linewidth=2.4))
+ax2.scatter([ci + 0.5], [ri + 0.18], marker="*", s=70, color=THEME["accent"], zorder=6)
+
+fig.tight_layout()
+save_editorial(fig, "svm_mapa_calor_auc.png", folder=MODELS_DIR)
+```
+
+# 4. Comparación de modelos 
+
+## 4.1. Evaluación en prueba y matrices de confusión
+
+```{python}
+# Calibración del umbral óptimo (índice de Youden J = Sensibilidad + Especificidad - 1) fuera de muestra en entrenamiento
+def elegir_umbral_youden(y_true, probs):
+    fpr, tpr, thr = roc_curve(y_true, probs)
+    mask = np.isfinite(thr)
+    fpr, tpr, thr = fpr[mask], tpr[mask], thr[mask]
+    j_vals = tpr - fpr
+    idx = int(np.argmax(j_vals))
+    return float(thr[idx]), float(j_vals[idx]), float(tpr[idx]), float(1.0 - fpr[idx])
+
+
+probs_oos_train = {
+    "Bagging": (modelo_bagging.oob_decision_function_[:, 1], y_train, "OOB entrenamiento (n = 21,000)"),
+    "Bosque aleatorio": (modelo_rf.oob_decision_function_[:, 1], y_train, "OOB entrenamiento (n = 21,000)"),
+    "Boosting (XGBoost)": (
+        cross_val_predict(clone(modelo_xgb), X_train, y_train, cv=cv_folds, method="predict_proba")[:, 1],
+        y_train,
+        "CV 5 pliegues (n = 21,000)",
+    ),
+    "SVM radial": (
+        cross_val_predict(clone(modelo_svm), X_svm_sub, y_svm_sub, cv=cv_5, method="predict_proba", n_jobs=5)[:, 1],
+        y_svm_sub,
+        "CV 5 pliegues submuestra (n = 5,000)",
+    ),
+}
+
+umbrales_opt = {}
+filas_umbrales = []
+for nombre, (probs_oos, y_ref, fuente) in probs_oos_train.items():
+    t_opt, j_opt, sens_tr, esp_tr = elegir_umbral_youden(y_ref, probs_oos)
+    umbrales_opt[nombre] = t_opt
+    filas_umbrales.append({
+        "Modelo": nombre,
+        "Fuente_OOS": fuente,
+        "Umbral_opt": t_opt,
+        "Youden_J_entr": j_opt,
+        "Sens_entr": sens_tr,
+        "Espec_entr": esp_tr,
+    })
+
+df_umbrales = pd.DataFrame(filas_umbrales)
+df_umbrales.round(4)
+```
+
+```{python}
+# Evaluación única sobre el conjunto de prueba (X_test, y_test)
+modelos_eval = {
+    "Bagging": modelo_bagging,
+    "Bosque aleatorio": modelo_rf,
+    "Boosting (XGBoost)": modelo_xgb,
+    "SVM radial": modelo_svm,
+}
+
+puntajes_test = {
+    nombre: (m.decision_function(X_test) if nombre == "SVM radial" else m.predict_proba(X_test)[:, 1])
+    for nombre, m in modelos_eval.items()
+}
+probs_test = {nombre: m.predict_proba(X_test)[:, 1] for nombre, m in modelos_eval.items()}
+predicciones_test = {
+    nombre: (probs_test[nombre] >= umbrales_opt[nombre]).astype(int)
+    for nombre in modelos_eval
+}
+matrices_conf = {nombre: confusion_matrix(y_test, pred) for nombre, pred in predicciones_test.items()}
+
+metricas_test = {}
+for nombre, cm in matrices_conf.items():
+    tn, fp, fn, tp = cm.ravel()
+    pred = predicciones_test[nombre]
+    metricas_test[nombre] = {
+        "AUC_prueba": roc_auc_score(y_test, puntajes_test[nombre]),
+        "Umbral": umbrales_opt[nombre],
+        "Exactitud": accuracy_score(y_test, pred),
+        "Sensibilidad": recall_score(y_test, pred),
+        "Especificidad": tn / (tn + fp),
+        "Precisión": precision_score(y_test, pred),
+        "F1": f1_score(y_test, pred),
+    }
+```
+
+```{python}
+# Matrices de confusión de los cuatro modelos en el conjunto de prueba
+fig, axes = plt.subplots(1, 4, figsize=(9.8, 3.0))
+cbar_ax = fig.add_axes([0.92, 0.20, 0.015, 0.65])
+vmax_cm = max(cm.max() for cm in matrices_conf.values())
+
+for idx, (ax, (nombre, cm)) in enumerate(zip(axes, matrices_conf.items())):
+    annot_cm = np.array([[f"{v:,}\n({v/cm.sum():.1%})" for v in fila] for fila in cm])
+    sns.heatmap(
+        cm,
+        cmap=CMAP_SEQ,
+        vmin=0,
+        vmax=vmax_cm,
+        annot=annot_cm,
+        fmt="",
+        annot_kws={"size": 7.5, "weight": "bold"},
+        linewidths=0.8,
+        linecolor=THEME["bg"],
+        square=True,
+        cbar=(idx == 3),
+        cbar_ax=cbar_ax if idx == 3 else None,
+        cbar_kws={"label": "Clientes"} if idx == 3 else None,
+        ax=ax,
+    )
+    ax.set_title(f"{nombre}\n(umbral = {umbrales_opt[nombre]:.3f})", fontsize=9.0, pad=8)
+    ax.set_xticklabels(["Paga", "No paga"], fontsize=8.0)
+    ax.set_xlabel("Predicho")
+    if idx == 0:
+        ax.set_yticklabels(["Paga", "No paga"], rotation=0, fontsize=8.0)
+        ax.set_ylabel("Real")
+    else:
+        ax.set_yticklabels([])
+        ax.tick_params(axis="y", length=0)
+        ax.set_ylabel("")
+
+fig.subplots_adjust(left=0.07, right=0.90, top=0.80, bottom=0.20, wspace=0.14)
+save_editorial(fig, "matrices_confusion.png", folder=EVAL_DIR)
+```
+
+## 4.2. Bootstrap estratificado pareado del AUC y tabla comparativa
+
+```{python}
+# Bootstrap estratificado pareado (B = 1,000 remuestras con reemplazo sobre prueba)
+B = 1000
+rng = np.random.default_rng(SEED)
+y_test_arr = y_test.to_numpy()
+idx_0 = np.where(y_test_arr == 0)[0]
+idx_1 = np.where(y_test_arr == 1)[0]
+
+boot_rows = []
+for _ in range(B):
+    muestra_idx = np.concatenate([
+        rng.choice(idx_0, size=len(idx_0), replace=True),
+        rng.choice(idx_1, size=len(idx_1), replace=True),
+    ])
+    y_b = y_test_arr[muestra_idx]
+    boot_rows.append({nombre: roc_auc_score(y_b, puntajes_test[nombre][muestra_idx]) for nombre in modelos_eval})
+
+df_boot_auc = pd.DataFrame(boot_rows)
+ic_95 = df_boot_auc.quantile([0.025, 0.975])
+```
+
+```{python}
+# Tabla comparativa: rúbrica (hiperparámetros, AUC entrenamiento/prueba, IC 95% bootstrap) + matriz de confusión
+info_modelos = {
+    "Bagging": (f"ntree={ntree_bag}, nodesize={nodesize_bag}", auc_oob_bag),
+    "Bosque aleatorio": (f"ntree={ntree_rf}, mtry={mtry_rf}, nodesize={nodesize_rf}", auc_oob_rf),
+    "Boosting (XGBoost)": (f"nrounds={nrounds_xgb}, eta={eta_xgb}, depth={depth_xgb}, sub={subsample_xgb}", auc_cv_xgb),
+    "SVM radial": (f"C=2^{log2_c_svm}, gamma=2^{log2_g_svm}", auc_cv_svm),
+}
+
+filas_comp = []
+for nombre, (hiper, auc_tr) in info_modelos.items():
+    m = metricas_test[nombre]
+    lo, hi = ic_95.loc[0.025, nombre], ic_95.loc[0.975, nombre]
+    filas_comp.append({
+        "Modelo": nombre,
+        "Hiperparámetros_elegidos": hiper,
+        "AUC_entrenamiento": auc_tr,
+        "AUC_prueba": m["AUC_prueba"],
+        "IC_95_bootstrap": f"[{lo:.4f}, {hi:.4f}]",
+        "Umbral": m["Umbral"],
+        "Exactitud": m["Exactitud"],
+        "Sensibilidad": m["Sensibilidad"],
+        "Especificidad": m["Especificidad"],
+        "Precisión": m["Precisión"],
+        "F1": m["F1"],
+    })
+
+df_comparacion = pd.DataFrame(filas_comp).sort_values("AUC_prueba", ascending=False).reset_index(drop=True)
+df_comparacion.round(4)
+```
+
+```{python}
+# Diferencias pareadas de AUC entre pares de modelos (IC 95% bootstrap)
+orden = df_comparacion["Modelo"].tolist()
+dif_rows = []
+for i, m1 in enumerate(orden):
+    for m2 in orden[i + 1:]:
+        d_boot = df_boot_auc[m1] - df_boot_auc[m2]
+        lo, hi = np.percentile(d_boot, [2.5, 97.5])
+        dif_rows.append({
+            "Comparación": f"{m1} − {m2}",
+            "Dif_AUC_prueba": metricas_test[m1]["AUC_prueba"] - metricas_test[m2]["AUC_prueba"],
+            "IC_95_inf": lo,
+            "IC_95_sup": hi,
+            "Contiene_0": "Sí" if (lo <= 0 <= hi) else "No",
+        })
+pd.DataFrame(dif_rows).round(4)
+```
+
+## 4.3. Gráficas comparativas
+
+```{python}
+# Curvas ROC de los cuatro modelos en prueba
+colores_modelos = {
+    "Boosting (XGBoost)": THEME["tertiary"],
+    "Bosque aleatorio": THEME["primary"],
+    "Bagging": THEME["quaternary"],
+    "SVM radial": THEME["accent"],
+}
+
+fig, ax = plt.subplots(figsize=(7.6, 4.2))
+for nombre in df_comparacion["Modelo"]:
+    fpr, tpr, _ = roc_curve(y_test, puntajes_test[nombre])
+    auc_v = metricas_test[nombre]["AUC_prueba"]
+    ax.plot(fpr, tpr, color=colores_modelos[nombre], linewidth=2.0, label=f"{nombre} (AUC = {auc_v:.4f})")
+
+ax.plot([0, 1], [0, 1], color=THEME["slate"], linestyle="--", linewidth=1.0, label="Azar (AUC = 0.5000)")
+ax.set(xlabel="Tasa de falsos positivos (1 − Especificidad)", ylabel="Tasa de verdaderos positivos (Sensibilidad)")
+ax.legend(loc="lower right", frameon=True, facecolor=THEME["bg"], edgecolor=THEME["grid"], fontsize=8.3)
+style_axes(ax, grid_axis="both")
+fig.tight_layout()
+save_editorial(fig, "roc_comparacion.png", folder=EVAL_DIR)
+```
+
+```{python}
+# Distribución bootstrap del AUC de prueba (B = 1,000) e intervalos del 95%
+orden_plot = df_comparacion["Modelo"].tolist()[::-1]
+y_pos = np.arange(len(orden_plot))
+
+fig, ax = plt.subplots(figsize=(8.2, 3.3))
+bp = ax.boxplot(
+    [df_boot_auc[m].to_numpy() for m in orden_plot],
+    positions=y_pos,
+    vert=False,
+    widths=0.46,
+    patch_artist=True,
+    whis=(2.5, 97.5),
+    showfliers=False,
+)
+for patch, m in zip(bp["boxes"], orden_plot):
+    patch.set_facecolor(colores_modelos[m])
+    patch.set_alpha(0.24)
+    patch.set_edgecolor(colores_modelos[m])
+    patch.set_linewidth(1.4)
+for idx, m in enumerate(orden_plot):
+    c = colores_modelos[m]
+    bp["medians"][idx].set_color(c)
+    bp["medians"][idx].set_linewidth(1.8)
+    for k in (2 * idx, 2 * idx + 1):
+        bp["whiskers"][k].set_color(c)
+        bp["caps"][k].set_color(c)
+    ax.scatter([metricas_test[m]["AUC_prueba"]], [y_pos[idx]], color=c, marker="D", s=34, zorder=5)
+
+ax.set_yticks(y_pos)
+ax.set_yticklabels(orden_plot, fontsize=8.5)
+ax.set_xlabel("AUC en prueba (bootstrap estratificado, B = 1,000; bigotes al IC 95%)")
+style_axes(ax, grid_axis="x")
+fig.tight_layout()
+save_editorial(fig, "bootstrap_auc.png", folder=EVAL_DIR)
+```
+
+## 4.4. Calibración de probabilidad de impago (SSM — Yeh y Lien, 2009)
+
+```{python}
+# Sorting Smoothing Method (SSM, n = 50, ventana 2n + 1 = 101) y regresión lineal Y = A + BX
+n_ssm = 50
+ssm_datos, ssm_filas = {}, []
+y_arr = y_test.to_numpy()
+
+for nombre in df_comparacion["Modelo"]:
+    p_pred = probs_test[nombre]
+    orden = np.argsort(p_pred, kind="mergesort")
+    p_ord = p_pred[orden]
+    p_real = pd.Series(y_arr[orden]).rolling(2 * n_ssm + 1, center=True).mean().to_numpy()
+    valido = ~np.isnan(p_real)
+    px, py = p_ord[valido], p_real[valido]
+    reg = linregress(px, py)
+    ssm_datos[nombre] = (px, py, reg.slope, reg.intercept, reg.rvalue**2)
+    ssm_filas.append({
+        "Modelo": nombre,
+        "Pendiente_B": reg.slope,
+        "Intercepto_A": reg.intercept,
+        "R2": reg.rvalue**2,
+        "Dif_B_de_1": abs(reg.slope - 1.0),
+        "Abs_A": abs(reg.intercept),
+    })
+
+df_ssm = pd.DataFrame(ssm_filas).sort_values("R2", ascending=False).reset_index(drop=True)
+
+
+def graficar_tira_ssm(modelos_par, filename):
+    fig, axes = plt.subplots(1, 2, figsize=(9.2, 3.4), sharey=True)
+    x_ref = np.linspace(0, 1, 100)
+    for idx, (ax, nombre) in enumerate(zip(axes, modelos_par)):
+        px, py, B, A, r2 = ssm_datos[nombre]
+        ax.scatter(px, py, s=9, alpha=0.22, color=colores_modelos[nombre], edgecolors="none", rasterized=True)
+        ax.plot(x_ref, x_ref, color=THEME["slate"], linestyle="--", linewidth=1.1, label="Ideal (Y = X)")
+        ax.plot(x_ref, A + B * x_ref, color=THEME["text"], linewidth=1.6, label="Regresión lineal")
+        signo = "+" if A >= 0 else "−"
+        ax.text(
+            0.04, 0.94, f"Y = {B:.4f}X {signo} {abs(A):.4f}\nR² = {r2:.4f}",
+            transform=ax.transAxes, ha="left", va="top", fontsize=8.0, color=THEME["text"],
+            bbox=dict(boxstyle="round,pad=0.3", facecolor=THEME["bg"], edgecolor=THEME["grid"]),
+        )
+        ax.set(xlim=(0, 1), ylim=(0, 1), title=nombre, xlabel="Probabilidad predicha", ylabel="Probabilidad real (SSM)" if idx == 0 else "")
+        style_axes(ax, grid_axis="both")
+
+    h, l = axes[0].get_legend_handles_labels()
+    fig.legend(h, l, loc="upper center", bbox_to_anchor=(0.5, 1.04), ncol=2, frameon=False)
+    fig.tight_layout(rect=[0, 0, 1, 0.91])
+    save_editorial(fig, filename, folder=EVAL_DIR)
+```
+
+```{python}
+# Resumen de regresión lineal entre probabilidad real (SSM) y predicha
+df_ssm.round(4)
+```
+
+```{python}
+# Gráfica de calibración SSM: Boosting (XGBoost) y Bosque aleatorio
+graficar_tira_ssm(["Boosting (XGBoost)", "Bosque aleatorio"], "ssm_calibracion_arboles.png")
+```
+
+```{python}
+# Gráfica de calibración SSM: Bagging y SVM radial
+graficar_tira_ssm(["Bagging", "SVM radial"], "ssm_calibracion_otros.png")
+```

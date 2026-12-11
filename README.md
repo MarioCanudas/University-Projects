@@ -10,14 +10,17 @@ This repository documents my learning process in Actuarial Science through vario
 |---|---|---|
 | [`aprendizaje-automatico-regresion`](aprendizaje-automatico-regresion) | Aprendizaje Automático | ADA 1: exploratory analysis and linear regression models for the Boston housing data, plus regularization exercises. |
 | [`aprendizaje-automatico-clasificacion`](aprendizaje-automatico-clasificacion) | Aprendizaje Automático | ADA 2 and ADA 3: logistic regression with cross-validation, random forests, boosting and SVM classification. |
+| [`aprendizaje-automatico-proyecto-final`](aprendizaje-automatico-proyecto-final) | Aprendizaje Automático | Final project: credit default prediction (Bagging, Random Forest, XGBoost, radial SVM) with threshold calibration and stratified bootstrap. |
 
 ### Survival and multivariate analysis
 
 | Project | Course | Summary |
 |---|---|---|
 | [`analisis-supervivencia`](analisis-supervivencia) | Análisis de Supervivencia | ADA 2 and Cox model exercises with the `uis`, `lung` and `turnover` datasets. |
+| [`analisis-supervivencia-proyecto-final`](analisis-supervivencia-proyecto-final) | Análisis de Supervivencia | Final project: mortality modeling of advanced-age insureds using Kaplan-Meier, Collett selection, Cox model and residual diagnostics. |
 | [`metodos-multivariados-unsupervised`](metodos-multivariados-unsupervised) | Métodos Multivariados | Exploratory multivariate analysis, principal components and hierarchical/non-hierarchical clustering. |
 | [`metodos-multivariados-discriminante`](metodos-multivariados-discriminante) | Métodos Multivariados | ADA 4: discriminant analysis of an insurance portfolio, including the written report. |
+| [`metodos-multivariados-proyecto-final`](metodos-multivariados-proyecto-final) | Métodos Multivariados | Final project: exploratory analysis and OLS, Ridge and Lasso regression with cross-validation to predict annual insurance premiums. |
 
 ### Actuarial and financial modeling
 
@@ -25,7 +28,7 @@ This repository documents my learning process in Actuarial Science through vario
 |---|---|---|
 | [`calculo-no-vida-distribuciones`](calculo-no-vida-distribuciones) | Cálculo Actuarial de No Vida | ADA 2: compound distributions, Panjer recursion and simulation of aggregate losses. |
 | [`calculo-no-vida-reservas`](calculo-no-vida-reservas) | Cálculo Actuarial de No Vida | ADA 3: claims analysis, loss distributions and reserve estimation. |
-| [`pensiones-proyeccion-actuarial`](pensiones-proyeccion-actuarial) | Seguro Social y Pensiones Privadas | Actuarial valuation of pension liabilities, replacement matrices and deterministic projections. |
+| [`pensiones-proyeccion-actuarial`](pensiones-proyeccion-actuarial) | Seguro Social y Pensiones Privadas | Actuarial valuation of pension liabilities, replacement matrices, deterministic projections and final actuarial report. |
 | [`Credit Risk Analysis`](Credit%20Risk%20Analysis) | Credit risk | Statistical analysis of loan amounts by credit history. |
 | [`Random Variables Simulation`](Random%20Variables%20Simulation) | Probability and simulation | Simulation of binomial, exponential, gamma and geometric variables, plus an investment simulation. |
 | [`cetes_prediction`](cetes_prediction) | Financial modeling | Analysis and prediction of CETES interest rates. |
@@ -54,5 +57,4 @@ This repository documents my learning process in Actuarial Science through vario
 ## Notes
 
 - Course labs taken directly from the professor's repository are intentionally **not** included as personal projects.
-- `Portafolios de Inversión` and `Productos Derivados` only contained lab material, so they are not represented as separate projects. Lab notebooks from the other courses are also excluded.
-- The newly organized project folders include a `README.md` with their contents and any special requirements.
+- Project folders include a `README.md` with their contents and any special requirements.
